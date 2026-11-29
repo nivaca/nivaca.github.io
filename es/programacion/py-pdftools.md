@@ -15,7 +15,7 @@ py-pdftools edita documentos PDF. Los anota y los censura, cambia sus etiquetas 
 </div>
 
 <dl class="facts">
-  <dt>Versión</dt><dd>1.29.1 (29 de noviembre de 2026)</dd>
+  <dt>Versión</dt><dd>1.31.0 (29 de noviembre de 2026)</dd>
   <dt>Programas</dt><dd>una ventana (<code>py-pdftools-gui</code>) y una línea de comandos (<code>py-pdftools</code>)</dd>
   <dt>Interfaz</dt><dd>inglés y español</dd>
   <dt>Escrito en</dt><dd>Python, con PyMuPDF, pikepdf, reportlab y PySide6 (Qt)</dd>
@@ -144,4 +144,5 @@ py-pdftools es joven: su primera versión salió el 19 de noviembre de 2026. Sig
   <li><span class="when">1.26.0–1.27.1<br>28–29 nov.</span><span>Nuevas maneras de moverse por un documento con el teclado (una marca, por mitades, los enlaces por sus letras); el texto seleccionado buscado en la web; la herramienta Imagen de una zona; las páginas recortadas en el archivo, y otro PDF puesto encima o debajo de ellas; una barra de lectura; EPUB, MOBI, FB2, CBZ y XPS abiertos como PDF; una página de ayuda para cada página de Configuración.</span></li>
   <li><span class="when">1.28.0, 1.28.1<br>29 nov.</span><span>Tablas exportadas como Markdown o CSV; OCR con palabras propias, y con las páginas enderezadas y limpiadas antes; las palabras mal escritas, subrayadas en las notas; SyncTeX con LaTeX; escaneos de texto en blanco y negro, de cinco a diez veces más pequeños; una revisión de la accesibilidad; el texto, las imágenes y los dibujos de la propia página, movidos y cambiados; preguntas sobre la selección a un modelo de lenguaje en el propio computador; PDF desde un escáner.</span></li>
   <li><span class="when">1.29.0, 1.29.1<br>29 nov.</span><span>Archivo &gt; Revertir; tres, cuatro o seis páginas lado a lado; una fórmula de LaTeX como sello; el texto de una página leído por columnas; se quitó Leer en voz alta; los instaladores usan Python 3.14 cuando está instalado.</span></li>
+  <li><span class="when">1.30.0, 1.31.0<br>29 nov.</span><span>El texto del OCR en griego, cirílico, hebreo o árabe, conservado y ya no guardado como puntos; el panel de la izquierda, cerrado arrastrando su borde; más rapidez con miles de anotaciones y al comparar; los marcadores guardados como archivo de texto y leídos de uno; escaneos con el texto pobre de un OCR anterior, leídos de nuevo; comentarios propios puestos en una página con el clic derecho; una página de índice hecha con los marcadores; Ayuda &gt; Novedades.</span></li>
 </ul>

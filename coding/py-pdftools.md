@@ -15,7 +15,7 @@ py-pdftools edits PDF documents. It annotates and redacts them, changes their pa
 </div>
 
 <dl class="facts">
-  <dt>Version</dt><dd>1.29.1 (29 November 2026)</dd>
+  <dt>Version</dt><dd>1.31.0 (29 November 2026)</dd>
   <dt>Programs</dt><dd>a window (<code>py-pdftools-gui</code>) and a command line (<code>py-pdftools</code>)</dd>
   <dt>Interface</dt><dd>English and Spanish</dd>
   <dt>Written in</dt><dd>Python, with PyMuPDF, pikepdf, reportlab and PySide6 (Qt)</dd>
@@ -144,4 +144,5 @@ py-pdftools is young: its first version came out on 19 November 2026. The main s
   <li><span class="when">1.26.0–1.27.1<br>28–29 Nov.</span><span>New ways through a document with the keyboard (a mark, halving, links by their letters); the selected text looked up on the web; the tool Picture of an area; pages cropped in the file, and another PDF put over or under them; a reading bar; EPUB, MOBI, FB2, CBZ and XPS opened as PDFs; a help page for every page of Settings.</span></li>
   <li><span class="when">1.28.0, 1.28.1<br>29 Nov.</span><span>Tables exported as Markdown or CSV; OCR with one's own words, and with pages straightened and cleaned first; misspelt words underlined in notes; SyncTeX with LaTeX; scans of text in black and white, five or ten times smaller; a check of accessibility; the page's own text, pictures and drawings moved and changed; questions about the selection to a language model on one's own computer; PDFs from a scanner.</span></li>
   <li><span class="when">1.29.0, 1.29.1<br>29 Nov.</span><span>File &gt; Revert; three, four or six pages side by side; a LaTeX formula as a stamp; the text of a page read by columns; Read aloud removed; the installers use Python 3.14 when it is there.</span></li>
+  <li><span class="when">1.30.0, 1.31.0<br>29 Nov.</span><span>OCR text in Greek, Cyrillic, Hebrew or Arabic kept, no longer saved as dots; the left panel closed by dragging its border; faster with thousands of annotations and when comparing; the bookmarks saved as a text file and read back from one; scans with a poor earlier OCR read again; one's own comments put on a page with the right click; a contents page made from the bookmarks; Help &gt; What's new.</span></li>
 </ul>
