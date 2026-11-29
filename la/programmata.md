@@ -102,6 +102,13 @@ Programmata scribo maxime lingua [Python](https://www.python.org/): instrumenta 
     <h2><a href="https://github.com/{{ site.github_username }}/py-oxytempel">py-oxytempel: forme codicis Oxygen XML Editor in Emacs, et retro</a></h2>
     <p class="project-role">2026 · v0.1.0 · in <a href="https://codeberg.org/{{ site.codeberg_username }}/py-oxytempel">Codeberg</a> et <a href="https://github.com/{{ site.github_username }}/py-oxytempel">GitHub</a></p>
     <p><b>py-oxytempel</b> formas codicis ex Oxygen XML Editor exportatas sumit et eas in formas <a href="https://github.com/minad/tempel">Tempel</a>, fasciculi formarum pro Emacs, scribit; e contrario quoque convertit, ex documentis Tempel in documentum quod Oxygen importare potest, ita ut forme in Emacs manu scripte etiam in Oxygen redire possint. Trecente novem forme quas Oxygen ipse prebet omittuntur, ut ille tantum convertantur quas quisque ipse fecit. Fasciculus pro Emacs qui una cum eo prebetur efficit ut forme converse sicut in Oxygen se gerant: textum selectum circumdant, <code>${id}</code> novum id dat, <code>${ask(...)}</code> in minibuffer interrogat, <code>${xpath_eval(...)}</code> in documento per Saxon computatur, cursor ibi consistit ubi <code>${caret}</code> erat, et forme que compendium clavium habent clavem propriam accipiunt. Python 3.14 aut recentiorem requirit et Emacs 29.1 aut recentiorem cum Tempel, et <code>saxonche</code> solum pro formis que XPath adhibent; ut fasciculus Fedore vel ex fontibus instituitur.</p>
+    <p>Fasciculus pro Emacs, <code>oxytempel.el</code>, cum nxml-mode operatur: modus eius minor, <code>oxytempel-mode</code>, cum primo documento XML aperto incipit, non cum Emacs incipit, et formas conversas ad <code>tempel-path</code> ipsius Tempel addit, ita ut per <code>tempel-complete</code>, <code>tempel-expand</code> aut <code>tempel-insert</code> inserantur, sicut quelibet alia forma Tempel; ut textus circumdetur, prius seligitur. Compendia clavium Oxygen sub <code>C-c C-y</code> ponuntur (prefixum mutari potest). Forme que XPath adhibent computantur vocato <code>oxytempel.py</code>, quod fasciculus iuxta se invenit. Cum <a href="https://github.com/radian-software/straight.el">straight.el</a>, hec forma eum ex repositorio instituit, et Tempel una cum eo, nec aliud quicquam requirit:</p>
+    <pre><code>(use-package tempel
+  :straight t)
+
+(use-package oxytempel
+  :straight (:host github :repo "nivaca/py-oxytempel")
+  :hook (nxml-mode . oxytempel-mode))</code></pre>
   </li>
 </ul>
 

@@ -102,6 +102,13 @@ Escribo programas sobre todo en [Python](https://www.python.org/): herramientas 
     <h2><a href="https://github.com/{{ site.github_username }}/py-oxytempel">py-oxytempel: las plantillas de código de Oxygen XML Editor en Emacs, y de vuelta</a></h2>
     <p class="project-role">2026 · v0.1.0 · en <a href="https://codeberg.org/{{ site.codeberg_username }}/py-oxytempel">Codeberg</a> y <a href="https://github.com/{{ site.github_username }}/py-oxytempel">GitHub</a></p>
     <p><b>py-oxytempel</b> toma las plantillas de código que exporta Oxygen XML Editor y las escribe como plantillas de <a href="https://github.com/minad/tempel">Tempel</a>, el paquete de plantillas de Emacs; también hace el camino inverso, de archivos de Tempel a uno que Oxygen puede importar, así que las plantillas escritas a mano en Emacs pueden volver a Oxygen. Las 309 plantillas de fábrica de Oxygen se dejan fuera, de modo que solo se convierten las propias. Un paquete de Emacs que viene con él hace que las plantillas convertidas se comporten como en Oxygen: envuelven la selección, <code>${id}</code> da un id nuevo, <code>${ask(...)}</code> pregunta en el minibúfer, <code>${xpath_eval(...)}</code> se calcula sobre el documento con Saxon, el cursor queda donde estaba <code>${caret}</code> y las plantillas con atajo reciben una tecla. Necesita Python 3.14 o posterior y Emacs 29.1 o posterior con Tempel, y <code>saxonche</code> solo para las plantillas con XPath; se instala como paquete de Fedora o desde el código fuente.</p>
+    <p>El paquete de Emacs, <code>oxytempel.el</code>, trabaja con nxml-mode: su modo menor, <code>oxytempel-mode</code>, se activa con el primer archivo XML que se abre, no al arrancar, y añade las plantillas convertidas al <code>tempel-path</code> de Tempel; se insertan, pues, con <code>tempel-complete</code>, <code>tempel-expand</code> o <code>tempel-insert</code>, como cualquier otra plantilla de Tempel, y para envolver un texto basta seleccionarlo antes. Los atajos de Oxygen quedan bajo <code>C-c C-y</code> (el prefijo es una opción). Las plantillas con XPath se calculan llamando a <code>oxytempel.py</code>, que el paquete encuentra a su lado. Con <a href="https://github.com/radian-software/straight.el">straight.el</a>, esta forma lo instala desde el repositorio, y Tempel con él, sin nada más:</p>
+    <pre><code>(use-package tempel
+  :straight t)
+
+(use-package oxytempel
+  :straight (:host github :repo "nivaca/py-oxytempel")
+  :hook (nxml-mode . oxytempel-mode))</code></pre>
   </li>
 </ul>
 
