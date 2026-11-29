@@ -15,7 +15,7 @@ py-slowdown reproduce audio más lento o más rápido sin cambiarle la altura. E
 </div>
 
 <dl class="facts">
-  <dt>Versión</dt><dd>1.9.0 (26 de noviembre de 2026); Slowdown para Android 1.5 (26 de noviembre de 2026)</dd>
+  <dt>Versión</dt><dd>2.0.0 (27 de noviembre de 2026); Slowdown para Android 1.5 (26 de noviembre de 2026)</dd>
   <dt>Programas</dt><dd>una ventana para Linux, Windows y macOS; una aplicación para Android</dd>
   <dt>Motor</dt><dd>la biblioteca Rubber Band, con su motor R3, el de mayor calidad</dd>
   <dt>Interfaz</dt><dd>inglés y español</dd>

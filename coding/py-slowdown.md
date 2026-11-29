@@ -15,7 +15,7 @@ py-slowdown plays audio slower or faster without changing its pitch. It is made 
 </div>
 
 <dl class="facts">
-  <dt>Version</dt><dd>1.9.0 (26 November 2026); Slowdown for Android 1.5 (26 November 2026)</dd>
+  <dt>Version</dt><dd>2.0.0 (27 November 2026); Slowdown for Android 1.5 (26 November 2026)</dd>
   <dt>Programs</dt><dd>a window for Linux, Windows and macOS; an app for Android</dd>
   <dt>Engine</dt><dd>the Rubber Band Library, with its R3 engine, the one of highest quality</dd>
   <dt>Interface</dt><dd>English and Spanish</dd>
