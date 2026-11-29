@@ -15,7 +15,7 @@ py-pdftools documenta PDF tractat. Ea annotat et expungit, titulos paginarum, ca
 </div>
 
 <dl class="facts">
-  <dt>Editio</dt><dd>1.29.0 (die XXIX mensis Novembris anni MMXXVI)</dd>
+  <dt>Editio</dt><dd>1.29.1 (die XXIX mensis Novembris anni MMXXVI)</dd>
   <dt>Programmata</dt><dd>fenestra (<code>py-pdftools-gui</code>) et linea mandatorum (<code>py-pdftools</code>)</dd>
   <dt>Interfacies</dt><dd>Anglica et Hispanica</dd>
   <dt>Scriptum</dt><dd>lingua Python, cum PyMuPDF, pikepdf, reportlab et PySide6 (Qt)</dd>
@@ -139,4 +139,9 @@ py-pdftools recens est: prima eius editio die XIX mensis Novembris anni MMXXVI p
   <li><span class="when">1.15.0<br>XXIV Nov.</span><span>Omnis inquisitio tam celeris quam inquisitio dum scribitur: quaque pagina semel lecta, in unum indicem documenti.</span></li>
   <li><span class="when">1.16.0<br>XXV Nov.</span><span>Institutores pro Windows et macOS quibus nichil aliud opus est; tabella Annotare (Annotate) in tabellas minores divisa; signum commentariorum; annotationes legibiles in paginis magnis in imagines translatis.</span></li>
   <li><span class="when">1.17.0–1.19.0<br>XXV Nov.</span><span>Exemplaria cum paginis in imagines translatis; Ctrl+W documentum claudit, non programma; exemplaria minora que omnes colores servant; textus voce systematis recitatus; quattuor nove colorum species (themes) et icones eligende.</span></li>
+  <li><span class="when">1.20.0–1.22.1<br>XXVI–XXVII Nov.</span><span>Annotationes, si placet, in documento proprio iuxta PDF servate, quod tunc sicut erat manet; note Skim importate; annotationes pagine infixe (Flatten annotations), commentariis in margine scriptis; pagine in PDF novum transcripte vel transposite; pagine celerius picte et iterum ostense.</span></li>
+  <li><span class="when">1.23.0–1.25.0<br>XXVII–XXVIII Nov.</span><span>Per Pandoc, annotationes et textus paginarum ut documenta Word, ODT, EPUB, HTML vel LaTeX exportata, et PDF nova ex talibus documentis facta; annotationes pro Skim exportate; pagine per MuPDF, PDFium vel Poppler picte; exemplaria que in rete citius ostenduntur (linearized).</span></li>
+  <li><span class="when">1.26.0–1.27.1<br>XXVIII–XXIX Nov.</span><span>Nove vie documenti claviatura percurrendi (signum loci, divisio per dimidium, nexus per litteras suas); textus selectus in rete quesitus; instrumentum Imago partis (Picture of an area); pagine in ipso documento recise, et aliud PDF super eas vel sub eis positum; fascia legendi (Reading bar); EPUB, MOBI, FB2, CBZ et XPS ut PDF aperta; pagina auxilii pro singulis paginis optionum.</span></li>
+  <li><span class="when">1.28.0, 1.28.1<br>XXIX Nov.</span><span>Tabule ut Markdown vel CSV exportate; OCR cum verbis propriis, et cum paginis prius directis et purgatis; verba male scripta in notis sublineata; SyncTeX cum LaTeX; pagine textus in imagines translate, colore nigro et albo tantum servate, quinquies vel decies minores; probatio accessibilitatis; textus, imagines et delineationes ipsius pagine mote et mutate; interrogationes de textu selecto ad machinam linguisticam (language model) in computatro proprio; PDF ex instrumento quod paginas in imagines transfert (scanner).</span></li>
+  <li><span class="when">1.29.0, 1.29.1<br>XXIX Nov.</span><span>Restituere (Revert); tres, quattuor vel sex pagine iuxta posite; formula LaTeX ut sigillum; textus pagine per columnas lectus; Recitare (Read aloud) sublatum; institutores Python 3.14 adhibent si adest.</span></li>
 </ul>

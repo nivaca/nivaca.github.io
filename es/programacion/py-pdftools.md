@@ -15,7 +15,7 @@ py-pdftools edita documentos PDF. Los anota y los censura, cambia sus etiquetas 
 </div>
 
 <dl class="facts">
-  <dt>Versión</dt><dd>1.29.0 (29 de noviembre de 2026)</dd>
+  <dt>Versión</dt><dd>1.29.1 (29 de noviembre de 2026)</dd>
   <dt>Programas</dt><dd>una ventana (<code>py-pdftools-gui</code>) y una línea de comandos (<code>py-pdftools</code>)</dd>
   <dt>Interfaz</dt><dd>inglés y español</dd>
   <dt>Escrito en</dt><dd>Python, con PyMuPDF, pikepdf, reportlab y PySide6 (Qt)</dd>
@@ -139,4 +139,9 @@ py-pdftools es joven: su primera versión salió el 19 de noviembre de 2026. Sig
   <li><span class="when">1.15.0<br>24 nov.</span><span>Todas las búsquedas, tan rápidas como la búsqueda mientras se escribe: cada página se lee una sola vez, en un único índice del documento.</span></li>
   <li><span class="when">1.16.0<br>25 nov.</span><span>Instaladores para Windows y macOS que no necesitan nada más; el menú Anotar en submenús; una señal para los comentarios; anotaciones legibles en páginas escaneadas grandes.</span></li>
   <li><span class="when">1.17.0–1.19.0<br>25 nov.</span><span>Copias con las páginas como imágenes; Cerrar el documento (Ctrl+W) cierra el documento y no el programa; copias más pequeñas que conservan todos los colores; la lectura en voz alta, con la voz del sistema; cuatro temas de color más y la elección de los iconos.</span></li>
+  <li><span class="when">1.20.0–1.22.1<br>26–27 nov.</span><span>Las anotaciones, si se quiere, en un archivo aparte junto al PDF, y el PDF queda exactamente como estaba; la importación de las notas de Skim; las anotaciones aplanadas en la página, con sus comentarios en el margen; páginas copiadas o movidas a un PDF nuevo; páginas que se dibujan y vuelven a mostrarse más rápido.</span></li>
+  <li><span class="when">1.23.0–1.25.0<br>27–28 nov.</span><span>Con Pandoc, las anotaciones y el texto de las páginas exportados como Word, ODT, EPUB, HTML o LaTeX, y PDF nuevos hechos a partir de esos documentos; las anotaciones exportadas para Skim; las páginas dibujadas con MuPDF, PDFium o Poppler; copias linealizadas para la web.</span></li>
+  <li><span class="when">1.26.0–1.27.1<br>28–29 nov.</span><span>Nuevas maneras de moverse por un documento con el teclado (una marca, por mitades, los enlaces por sus letras); el texto seleccionado buscado en la web; la herramienta Imagen de una zona; las páginas recortadas en el archivo, y otro PDF puesto encima o debajo de ellas; una barra de lectura; EPUB, MOBI, FB2, CBZ y XPS abiertos como PDF; una página de ayuda para cada página de Configuración.</span></li>
+  <li><span class="when">1.28.0, 1.28.1<br>29 nov.</span><span>Tablas exportadas como Markdown o CSV; OCR con palabras propias, y con las páginas enderezadas y limpiadas antes; las palabras mal escritas, subrayadas en las notas; SyncTeX con LaTeX; escaneos de texto en blanco y negro, de cinco a diez veces más pequeños; una revisión de la accesibilidad; el texto, las imágenes y los dibujos de la propia página, movidos y cambiados; preguntas sobre la selección a un modelo de lenguaje en el propio computador; PDF desde un escáner.</span></li>
+  <li><span class="when">1.29.0, 1.29.1<br>29 nov.</span><span>Archivo &gt; Revertir; tres, cuatro o seis páginas lado a lado; una fórmula de LaTeX como sello; el texto de una página leído por columnas; se quitó Leer en voz alta; los instaladores usan Python 3.14 cuando está instalado.</span></li>
 </ul>

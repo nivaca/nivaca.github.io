@@ -15,7 +15,7 @@ py-pdftools edits PDF documents. It annotates and redacts them, changes their pa
 </div>
 
 <dl class="facts">
-  <dt>Version</dt><dd>1.29.0 (29 November 2026)</dd>
+  <dt>Version</dt><dd>1.29.1 (29 November 2026)</dd>
   <dt>Programs</dt><dd>a window (<code>py-pdftools-gui</code>) and a command line (<code>py-pdftools</code>)</dd>
   <dt>Interface</dt><dd>English and Spanish</dd>
   <dt>Written in</dt><dd>Python, with PyMuPDF, pikepdf, reportlab and PySide6 (Qt)</dd>
@@ -139,4 +139,9 @@ py-pdftools is young: its first version came out on 19 November 2026. The main s
   <li><span class="when">1.15.0<br>24 Nov.</span><span>Every search as quick as the search as you type: each page read once, into one index of the document.</span></li>
   <li><span class="when">1.16.0<br>25 Nov.</span><span>Installers for Windows and macOS that need nothing else; the menu Annotate in submenus; a sign for comments; annotations readable on large scanned pages.</span></li>
   <li><span class="when">1.17.0–1.19.0<br>25 Nov.</span><span>Copies with the pages as pictures; Close document (Ctrl+W) closes the document, not the program; smaller copies that keep every colour; reading aloud with the system's voice; four more colour themes and a choice of icons.</span></li>
+  <li><span class="when">1.20.0–1.22.1<br>26–27 Nov.</span><span>The annotations kept, if one wishes, in a file of their own beside the PDF, which then stays exactly as it was; Skim's notes imported; annotations flattened into the page, with their comments in the margin; pages copied or moved to a new PDF; pages drawn and shown again faster.</span></li>
+  <li><span class="when">1.23.0–1.25.0<br>27–28 Nov.</span><span>With Pandoc, the annotations and the text of the pages exported as Word, ODT, EPUB, HTML or LaTeX, and new PDFs made from such documents; annotations exported for Skim; the pages drawn by MuPDF, PDFium or Poppler; linearized copies for the web.</span></li>
+  <li><span class="when">1.26.0–1.27.1<br>28–29 Nov.</span><span>New ways through a document with the keyboard (a mark, halving, links by their letters); the selected text looked up on the web; the tool Picture of an area; pages cropped in the file, and another PDF put over or under them; a reading bar; EPUB, MOBI, FB2, CBZ and XPS opened as PDFs; a help page for every page of Settings.</span></li>
+  <li><span class="when">1.28.0, 1.28.1<br>29 Nov.</span><span>Tables exported as Markdown or CSV; OCR with one's own words, and with pages straightened and cleaned first; misspelt words underlined in notes; SyncTeX with LaTeX; scans of text in black and white, five or ten times smaller; a check of accessibility; the page's own text, pictures and drawings moved and changed; questions about the selection to a language model on one's own computer; PDFs from a scanner.</span></li>
+  <li><span class="when">1.29.0, 1.29.1<br>29 Nov.</span><span>File &gt; Revert; three, four or six pages side by side; a LaTeX formula as a stamp; the text of a page read by columns; Read aloud removed; the installers use Python 3.14 when it is there.</span></li>
 </ul>
