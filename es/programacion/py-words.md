@@ -18,7 +18,7 @@ py-words analiza palabras latinas flexionadas, y líneas enteras de latín, en s
 <dl class="facts">
   <dt>Versión</dt><dd>3.35 (28 de noviembre de 2026)</dd>
   <dt>Programas</dt><dd>una ventana, la línea de comandos, la terminal a pantalla completa y una página web; también en KRunner y en Android</dd>
-  <dt>Diccionario</dt><dd>93&nbsp;370 entradas, con significados en inglés y en español</dd>
+  <dt>Diccionario</dt><dd>93&nbsp;373 entradas, con significados en inglés y en español</dd>
   <dt>Interfaz</dt><dd>inglés, español y latín medieval</dd>
   <dt>Requisitos</dt><dd>Python 3.13 o posterior y su biblioteca estándar, nada más (los instaladores y la AppImage traen su propio Python)</dd>
   <dt>Licencia</dt><dd>Licencia Pública General de GNU, versión 3 o posterior</dd>
@@ -99,14 +99,14 @@ Los programas hablan inglés, español o latín medieval: sus menús, mensajes, 
 
 ## El diccionario
 
-El diccionario es un archivo XML de 93&nbsp;370 entradas; sus flexiones, formas irregulares, afijos y vocales largas están en archivos aparte. Viene de estas obras:
+El diccionario es un archivo XML de 93&nbsp;373 entradas; sus flexiones, formas irregulares, afijos y vocales largas están en archivos aparte. Viene de estas obras:
 
 - *WORDS*, de William Whitaker (1936–2010): los análisis, las flexiones y las entradas originales.
 - R. E. Latham, *Revised Medieval Latin Word-List from British and Irish Sources* (1965): acepciones medievales, palabras nuevas y variantes gráficas.
 - J. Echave-Sustaeta, *Lengua latina. Vocabulario básico*: entradas corregidas y añadidas, en inglés y en español.
 - C. T. Lewis y C. Short, *A Latin Dictionary* (1879), tomado de la Perseus Digital Library: 6653 palabras raras, 1783 nombres y las definiciones inglesas de 30&nbsp;601 entradas.
 - R. de Miguel y el marqués de Morante, *Nuevo diccionario latino-español etimológico* (1867): 25&nbsp;149 palabras y nombres, y la mayor parte de los significados en español.
-- *Collatinus*, de Yves Ouvrard y Philippe Verkerk: las vocales largas de las raíces y de las desinencias.
+- *Collatinus*, de Yves Ouvrard y Philippe Verkerk: las vocales largas de las raíces y de las desinencias; el orden de las lecturas según su frecuencia, con los recuentos del LASLA (Université de Liège), y la lectura en contexto.
 
 Dos editores, uno en una ventana y otro en la terminal, añaden, corrigen y borran entradas, y un verificador comprueba los datos.
 
@@ -149,4 +149,6 @@ Los pasos principales, desde la primera versión hasta la actual. El [registro d
   <li><span class="when">3.17–3.23</span><span>Logeion como segunda fuente, en todos los programas.</span></li>
   <li><span class="when">3.26–3.29</span><span>El manual en inglés, español y latín medieval; un paquete <code>.deb</code>; el idioma de la interfaz en la ventana principal; instaladores para Windows, macOS y Linux.</span></li>
   <li><span class="when">3.30, 3.31<br>22–24 nov.</span><span>Cada archivo de una versión, firmado, con sus sumas de verificación; las maneras de obtener la aplicación de Android.</span></li>
+  <li><span class="when">3.32, 3.33<br>26–27 nov.</span><span>Logeion, accesible de nuevo desde el instalador para Windows; el aviso de cookies de la Universidad de los Andes en la página web pública.</span></li>
+  <li><span class="when">3.34, 3.35<br>28 nov.</span><span>Las lecturas más usuales primero, según los recuentos del LASLA, como los usa Collatinus; cada palabra de una línea, leída en su contexto; el vocabulario de un texto; el acento, si se quiere. 93&nbsp;373 entradas.</span></li>
 </ul>

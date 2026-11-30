@@ -18,7 +18,7 @@ py-words voces Latinas flexas, et integras lineas Latinas, in formas suas et in 
 <dl class="facts">
   <dt>Editio</dt><dd>3.35 (die XXVIII mensis Novembris anni MMXXVI)</dd>
   <dt>Programmata</dt><dd>fenestra, linea mandatorum, terminale totum quadrum occupans, pagina interretialis; etiam in KRunner et in Android</dd>
-  <dt>Lexicon</dt><dd>93.370 articuli, cum significationibus Anglicis et Hispanicis</dd>
+  <dt>Lexicon</dt><dd>93.373 articuli, cum significationibus Anglicis et Hispanicis</dd>
   <dt>Interfacies</dt><dd>Anglica, Hispanica et Latina medii evi</dd>
   <dt>Requirit</dt><dd>Python 3.13 aut recentiorem cum bibliotheca eius communi, nec quicquam amplius (institutores et AppImage proprium Python secum ferunt)</dd>
   <dt>Licentia</dt><dd>GNU General Public License, versio 3 aut posterior</dd>
@@ -99,14 +99,14 @@ Programmata Anglice, Hispanice vel Latine medii evi loquuntur: tabelle, nuntii, 
 
 ## Lexicon
 
-Lexicon est fasciculus XML 93.370 articulorum, cuius flexiones, forme irregulares, affixa et vocales longe in fasciculis propriis servantur. Ex his operibus venit:
+Lexicon est fasciculus XML 93.373 articulorum, cuius flexiones, forme irregulares, affixa et vocales longe in fasciculis propriis servantur. Ex his operibus venit:
 
 - *WORDS*, auctore Guillelmo Whitaker (1936–2010): analyses, flexiones et articuli originales.
 - R. E. Latham, *Revised Medieval Latin Word-List from British and Irish Sources* (1965): sensus medii evi, voces nove et orthographie varie.
 - J. Echave-Sustaeta, *Lengua latina. Vocabulario básico*: articuli correcti et additi, Anglice et Hispanice.
 - C. T. Lewis et C. Short, *A Latin Dictionary* (1879), ex Perseus Digital Library: 6.653 voces rare, 1.783 nomina propria, et definitiones Anglice 30.601 articulorum.
 - R. de Miguel et marchio de Morante, *Nuevo diccionario latino-español etimológico* (1867): 25.149 voces et nomina propria, et plereque significationes Hispanice.
-- *Collatinus*, auctoribus Yves Ouvrard et Philippe Verkerk: vocales longe radicum et terminationum.
+- *Collatinus*, auctoribus Yves Ouvrard et Philippe Verkerk: vocales longe radicum et terminationum; ordo lectionum secundum frequentiam, ex numeris LASLA (Université de Liège), et lectio in contextu.
 
 Duo editores, alter in fenestra, alter in terminali, articulos addunt, corrigunt et delent, et examinator data probat.
 
@@ -149,4 +149,6 @@ Precipui gradus, a prima editione usque ad presentem. [Index mutationum](https:/
   <li><span class="when">3.17–3.23</span><span>Logeion ut alter fons, in omni programmate.</span></li>
   <li><span class="when">3.26–3.29</span><span>Manuale Anglice, Hispanice et Latine medii evi; fasciculus <code>.deb</code>; lingua interfaciei in fenestra principali; institutores pro Windows, macOS et Linux.</span></li>
   <li><span class="when">3.30, 3.31<br>XXII–XXIV Nov.</span><span>Omnes cuiusque editionis fasciculi obsignati, cum summis probatoriis suis; vie ad programma pro Android habendum.</span></li>
+  <li><span class="when">3.32, 3.33<br>XXVI–XXVII Nov.</span><span>Aditus ad Logeion ex institutore pro Windows restitutus; in pagina interretiali publica consensus de crustulis Universitatis de los Andes.</span></li>
+  <li><span class="when">3.34, 3.35<br>XXVIII Nov.</span><span>Lectiones usitatissime primo loco, ex numeris LASLA, ut eis Collatinus utitur; singula verba linee in contextu suo lecta; vocabularium textus; accentus, si placet. 93.373 articuli.</span></li>
 </ul>

@@ -18,7 +18,7 @@ py-words analyses inflected Latin words, and whole lines of Latin, into their fo
 <dl class="facts">
   <dt>Version</dt><dd>3.35 (28 November 2026)</dd>
   <dt>Programs</dt><dd>a window, the command line, the terminal in full screen, a web page; also in KRunner and on Android</dd>
-  <dt>Dictionary</dt><dd>93,370 entries, with meanings in English and in Spanish</dd>
+  <dt>Dictionary</dt><dd>93,373 entries, with meanings in English and in Spanish</dd>
   <dt>Interface</dt><dd>English, Spanish and Medieval Latin</dd>
   <dt>Needs</dt><dd>Python 3.13 or later and its standard library, nothing more (the installers and the AppImage bring their own Python)</dd>
   <dt>Licence</dt><dd>GNU General Public License, version 3 or later</dd>
@@ -99,14 +99,14 @@ The programs speak English, Spanish or Medieval Latin: their menus, messages, he
 
 ## The dictionary
 
-The dictionary is an XML file of 93,370 entries, with its inflections, irregular forms, affixes and long vowels in files of their own. It comes from these works:
+The dictionary is an XML file of 93,373 entries, with its inflections, irregular forms, affixes and long vowels in files of their own. It comes from these works:
 
 - *WORDS*, by William Whitaker (1936–2010): the analyses, the inflections and the original entries.
 - R. E. Latham, *Revised Medieval Latin Word-List from British and Irish Sources* (1965): medieval senses, new words and spelling variants.
 - J. Echave-Sustaeta, *Lengua latina. Vocabulario básico*: corrected and added entries, in English and Spanish.
 - C. T. Lewis and C. Short, *A Latin Dictionary* (1879), from the Perseus Digital Library: 6,653 rare words, 1,783 names, and the English definitions of 30,601 entries.
 - R. de Miguel and the Marqués de Morante, *Nuevo diccionario latino-español etimológico* (1867): 25,149 words and names, and most of the Spanish meanings.
-- *Collatinus*, by Yves Ouvrard and Philippe Verkerk: the long vowels of the stems and endings.
+- *Collatinus*, by Yves Ouvrard and Philippe Verkerk: the long vowels of the stems and endings; the order of the readings by how often they occur, from the counts of the LASLA (Université de Liège), and the reading in context.
 
 Two editors, one in a window and one in the terminal, add, correct and delete entries, and a checker tests the data.
 
@@ -149,4 +149,6 @@ The main steps, from the first version to the present one. The [changelog](https
   <li><span class="when">3.17–3.23</span><span>Logeion as a second source, in every program.</span></li>
   <li><span class="when">3.26–3.29</span><span>The manual in English, Spanish and Medieval Latin; a <code>.deb</code> package; the language of the interface in the main window; installers for Windows, macOS and Linux.</span></li>
   <li><span class="when">3.30, 3.31<br>22–24 Nov.</span><span>Every file of a release signed, with its checksums; the ways to get the Android app.</span></li>
+  <li><span class="when">3.32, 3.33<br>26–27 Nov.</span><span>Logeion reached again from the installer for Windows; the cookie consent of the Universidad de los Andes on the public web page.</span></li>
+  <li><span class="when">3.34, 3.35<br>28 Nov.</span><span>The most usual readings first, by the counts of the LASLA, as Collatinus uses them; each word of a line read in its context; the vocabulary of a text; the stress, if wished. 93,373 entries.</span></li>
 </ul>
