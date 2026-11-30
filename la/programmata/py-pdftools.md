@@ -15,7 +15,7 @@ py-pdftools documenta PDF tractat. Ea annotat et expungit, titulos paginarum, ca
 </div>
 
 <dl class="facts">
-  <dt>Editio</dt><dd>1.31.0 (die XXIX mensis Novembris anni MMXXVI)</dd>
+  <dt>Editio</dt><dd>1.34.0 (die XXX mensis Novembris anni MMXXVI)</dd>
   <dt>Programmata</dt><dd>fenestra (<code>py-pdftools-gui</code>) et linea mandatorum (<code>py-pdftools</code>)</dd>
   <dt>Interfacies</dt><dd>Anglica et Hispanica</dd>
   <dt>Scriptum</dt><dd>lingua Python, cum PyMuPDF, pikepdf, reportlab et PySide6 (Qt)</dd>
@@ -145,4 +145,5 @@ py-pdftools recens est: prima eius editio die XIX mensis Novembris anni MMXXVI p
   <li><span class="when">1.28.0, 1.28.1<br>XXIX Nov.</span><span>Tabule ut Markdown vel CSV exportate; OCR cum verbis propriis, et cum paginis prius directis et purgatis; verba male scripta in notis sublineata; SyncTeX cum LaTeX; pagine textus in imagines translate, colore nigro et albo tantum servate, quinquies vel decies minores; probatio accessibilitatis; textus, imagines et delineationes ipsius pagine mote et mutate; interrogationes de textu selecto ad machinam linguisticam (language model) in computatro proprio; PDF ex instrumento quod paginas in imagines transfert (scanner).</span></li>
   <li><span class="when">1.29.0, 1.29.1<br>XXIX Nov.</span><span>Restituere (Revert); tres, quattuor vel sex pagine iuxta posite; formula LaTeX ut sigillum; textus pagine per columnas lectus; Recitare (Read aloud) sublatum; institutores Python 3.14 adhibent si adest.</span></li>
   <li><span class="when">1.30.0, 1.31.0<br>XXIX Nov.</span><span>Textus OCR Grece, Cyrillice, Hebraice aut Arabice scriptus servatus, non iam ut puncta repositus; tabula sinistra margine eius tracto clausa; celerius cum milibus annotationum et in comparando; signacula ut documentum textus servata et ex eo relecta; pagine in imagines translate quarum textus OCR prior vitiosus erat iterum lecte; commentaria propria, dextra muris clave pressa, in pagina posita; pagina indicis ex signaculis facta; Auxilium &gt; Nova (What's new).</span></li>
+  <li><span class="when">1.32.0–1.34.0<br>XXIX–XXX Nov.</span><span>Verba numerata; imagines et earum subtilitas (resolution); exemplar cum campis formularii clausis vel apertis, aut sine subscriptionibus; File &gt; This file (documentum PDF capse sequens vel precedens, nomen mutatum, in purgamenta missum); pagine a dextra ad sinistram; claves cuiusque mandati in Settings &gt; Shortcuts; LaTeX, Pandoc et cetera programmata reperta cum programma ex indice mense incipit, et in Settings &gt; Programs statuta; plura documenta simul aperta, in tabulis; digitis contractis amplificatio; Undo dicit quid retractet, et nuntius quod deletum est restituit; manuale intra programma (Shift+F1).</span></li>
 </ul>

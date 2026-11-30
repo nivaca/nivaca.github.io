@@ -15,7 +15,7 @@ py-pdftools edita documentos PDF. Los anota y los censura, cambia sus etiquetas 
 </div>
 
 <dl class="facts">
-  <dt>Versión</dt><dd>1.31.0 (29 de noviembre de 2026)</dd>
+  <dt>Versión</dt><dd>1.34.0 (30 de noviembre de 2026)</dd>
   <dt>Programas</dt><dd>una ventana (<code>py-pdftools-gui</code>) y una línea de comandos (<code>py-pdftools</code>)</dd>
   <dt>Interfaz</dt><dd>inglés y español</dd>
   <dt>Escrito en</dt><dd>Python, con PyMuPDF, pikepdf, reportlab y PySide6 (Qt)</dd>
@@ -145,4 +145,5 @@ py-pdftools es joven: su primera versión salió el 19 de noviembre de 2026. Sig
   <li><span class="when">1.28.0, 1.28.1<br>29 nov.</span><span>Tablas exportadas como Markdown o CSV; OCR con palabras propias, y con las páginas enderezadas y limpiadas antes; las palabras mal escritas, subrayadas en las notas; SyncTeX con LaTeX; escaneos de texto en blanco y negro, de cinco a diez veces más pequeños; una revisión de la accesibilidad; el texto, las imágenes y los dibujos de la propia página, movidos y cambiados; preguntas sobre la selección a un modelo de lenguaje en el propio computador; PDF desde un escáner.</span></li>
   <li><span class="when">1.29.0, 1.29.1<br>29 nov.</span><span>Archivo &gt; Revertir; tres, cuatro o seis páginas lado a lado; una fórmula de LaTeX como sello; el texto de una página leído por columnas; se quitó Leer en voz alta; los instaladores usan Python 3.14 cuando está instalado.</span></li>
   <li><span class="when">1.30.0, 1.31.0<br>29 nov.</span><span>El texto del OCR en griego, cirílico, hebreo o árabe, conservado y ya no guardado como puntos; el panel de la izquierda, cerrado arrastrando su borde; más rapidez con miles de anotaciones y al comparar; los marcadores guardados como archivo de texto y leídos de uno; escaneos con el texto pobre de un OCR anterior, leídos de nuevo; comentarios propios puestos en una página con el clic derecho; una página de índice hecha con los marcadores; Ayuda &gt; Novedades.</span></li>
+  <li><span class="when">1.32.0–1.34.0<br>29–30 nov.</span><span>Las palabras, contadas; las imágenes y su resolución; una copia con los campos del formulario bloqueados o desbloqueados, o sin sus firmas; Archivo &gt; Este archivo (el PDF siguiente o el anterior de la carpeta, renombrar, enviar a la papelera); páginas de derecha a izquierda; las teclas de cada orden en Configuración &gt; Atajos; LaTeX, Pandoc y los demás programas, hallados al abrirlo desde el menú del escritorio y fijados en Configuración &gt; Programas; varios archivos abiertos a la vez, en pestañas; zoom con dos dedos; Deshacer dice qué deshace, y un aviso deshace lo borrado; el manual dentro del programa (Mayús+F1).</span></li>
 </ul>
