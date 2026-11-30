@@ -15,7 +15,7 @@ py-pdftools edita documentos PDF. Los anota y los censura, cambia sus etiquetas 
 </div>
 
 <dl class="facts">
-  <dt>Versión</dt><dd>1.34.0 (30 de noviembre de 2026)</dd>
+  <dt>Versión</dt><dd>1.36.0 (30 de noviembre de 2026)</dd>
   <dt>Programas</dt><dd>una ventana (<code>py-pdftools-gui</code>) y una línea de comandos (<code>py-pdftools</code>)</dd>
   <dt>Interfaz</dt><dd>inglés y español</dd>
   <dt>Escrito en</dt><dd>Python, con PyMuPDF, pikepdf, reportlab y PySide6 (Qt)</dd>
@@ -146,4 +146,5 @@ py-pdftools es joven: su primera versión salió el 19 de noviembre de 2026. Sig
   <li><span class="when">1.29.0, 1.29.1<br>29 nov.</span><span>Archivo &gt; Revertir; tres, cuatro o seis páginas lado a lado; una fórmula de LaTeX como sello; el texto de una página leído por columnas; se quitó Leer en voz alta; los instaladores usan Python 3.14 cuando está instalado.</span></li>
   <li><span class="when">1.30.0, 1.31.0<br>29 nov.</span><span>El texto del OCR en griego, cirílico, hebreo o árabe, conservado y ya no guardado como puntos; el panel de la izquierda, cerrado arrastrando su borde; más rapidez con miles de anotaciones y al comparar; los marcadores guardados como archivo de texto y leídos de uno; escaneos con el texto pobre de un OCR anterior, leídos de nuevo; comentarios propios puestos en una página con el clic derecho; una página de índice hecha con los marcadores; Ayuda &gt; Novedades.</span></li>
   <li><span class="when">1.32.0–1.34.0<br>29–30 nov.</span><span>Las palabras, contadas; las imágenes y su resolución; una copia con los campos del formulario bloqueados o desbloqueados, o sin sus firmas; Archivo &gt; Este archivo (el PDF siguiente o el anterior de la carpeta, renombrar, enviar a la papelera); páginas de derecha a izquierda; las teclas de cada orden en Configuración &gt; Atajos; LaTeX, Pandoc y los demás programas, hallados al abrirlo desde el menú del escritorio y fijados en Configuración &gt; Programas; varios archivos abiertos a la vez, en pestañas; zoom con dos dedos; Deshacer dice qué deshace, y un aviso deshace lo borrado; el manual dentro del programa (Mayús+F1).</span></li>
+  <li><span class="when">1.35.0, 1.36.0<br>30 nov.</span><span>Los diálogos de copias y exportaciones recuerdan lo elegido; una barra Color y grosor en Anotar; Ver &gt; Pantalla completa para leer (Ctrl+F11), con las herramientas a mano; zoom en la pantalla completa de F11.</span></li>
 </ul>
