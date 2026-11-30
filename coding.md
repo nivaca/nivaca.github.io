@@ -122,6 +122,12 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   :straight (:host github :repo "nivaca/py-oxytempel")
   :hook (nxml-mode . oxytempel-mode))</code></pre>
   </li>
+
+  <li class="project" id="py-svg2tikz">
+    <h2><a href="https://github.com/{{ site.github_username }}/py-svg2tikz">py-svg2tikz: SVG drawings as clean TikZ code for LaTeX</a></h2>
+    <p class="project-role">2026 · v0.1.0 · on <a href="https://codeberg.org/{{ site.codeberg_username }}/py-svg2tikz">Codeberg</a> and <a href="https://github.com/{{ site.github_username }}/py-svg2tikz">GitHub</a></p>
+    <p><b>py-svg2tikz</b> converts SVG drawings into TikZ code for LaTeX, and tries to write the code a person would write by hand, not a heap of Bézier curves: a rectangle becomes a <code>rectangle</code>, a circle a <code>circle</code>, an arc an <code>arc</code>, text a <code>\node</code>, even when the SVG draws them as plain paths (as Inkscape does with circles), and options that repeat become named styles, named after their CSS class when they have one. It reads fills, strokes, dashes and opacities from attributes and from CSS style sheets, gives colours their xcolor or CSS names, turns gradients into PGF shadings, arrow heads into arrows.meta tips, clip paths into scopes with <code>\clip</code>, elements shown more than once into <code>pic</code>s, and images into <code>\includegraphics</code>; text keeps its anchor, size, family, bold, italics and colour, with LaTeX's special characters escaped and <code>$...$</code> kept as mathematics. Five levels of simplification make the code shorter at the cost of a small difference in the drawing, and <code>--check</code> compiles the result with LuaLaTeX. It is a command-line program with a manual in English and Spanish, and can be used from Python too; it is written in Python with the standard library alone (fontTools only to draw text as outlines), and comes as a Fedora package (in Copr), as a wheel, or from the source with Python 3.14 or later.</p>
+  </li>
 </ul>
 
 ## Other software

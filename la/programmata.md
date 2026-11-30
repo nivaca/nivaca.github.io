@@ -122,6 +122,12 @@ Programmata scribo maxime lingua [Python](https://www.python.org/): instrumenta 
   :straight (:host github :repo "nivaca/py-oxytempel")
   :hook (nxml-mode . oxytempel-mode))</code></pre>
   </li>
+
+  <li class="project" id="py-svg2tikz">
+    <h2><a href="https://github.com/{{ site.github_username }}/py-svg2tikz">py-svg2tikz: picture SVG in codicem TikZ mundum pro LaTeX converse</a></h2>
+    <p class="project-role">2026 · v0.1.0 · in <a href="https://codeberg.org/{{ site.codeberg_username }}/py-svg2tikz">Codeberg</a> et <a href="https://github.com/{{ site.github_username }}/py-svg2tikz">GitHub</a></p>
+    <p><b>py-svg2tikz</b> picturas SVG in codicem TikZ pro LaTeX convertit, et codicem scribere conatur qualem homo manu scriberet, non acervum curvarum Bézier: rectangulum fit <code>rectangle</code>, circulus <code>circle</code>, arcus <code>arc</code>, textus <code>\node</code>, etiam cum SVG ea ut simplices tractus (paths) depingit (sicut Inkscape circulos), et optiones que iterantur in stilos nominatos rediguntur, nomine classis CSS sue si quam habent. Impletiones, lineas, lineolas et opacitates ex attributis et ex foliis stilorum CSS legit, coloribus nomina sua xcolor vel CSS dat, gradus colorum in umbrationes PGF vertit, cuspides sagittarum in cuspides arrows.meta, resectiones (clip paths) in <code>scope</code> cum <code>\clip</code>, elementa sepius ostensa in <code>pic</code>, imagines in <code>\includegraphics</code>; textus ancoram, magnitudinem, familiam litterarum, litteras pingues et obliquas coloremque servat, signis specialibus LaTeX tutatis et <code>$...$</code> ut mathematica servato. Quinque gradus simplificationis codicem breviorem reddunt, parva picture differentia admissa, et <code>--check</code> effectum cum LuaLaTeX componit. Programma est linee mandatorum, cum manuali Anglico et Hispanico, quod etiam ex Python adhiberi potest; lingua Python sola bibliotheca normali scriptum est (fontTools tantum ut textus ut contorni depingatur), et ut fasciculus Fedore (in Copr), ut wheel, vel ex fontibus cum Python 3.14 aut recentiore prebetur.</p>
+  </li>
 </ul>
 
 ## Alia programmata

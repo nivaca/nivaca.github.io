@@ -122,6 +122,12 @@ Escribo programas sobre todo en [Python](https://www.python.org/): herramientas 
   :straight (:host github :repo "nivaca/py-oxytempel")
   :hook (nxml-mode . oxytempel-mode))</code></pre>
   </li>
+
+  <li class="project" id="py-svg2tikz">
+    <h2><a href="https://github.com/{{ site.github_username }}/py-svg2tikz">py-svg2tikz: dibujos SVG convertidos en código TikZ limpio para LaTeX</a></h2>
+    <p class="project-role">2026 · v0.1.0 · en <a href="https://codeberg.org/{{ site.codeberg_username }}/py-svg2tikz">Codeberg</a> y <a href="https://github.com/{{ site.github_username }}/py-svg2tikz">GitHub</a></p>
+    <p><b>py-svg2tikz</b> convierte dibujos SVG en código TikZ para LaTeX, e intenta escribir el código que una persona escribiría a mano, no un montón de curvas de Bézier: un rectángulo se vuelve <code>rectangle</code>, un círculo <code>circle</code>, un arco <code>arc</code> y un texto <code>\node</code>, aun cuando el SVG los dibuje como simples trazados (como hace Inkscape con los círculos), y las opciones que se repiten se vuelven estilos con nombre, el de su clase CSS cuando la tienen. Lee rellenos, trazos, guiones y opacidades de los atributos y de las hojas de estilo CSS, da a los colores su nombre de xcolor o de CSS, convierte los degradados en sombreados de PGF, las puntas de flecha en puntas de arrows.meta, los recortes en <code>scope</code> con <code>\clip</code>, los elementos que se muestran más de una vez en <code>pic</code> y las imágenes en <code>\includegraphics</code>; el texto conserva su anclaje, tamaño, familia, negrita, cursiva y color, con los caracteres especiales de LaTeX escapados y <code>$...$</code> conservado como matemáticas. Cinco niveles de simplificación acortan el código a costa de una pequeña diferencia en el dibujo, y <code>--check</code> compila el resultado con LuaLaTeX. Es un programa de línea de comandos, con manual en inglés y en español, y puede usarse también desde Python; está escrito en Python solo con la biblioteca estándar (fontTools únicamente para dibujar el texto como contornos), y viene como paquete de Fedora (en Copr), como wheel o desde el código fuente con Python 3.14 o posterior.</p>
+  </li>
 </ul>
 
 ## Otros programas
