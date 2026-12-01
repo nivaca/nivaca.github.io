@@ -5,7 +5,7 @@ Lee la última versión publicada de cada programa (las versiones de GitHub
 y de Codeberg, y el Visual Studio Marketplace para la extensión Schematron
 Validator) y la escribe en los tres idiomas del sitio:
 
-- la línea de cada entrada (`<p class="project-role">2026 · vX.Y · …`) en
+- la línea de cada entrada (`<p class="project-role">vX.Y · …`) en
   coding.md, es/programacion.md y la/programmata.md;
 - el recuadro de datos de las páginas de detalle (coding/*.md y sus pares
   en es/ y la/), con la fecha de la versión;
@@ -57,7 +57,8 @@ USER_AGENT = "site-version-updater"
 # variables de Liquid del sitio).
 REPO_LINK = (r"https://(?:github\.com/\{\{ site\.github_username \}\}"
              r"|codeberg\.org/\{\{ site\.codeberg_username \}\})/([A-Za-z0-9._-]+?)")
-ROLE_LINE = re.compile(r'(<p class="project-role">[^<]*?· v)([0-9][0-9.]*)( ·.*?</p>)')
+# La línea empieza por la versión («v1.2 · …»); antes llevaba el año delante.
+ROLE_LINE = re.compile(r'(<p class="project-role">(?:[^<]*?· )?v)([0-9][0-9.]*)( ·.*?</p>)')
 FACTS = re.compile(r"(<dt>(?:Version|Versión|Editio)</dt><dd>)(.*?)(</dd>)")
 FACT_PART = re.compile(r"^(?P<label>.*?)(?P<ver>\d+(?:\.\d+)+)(?P<rest>\s*\((?P<date>[^)]*)\))$")
 PROSE = re.compile(r"(\[(?P<name>[^\]]+)\]\(" + REPO_LINK + r"\)\s*\((?:version|versión|editio) )"
@@ -300,13 +301,15 @@ def role_repo(line: str) -> str | None:
 
 
 def entry_names(text: str) -> dict[str, str]:
-    """Repo -> nombre mostrado, tomado del título de cada entrada (antes de los dos puntos)."""
+    """Repo -> nombre mostrado, tomado del título más cercano antes de cada línea de versión."""
     names = {}
-    for block in re.findall(r'<li class="project.*?</li>', text, re.S):
-        title = re.search(r"<h2><a [^>]*>(.*?)</a></h2>", block, re.S)
-        role = re.search(r'<p class="project-role">.*?</p>', block, re.S)
-        if title and role and (repo := role_repo(role.group(0))):
-            names[repo] = re.sub(r"<[^>]+>", "", title.group(1)).split(":")[0].strip()
+    heads = [(m.start(), m.group(2)) for m in
+             re.finditer(r"<h([234])[^>]*><a [^>]*>(.*?)</a></h\1>", text, re.S)]
+    for role in re.finditer(r'<p class="project-role">.*?</p>', text, re.S):
+        title = [h for pos, h in heads if pos < role.start()]
+        if title and (repo := role_repo(role.group(0))):
+            # Tarjetas y programas acompañantes (h3, h4) cuentan igual.
+            names[repo] = re.sub(r"<[^>]+>", "", title[-1]).split(":")[0].strip()
     return names
 
 
