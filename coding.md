@@ -23,7 +23,7 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project project-featured" id="py-pdftools">
     <p class="feature-label">Main project</p>
     <h2><a href="https://github.com/{{ site.github_username }}/py-pdftools">py-pdftools: annotate, redact, label, impose and OCR PDF documents in one program</a></h2>
-    <p class="project-role">v1.42.3 · <span class="project-tags"><abbr title="in a window">GUI</abbr> · <abbr title="on the command line">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-pdftools">GitHub</a></p>
+    <p class="project-role">v1.45.0 · <span class="project-tags"><abbr title="in a window">GUI</abbr> · <abbr title="on the command line">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-pdftools">GitHub</a></p>
     <a class="project-shot" href="{{ "/coding/py-pdftools/" | relative_url }}"><img src="{{ "/images/py-pdftools/annotate_en.webp" | relative_url }}" alt="py-pdftools in the mode Annotate" loading="lazy"></a>
     <p><b>py-pdftools</b> edits PDF documents: it annotates and redacts them, changes their page labels, headers, footers, watermarks and the order of their pages, imposes them for printing, reads the text of their scanned pages with tesseract, and changes their text and pictures themselves. It brings together, in one window and one command line, seven programs I wrote before it (py-annotate, py-redact, py-foliation, py-imposition, py-pdfocr, pdf-word-finder and pdf2iso), and adds forms, digital signatures, passwords, bookmarks, and the combining, splitting and exporting of documents. From version 1.43.0 it also opens PDFs from the web, and a Firefox extension, “Open in py-pdftools”, sends it a PDF link or the PDF shown in a tab. It is in English and Spanish, and is written in Python with PyMuPDF, pikepdf, reportlab and PySide6; it comes as an AppImage for Linux, as Fedora and Debian packages, with an installer for Linux, or from the source with Python 3.14 or later.</p>
     <p><a class="button button-primary" href="{{ "/coding/py-pdftools/" | relative_url }}"><i class="fas fa-info-circle" aria-hidden="true"></i> More about it</a></p>
@@ -63,7 +63,7 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project" id="py-abbr">
     <h3><a href="https://github.com/{{ site.github_username }}/py-abbr">py-abbr</a></h3>
     <p class="project-tagline">An abbreviation expander for Linux, in a window of its own or in KRunner</p>
-    <p class="project-role">v4.4.0 · <span class="project-tags"><abbr title="in a window">GUI</abbr> · KRunner</span> · <a href="https://github.com/{{ site.github_username }}/py-abbr">GitHub</a></p>
+    <p class="project-role">v4.6.1 · <span class="project-tags"><abbr title="in a window">GUI</abbr> · KRunner</span> · <a href="https://github.com/{{ site.github_username }}/py-abbr">GitHub</a></p>
     <p>Type an abbreviation, press Enter, and its expansion goes to the clipboard, or is pasted where you were writing. It runs in a small window of its own, in Plasma, GNOME or other desktops, or in KRunner, and its history of the clipboard, with text and pictures, can take the place of Klipper.</p>
     <details>
       <summary>Read more</summary>
