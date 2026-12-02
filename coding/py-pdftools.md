@@ -15,7 +15,7 @@ py-pdftools edits PDF documents. It annotates and redacts them, changes their pa
 </div>
 
 <dl class="facts">
-  <dt>Version</dt><dd>1.39.1 (1 December 2026)</dd>
+  <dt>Version</dt><dd>1.42.1 (1 December 2026)</dd>
   <dt>Programs</dt><dd>a window (<code>py-pdftools-gui</code>) and a command line (<code>py-pdftools</code>)</dd>
   <dt>Interface</dt><dd>English and Spanish</dd>
   <dt>Written in</dt><dd>Python, with PyMuPDF, pikepdf, reportlab and PySide6 (Qt)</dd>
@@ -147,4 +147,7 @@ py-pdftools is young: its first version came out on 19 November 2026. The main s
   <li><span class="when">1.30.0, 1.31.0<br>29 Nov.</span><span>OCR text in Greek, Cyrillic, Hebrew or Arabic kept, no longer saved as dots; the left panel closed by dragging its border; faster with thousands of annotations and when comparing; the bookmarks saved as a text file and read back from one; scans with a poor earlier OCR read again; one's own comments put on a page with the right click; a contents page made from the bookmarks; Help &gt; What's new.</span></li>
   <li><span class="when">1.32.0–1.34.0<br>29–30 Nov.</span><span>The words counted; the pictures and their resolution; a copy with its form fields locked or unlocked, or without its signatures; File &gt; This file (the next or previous PDF of the folder, rename, trash); pages right to left; the keys of every command in Settings &gt; Shortcuts; LaTeX, Pandoc and the other programs found when started from the desktop's menu, and set in Settings &gt; Programs; several files opened at once, in tabs; pinch to zoom; Undo says what it takes back, and a notice undoes what was deleted; the manual inside the program (Shift+F1).</span></li>
   <li><span class="when">1.35.0, 1.36.0<br>30 Nov.</span><span>The dialogs of copies and exports remember their choices; a toolbar Colour and width in Annotate; View &gt; Full screen for reading (Ctrl+F11), with the tools at hand; zoom in the full screen of F11.</span></li>
+  <li><span class="when">1.37.0–1.38.1<br>30 Nov.</span><span>The program waits in the tray after File &gt; Quit, unless set otherwise; a smoother zoom; pages dragged in the thumbnails, and copied between documents; long work shows how far it has gone, and can be cancelled.</span></li>
+  <li><span class="when">1.39.0, 1.39.1<br>1 Dec.</span><span>Snapping while drawing; the pen's side button as a tool; toolbar buttons moved with Shift and a drag; brightness, contrast and gamma for faded scans; copies in reading colours, or with every font embedded; Watch a folder; View &gt; Zoom &gt; Read by columns (Ctrl+Alt+C).</span></li>
+  <li><span class="when">1.40.0–1.42.1<br>1 Dec.</span><span>Edit text keeps the text's own font, size and colour, within the margins; several bookmarks chosen at once; the keys of Okular, Skim, Evince, Papers or SumatraPDF; documents open in the mode Read; nine more colour themes; the first page sooner; no more installers for Windows and macOS in the releases.</span></li>
 </ul>

@@ -15,7 +15,7 @@ py-pdftools edita documentos PDF. Los anota y los censura, cambia sus etiquetas 
 </div>
 
 <dl class="facts">
-  <dt>Versión</dt><dd>1.39.1 (1 de diciembre de 2026)</dd>
+  <dt>Versión</dt><dd>1.42.1 (1 de diciembre de 2026)</dd>
   <dt>Programas</dt><dd>una ventana (<code>py-pdftools-gui</code>) y una línea de comandos (<code>py-pdftools</code>)</dd>
   <dt>Interfaz</dt><dd>inglés y español</dd>
   <dt>Escrito en</dt><dd>Python, con PyMuPDF, pikepdf, reportlab y PySide6 (Qt)</dd>
@@ -147,4 +147,7 @@ py-pdftools es joven: su primera versión salió el 19 de noviembre de 2026. Sig
   <li><span class="when">1.30.0, 1.31.0<br>29 nov.</span><span>El texto del OCR en griego, cirílico, hebreo o árabe, conservado y ya no guardado como puntos; el panel de la izquierda, cerrado arrastrando su borde; más rapidez con miles de anotaciones y al comparar; los marcadores guardados como archivo de texto y leídos de uno; escaneos con el texto pobre de un OCR anterior, leídos de nuevo; comentarios propios puestos en una página con el clic derecho; una página de índice hecha con los marcadores; Ayuda &gt; Novedades.</span></li>
   <li><span class="when">1.32.0–1.34.0<br>29–30 nov.</span><span>Las palabras, contadas; las imágenes y su resolución; una copia con los campos del formulario bloqueados o desbloqueados, o sin sus firmas; Archivo &gt; Este archivo (el PDF siguiente o el anterior de la carpeta, renombrar, enviar a la papelera); páginas de derecha a izquierda; las teclas de cada orden en Configuración &gt; Atajos; LaTeX, Pandoc y los demás programas, hallados al abrirlo desde el menú del escritorio y fijados en Configuración &gt; Programas; varios archivos abiertos a la vez, en pestañas; zoom con dos dedos; Deshacer dice qué deshace, y un aviso deshace lo borrado; el manual dentro del programa (Mayús+F1).</span></li>
   <li><span class="when">1.35.0, 1.36.0<br>30 nov.</span><span>Los diálogos de copias y exportaciones recuerdan lo elegido; una barra Color y grosor en Anotar; Ver &gt; Pantalla completa para leer (Ctrl+F11), con las herramientas a mano; zoom en la pantalla completa de F11.</span></li>
+  <li><span class="when">1.37.0–1.38.1<br>30 nov.</span><span>El programa sigue esperando en la bandeja después de Archivo &gt; Salir, salvo que se configure otra cosa; un zoom más suave; páginas arrastradas en las miniaturas, y copiadas entre documentos; los trabajos largos, con su avance a la vista y la opción de cancelarlos.</span></li>
+  <li><span class="when">1.39.0, 1.39.1<br>1 dic.</span><span>El ajuste al dibujar; el botón lateral del lápiz como herramienta; botones de las barras movidos con Mayús y un arrastre; brillo, contraste y gamma para los escaneos desvaídos; copias en colores de lectura, o con todas las fuentes incrustadas; Vigilar una carpeta; Ver &gt; Zoom &gt; Leer por columnas (Ctrl+Alt+C).</span></li>
+  <li><span class="when">1.40.0–1.42.1<br>1 dic.</span><span>Editar texto conserva la fuente, el tamaño y el color del propio texto, dentro de los márgenes; varios marcadores elegidos a la vez; las teclas de Okular, Skim, Evince, Papers o SumatraPDF; los documentos, abiertos en el modo Leer; nueve temas de color más; la primera página, antes; las versiones publicadas, ya sin instaladores para Windows y macOS.</span></li>
 </ul>

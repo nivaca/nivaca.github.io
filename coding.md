@@ -23,7 +23,7 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project project-featured" id="py-pdftools">
     <p class="feature-label">Main project</p>
     <h2><a href="https://github.com/{{ site.github_username }}/py-pdftools">py-pdftools: annotate, redact, label, impose and OCR PDF documents in one program</a></h2>
-    <p class="project-role">v1.39.1 · <span class="project-tags"><abbr title="in a window">GUI</abbr> · <abbr title="on the command line">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-pdftools">GitHub</a></p>
+    <p class="project-role">v1.42.1 · <span class="project-tags"><abbr title="in a window">GUI</abbr> · <abbr title="on the command line">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-pdftools">GitHub</a></p>
     <a class="project-shot" href="{{ "/coding/py-pdftools/" | relative_url }}"><img src="{{ "/images/py-pdftools/annotate_en.webp" | relative_url }}" alt="py-pdftools in the mode Annotate" loading="lazy"></a>
     <p><b>py-pdftools</b> edits PDF documents: it annotates and redacts them, changes their page labels, headers, footers, watermarks and the order of their pages, imposes them for printing, and reads the text of their scanned pages with tesseract. It brings together, in one window and one command line, seven programs I wrote before it (py-annotate, py-redact, py-foliation, py-imposition, py-pdfocr, pdf-word-finder and pdf2iso), and adds forms, digital signatures, passwords, bookmarks, and the combining, splitting and exporting of documents. It is in English and Spanish, and is written in Python with PyMuPDF, pikepdf, reportlab and PySide6; it comes as an AppImage for Linux, as Fedora and Debian packages, with installers for Linux, macOS and Windows, or from the source with Python 3.14 or later.</p>
     <p><a class="button button-primary" href="{{ "/coding/py-pdftools/" | relative_url }}"><i class="fas fa-info-circle" aria-hidden="true"></i> More about it</a></p>
@@ -57,24 +57,24 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   </li>
 </ul>
 
-<h2 class="project-group">KDE Plasma</h2>
+<h2 class="project-group">The Linux desktop</h2>
 
 <ul class="projects project-grid">
-  <li class="project" id="krunner-abbr">
-    <h3><a href="https://github.com/{{ site.github_username }}/krunner-abbr">krunner-abbr</a></h3>
-    <p class="project-tagline">Abbreviation expander for KDE Plasma</p>
-    <p class="project-role">v2.0.1 · <span class="project-tags">KRunner</span> · <a href="https://github.com/{{ site.github_username }}/krunner-abbr">GitHub</a></p>
-    <p>A KRunner plugin that expands abbreviations, kept in a TOML file, and copies the result to the clipboard. Placeholders and filters insert dates, the clipboard, Roman numerals or the BibTeX of a DOI.</p>
+  <li class="project" id="py-abbr">
+    <h3><a href="https://github.com/{{ site.github_username }}/py-abbr">py-abbr</a></h3>
+    <p class="project-tagline">An abbreviation expander for Linux, in a window of its own or in KRunner</p>
+    <p class="project-role">v4.2.0 · <span class="project-tags"><abbr title="in a window">GUI</abbr> · KRunner</span> · <a href="https://github.com/{{ site.github_username }}/py-abbr">GitHub</a></p>
+    <p>Type an abbreviation, press Enter, and its expansion goes to the clipboard, or is pasted where you were writing. It runs in a small window of its own, in Plasma, GNOME or other desktops, or in KRunner, and it keeps a history of the clipboard.</p>
     <details>
       <summary>Read more</summary>
-    <p><b>krunner-abbr</b> is a <a href="https://userbase.kde.org/Plasma/Krunner">KRunner</a> plugin for Plasma 6, written in Python, that expands abbreviations: type <code>abbr</code> and an abbreviation, press Enter, and the expansion is copied to the clipboard. Abbreviations live in a TOML file and can use placeholders for dates, the clipboard, typed text, input dialogs and shell commands, with chainable filters to clean up text (title case, unwrapping text copied from PDFs, quote conversion, sorting). It comes with examples for LaTeX and Markdown, Latin (Roman numerals, macrons), and fetching BibTeX from a DOI, plus a settings dialog with a live preview. It needs Python 3.14 or later.</p>
+    <p><b>py-abbr</b> expands abbreviations on Linux: type <code>isod</code>, press Enter, and today's date goes to the clipboard, or, with <code>|paste</code>, is pasted in the window where you were working. It runs in a small search window of its own, opened with a global shortcut in Plasma, GNOME or other desktops, and in <a href="https://userbase.kde.org/Plasma/Krunner">KRunner</a>, the launcher of KDE Plasma 6, after a keyword (<code>ex isod</code>); both use the same abbreviations. These live in one TOML file, edited by hand or in a settings dialog, and can use dates in any format and language, the clipboard, small forms that ask for data, shell commands and chainable filters (case, quotes, unwrapping text copied from PDFs), with examples for LaTeX, Latin and Spanish and for fetching BibTeX from a DOI; abbreviations can also be imported from espanso. The window also keeps its own history of the clipboard, with text and pictures, so that no other clipboard manager is needed. Until version 3 it was called krunner-abbr. It is written in Python and needs Python 3.14 or later with dbus-python and PyGObject, and PyQt6 or PySide6 for the window; it comes as a Fedora package (in Copr) or from the source.</p>
     </details>
   </li>
 
   <li class="project" id="quickview">
     <h3><a href="https://github.com/{{ site.github_username }}/QuickView">QuickView</a></h3>
     <p class="project-tagline">Quick Look-style file previews for KDE Plasma</p>
-    <p class="project-role">v1.0.4 · <span class="project-tags">KDE Plasma</span> · <a href="https://github.com/{{ site.github_username }}/QuickView">GitHub</a></p>
+    <p class="project-role">v1.1.0 · <span class="project-tags">KDE Plasma</span> · <a href="https://github.com/{{ site.github_username }}/QuickView">GitHub</a></p>
     <p>Press Space on a file in Dolphin and a preview appears: images, PDFs, EPUB books, Markdown, code, audio, video, spreadsheets and office documents. A reworked fork of Mustapha Alioglou's program.</p>
     <details>
       <summary>Read more</summary>
@@ -108,7 +108,7 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project" id="py-metronome">
     <h3><a href="https://github.com/{{ site.github_username }}/py-metronome">py-metronome</a></h3>
     <p class="project-tagline">A metronome with accents, subdivisions and tap tempo</p>
-    <p class="project-role">v0.1.1 · <span class="project-tags"><abbr title="in a window">GUI</abbr> · <abbr title="in a full-screen terminal">TUI</abbr> · <abbr title="on the command line">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-metronome">GitHub</a></p>
+    <p class="project-role">v0.1.2 · <span class="project-tags"><abbr title="in a window">GUI</abbr> · <abbr title="in a full-screen terminal">TUI</abbr> · <abbr title="on the command line">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-metronome">GitHub</a></p>
     <p>A metronome with accents, subdivisions, seven sounds and tap tempo. Each click falls on its exact sample, and an animation shows the beat.</p>
     <div class="project-companion" id="py-metronome-android">
       <h4><a href="https://github.com/{{ site.github_username }}/py-metronome-android">py-metronome for Android</a></h4>
@@ -129,7 +129,7 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project" id="py-schematron">
     <h3><a href="https://github.com/{{ site.github_username }}/py-schematron">py-schematron</a></h3>
     <p class="project-tagline">Schematron validation for TEI-XML from the terminal</p>
-    <p class="project-role">v2.7 · <span class="project-tags"><abbr title="on the command line">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-schematron">GitHub</a></p>
+    <p class="project-role">v2.8 · <span class="project-tags"><abbr title="on the command line">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-schematron">GitHub</a></p>
     <p>Checks TEI-XML documents against the Schematron rules of an ODD and reports every violation, not only the first hundred. Its JSON report drives the two editor plugins that follow.</p>
     <details>
       <summary>Read more</summary>
@@ -141,11 +141,11 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project" id="schematron-validator">
     <h3><a href="https://marketplace.visualstudio.com/items?itemName=NicolasVaughan.validate-schematron">Schematron Validator</a></h3>
     <p class="project-tagline">TEI-XML validation as you type in VS Code</p>
-    <p class="project-role">v0.12.0 · <span class="project-tags">VS Code</span> · <a href="https://marketplace.visualstudio.com/items?itemName=NicolasVaughan.validate-schematron">Marketplace</a> · <a href="https://github.com/{{ site.github_username }}/py-schematron-vscode">GitHub</a></p>
+    <p class="project-role">v0.13.0 · <span class="project-tags">VS Code</span> · <a href="https://marketplace.visualstudio.com/items?itemName=NicolasVaughan.validate-schematron">Marketplace</a> · <a href="https://github.com/{{ site.github_username }}/py-schematron-vscode">GitHub</a></p>
     <p>py-schematron in VS Code: each violation is underlined as you type and listed in the Problems panel, with the RelaxNG errors too if jing is installed.</p>
     <details>
       <summary>Read more</summary>
-    <p><b>Schematron Validator</b> is a VS Code extension that brings <a href="#py-schematron">py-schematron</a> into the editor. It checks XML and TEI files against Schematron rules (from a <code>.sch</code>, an ODD, or a RelaxNG schema with embedded rules) as you type, on open and on save, unsaved edits included. Each violation is underlined on the offending element and listed in the Problems panel, with its severity taken from the rule's <code>role</code>. If the schema is RelaxNG and <a href="https://relaxng.org/jclark/jing.html">jing</a> is installed, structural errors are added too, and badly formed XML is flagged where the broken tag was opened. The schema is found from the document's <code>&lt;?xml-model?&gt;</code> declaration or set in the settings; a status-bar indicator shows whether the file is clean, and commands let you pick the Python interpreter or re-download a schema that changed upstream. The script comes bundled; the extension needs Python 3.15 or later with <code>saxonche</code> and <code>lxml</code>, and its page walks you through installing them.</p>
+    <p><b>Schematron Validator</b> is a VS Code extension that brings <a href="#py-schematron">py-schematron</a> into the editor. It checks XML and TEI files against Schematron rules (from a <code>.sch</code>, an ODD, or a RelaxNG schema with embedded rules) as you type, on open and on save, unsaved edits included. Each violation is underlined on the offending element and listed in the Problems panel, with its severity taken from the rule's <code>role</code>. If the schema is RelaxNG and <a href="https://relaxng.org/jclark/jing.html">jing</a> is installed, structural errors are added too, and badly formed XML is flagged where the broken tag was opened. The schema is found from the document's <code>&lt;?xml-model?&gt;</code> declaration or set in the settings; a status-bar indicator shows whether the file is clean, and commands let you pick the Python interpreter or re-download a schema that changed upstream. The script comes bundled; the extension needs Python 3.15 or later with <code>saxonche</code> and <code>lxml</code>, and a command installs them.</p>
     </details>
     <p><a class="button button-primary" href="https://marketplace.visualstudio.com/items?itemName=NicolasVaughan.validate-schematron"><i class="fas fa-download" aria-hidden="true"></i> Install from the Marketplace</a></p>
   </li>
@@ -153,11 +153,11 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project" id="py-schematron-el">
     <h3><a href="https://github.com/{{ site.github_username }}/py-schematron.el">py-schematron.el</a></h3>
     <p class="project-tagline">TEI-XML validation as you type in Emacs, with Flycheck or Flymake</p>
-    <p class="project-role">v1.0.2 · <span class="project-tags">Emacs</span> · <a href="https://github.com/{{ site.github_username }}/py-schematron.el">GitHub</a></p>
+    <p class="project-role">v1.1.0 · <span class="project-tags">Emacs</span> · <a href="https://github.com/{{ site.github_username }}/py-schematron.el">GitHub</a></p>
     <p>py-schematron in Emacs, with Flycheck or Flymake: problems underlined as you type, and completion from the RelaxNG schema in nxml-mode.</p>
     <details>
       <summary>Read more</summary>
-    <p><b>py-schematron.el</b> is an Emacs package that brings <a href="#py-schematron">py-schematron</a> into the editor, with Flycheck when it is installed, or with Flymake, which comes with Emacs. It checks every buffer that has an <code>&lt;?xml-model?&gt;</code> declaration as you type, on opening and on saving; unsaved changes are checked from a private temporary copy, so the file itself is never written. Each problem is underlined, with its message when the cursor is on it and the layer that found it (Schematron, RelaxNG, or XML when the document is not well formed), and the mode line shows the counts; a report command gives the full text report of the file, each line linked to the document. When the schema is RelaxNG, it also checks the structure with <a href="https://relaxng.org/jclark/jing.html">jing</a> and hands the schema, converted with trang, to nxml-mode, so that completion offers the elements and attributes the schema allows where the cursor is. Since a schema's rules can read files and fetch URLs, it only checks documents listed in Emacs's <code>trusted-content</code>. It needs Emacs 31 or later and Python 3.15 or later with <code>saxonche</code> and <code>lxml</code>; jing and trang are optional.</p>
+    <p><b>py-schematron.el</b> is an Emacs package that brings <a href="#py-schematron">py-schematron</a> into the editor, with Flycheck when it is installed, or with Flymake, which comes with Emacs. It checks every buffer that has an <code>&lt;?xml-model?&gt;</code> declaration as you type, on opening and on saving; unsaved changes are checked from a private temporary copy, so the file itself is never written. Each problem is underlined, with its message when the cursor is on it and the layer that found it (Schematron, RelaxNG, or XML when the document is not well formed), and the mode line shows the counts; a report command gives the full text report of the file, each line linked to the document. When the schema is RelaxNG, it also checks the structure with <a href="https://relaxng.org/jclark/jing.html">jing</a> and hands the schema, converted with trang, to nxml-mode, so that completion offers the elements and attributes the schema allows where the cursor is. Since a schema's rules can read files and fetch URLs, it only checks documents listed in Emacs's <code>trusted-content</code>. It needs Emacs 31 or later and Python 3.15 or later with <code>saxonche</code> and <code>lxml</code>, which <code>M-x py-schematron-setup</code> installs; jing and trang are optional.</p>
     </details>
   </li>
 
@@ -191,12 +191,12 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
 
   <li class="project" id="py-svg2tikz">
     <h3><a href="https://github.com/{{ site.github_username }}/py-svg2tikz">py-svg2tikz</a></h3>
-    <p class="project-tagline">SVG drawings as clean TikZ code for LaTeX</p>
-    <p class="project-role">v0.5.0 · <span class="project-tags"><abbr title="on the command line">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-svg2tikz">GitHub</a></p>
-    <p>Converts SVG drawings into TikZ code that reads as if written by hand: rectangles, circles, arcs and nodes instead of Bézier curves, with named styles.</p>
+    <p class="project-tagline">SVG drawings as clean TikZ code for LaTeX, and back</p>
+    <p class="project-role">v0.5.1 · <span class="project-tags"><abbr title="in a window">GUI</abbr> · <abbr title="on the command line">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-svg2tikz">GitHub</a></p>
+    <p>Converts SVG drawings into TikZ code that reads as if written by hand: rectangles, circles, arcs and nodes instead of Bézier curves, with named styles. It also turns TikZ into SVG, and has a window that shows both drawings side by side.</p>
     <details>
       <summary>Read more</summary>
-    <p><b>py-svg2tikz</b> converts SVG drawings into TikZ code for LaTeX, and tries to write the code a person would write by hand, not a heap of Bézier curves: a rectangle becomes a <code>rectangle</code>, a circle a <code>circle</code>, an arc an <code>arc</code>, text a <code>\node</code>, even when the SVG draws them as plain paths (as Inkscape does with circles), and options that repeat become named styles, named after their CSS class when they have one. It reads fills, strokes, dashes and opacities from attributes and from CSS style sheets, gives colours their xcolor or CSS names, turns gradients into PGF shadings, arrow heads into arrows.meta tips, clip paths into scopes with <code>\clip</code>, elements shown more than once into <code>pic</code>s, and images into <code>\includegraphics</code>; text keeps its anchor, size, family, bold, italics and colour, with LaTeX's special characters escaped and <code>$...$</code> kept as mathematics. Five levels of simplification make the code shorter at the cost of a small difference in the drawing, and <code>--check</code> compiles the result with LuaLaTeX. It is a command-line program with a manual in English and Spanish, and can be used from Python too; it is written in Python with the standard library alone (fontTools only to draw text as outlines), and comes as a Fedora package (in Copr), as a wheel, or from the source with Python 3.14 or later.</p>
+    <p><b>py-svg2tikz</b> converts SVG drawings into TikZ code for LaTeX, and tries to write the code a person would write by hand, not a heap of Bézier curves: a rectangle becomes a <code>rectangle</code>, a circle a <code>circle</code>, an arc an <code>arc</code>, text a <code>\node</code>, even when the SVG draws them as plain paths (as Inkscape does with circles), and options that repeat become named styles, named after their CSS class when they have one. It reads fills, strokes, dashes and opacities from attributes and from CSS style sheets, gives colours their xcolor or CSS names, turns gradients into PGF shadings, arrow heads into arrows.meta tips, clip paths into scopes with <code>\clip</code>, elements shown more than once into <code>pic</code>s, and images into <code>\includegraphics</code>; text keeps its anchor, size, family, bold, italics and colour, with LaTeX's special characters escaped and <code>$...$</code> kept as mathematics. Five levels of simplification make the code shorter at the cost of a small difference in the drawing, and <code>--check</code> compiles the result with LuaLaTeX. It goes the other way too: TikZ code is compiled by LaTeX and written as SVG by dvisvgm. It is a command-line program, with a window (<code>py-svg2tikz-gui</code>) that shows the SVG and its TikZ side by side, converts again at each change of a setting and follows an SVG as Inkscape saves it, and it has a manual in English and Spanish and can be used from Python too. It is written in Python with the standard library alone (fontTools only to draw text as outlines, PySide6 for the window), and comes as a Fedora package (in Copr), as a wheel, or from the source with Python 3.14 or later.</p>
     </details>
   </li>
 </ul>
