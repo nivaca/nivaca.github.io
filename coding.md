@@ -28,6 +28,14 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
     <p><b>py-pdftools</b> edits PDF documents: it annotates and redacts them, changes their page labels, headers, footers, watermarks and the order of their pages, imposes them for printing, reads the text of their scanned pages with tesseract, and changes their text and pictures themselves. It brings together, in one window and one command line, seven programs I wrote before it (py-annotate, py-redact, py-foliation, py-imposition, py-pdfocr, pdf-word-finder and pdf2iso), and adds forms, digital signatures, passwords, bookmarks, and the combining, splitting and exporting of documents. From version 1.43.0 it also opens PDFs from the web, and a Firefox extension, “Open in py-pdftools”, sends it a PDF link or the PDF shown in a tab. It is in English and Spanish, and is written in Python with PyMuPDF, pikepdf, reportlab and PySide6; it comes as an AppImage for Linux, as Fedora and Debian packages, with an installer for Linux, or from the source with Python 3.14 or later.</p>
     <p><a class="button button-primary" href="{{ "/coding/py-pdftools/" | relative_url }}"><i class="fas fa-info-circle" aria-hidden="true"></i> More about it</a></p>
   </li>
+
+  <li class="project project-featured" id="py-abbr">
+    <p class="feature-label">Main project</p>
+    <h2><a href="https://github.com/{{ site.github_username }}/py-abbr">py-abbr: an abbreviation expander and clipboard history for Linux</a></h2>
+    <p class="project-role">v4.6.1 · <span class="project-tags"><abbr title="in a window">GUI</abbr> · KRunner</span> · <a href="https://github.com/{{ site.github_username }}/py-abbr">GitHub</a></p>
+    <p><b>py-abbr</b> expands abbreviations on Linux: type <code>isod</code>, press Enter, and today's date goes to the clipboard, or, with <code>|paste</code>, is pasted in the window where you were working. It runs in a small search window of its own, opened with a global shortcut in Plasma, GNOME or other desktops, and in <a href="https://userbase.kde.org/Plasma/Krunner">KRunner</a>, the launcher of KDE Plasma 6, after a keyword (<code>ex isod</code>); both use the same abbreviations. These live in one TOML file, edited by hand or in a settings dialog, and can use dates in any format and language, the clipboard, small forms that ask for data, shell commands and chainable filters (case, quotes, unwrapping text copied from PDFs), with examples for LaTeX, Latin and Spanish and for fetching BibTeX from a DOI; abbreviations can also be imported from espanso. Abbreviations are found by their names, by words of their descriptions, and by letters typed in order with others between them (<code>mcrns</code> finds <code>macrons</code>), and the window can show them by group. The window also keeps its own history of the clipboard, with text and pictures: entries can be pinned, edited, given a note, searched and pasted several at once, while passwords, what is copied in programs one excludes and big copies are never kept; in Plasma it can take the place of Klipper, with Meta+V. Until version 3 it was called krunner-abbr. It is written in Python and needs Python 3.14 or later with dbus-python and PyGObject, and PyQt6 or PySide6 for the window; it comes as a Fedora package (in Copr) or from the source.</p>
+    <p><a class="button button-primary" href="https://github.com/{{ site.github_username }}/py-abbr"><i class="fab fa-github" aria-hidden="true"></i> See it on GitHub</a></p>
+  </li>
 </ul>
 
 <h2 class="project-group">Dictionaries</h2>
@@ -60,17 +68,6 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
 <h2 class="project-group">The Linux desktop</h2>
 
 <ul class="projects project-grid">
-  <li class="project" id="py-abbr">
-    <h3><a href="https://github.com/{{ site.github_username }}/py-abbr">py-abbr</a></h3>
-    <p class="project-tagline">An abbreviation expander for Linux, in a window of its own or in KRunner</p>
-    <p class="project-role">v4.6.1 · <span class="project-tags"><abbr title="in a window">GUI</abbr> · KRunner</span> · <a href="https://github.com/{{ site.github_username }}/py-abbr">GitHub</a></p>
-    <p>Type an abbreviation, press Enter, and its expansion goes to the clipboard, or is pasted where you were writing. It runs in a small window of its own, in Plasma, GNOME or other desktops, or in KRunner, and its history of the clipboard, with text and pictures, can take the place of Klipper.</p>
-    <details>
-      <summary>Read more</summary>
-    <p><b>py-abbr</b> expands abbreviations on Linux: type <code>isod</code>, press Enter, and today's date goes to the clipboard, or, with <code>|paste</code>, is pasted in the window where you were working. It runs in a small search window of its own, opened with a global shortcut in Plasma, GNOME or other desktops, and in <a href="https://userbase.kde.org/Plasma/Krunner">KRunner</a>, the launcher of KDE Plasma 6, after a keyword (<code>ex isod</code>); both use the same abbreviations. These live in one TOML file, edited by hand or in a settings dialog, and can use dates in any format and language, the clipboard, small forms that ask for data, shell commands and chainable filters (case, quotes, unwrapping text copied from PDFs), with examples for LaTeX, Latin and Spanish and for fetching BibTeX from a DOI; abbreviations can also be imported from espanso. Abbreviations are found by their names, by words of their descriptions, and by letters typed in order with others between them (<code>mcrns</code> finds <code>macrons</code>), and the window can show them by group. The window also keeps its own history of the clipboard, with text and pictures: entries can be pinned, edited, given a note, searched and pasted several at once, while passwords, what is copied in programs one excludes and big copies are never kept; in Plasma it can take the place of Klipper, with Meta+V. Until version 3 it was called krunner-abbr. It is written in Python and needs Python 3.14 or later with dbus-python and PyGObject, and PyQt6 or PySide6 for the window; it comes as a Fedora package (in Copr) or from the source.</p>
-    </details>
-  </li>
-
   <li class="project" id="quickview">
     <h3><a href="https://github.com/{{ site.github_username }}/QuickView">QuickView</a></h3>
     <p class="project-tagline">Quick Look-style file previews for KDE Plasma</p>
