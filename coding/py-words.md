@@ -116,8 +116,7 @@ Every release is signed, and is on [GitHub](https://github.com/{{ site.github_us
 
 | System | How |
 |---|---|
-| Windows 10 or later | an installer (`.exe`), with its own Python |
-| macOS 11 or later | an installer (`.pkg`), for Apple silicon or Intel |
+| Windows, macOS | an installer built on that system from the source, with `tools/bundle-installer.py` (the README says how) |
 | Linux | an installer (`.run`), or an AppImage, both with their own Python |
 | Fedora | `sudo dnf copr enable nivaca/py-words`, then `sudo dnf install py-words` |
 | Debian, Ubuntu | a signed `.deb` package |

@@ -19,7 +19,7 @@ py-pdftools documenta PDF tractat. Ea annotat et expungit, titulos paginarum, ca
   <dt>Programmata</dt><dd>fenestra (<code>py-pdftools-gui</code>) et linea mandatorum (<code>py-pdftools</code>)</dd>
   <dt>Interfacies</dt><dd>Anglica et Hispanica</dd>
   <dt>Scriptum</dt><dd>lingua Python, cum PyMuPDF, pikepdf, reportlab et PySide6 (Qt)</dd>
-  <dt>Requirit</dt><dd>Python 3.14 aut recentiorem (AppImage, institutores pro Windows et macOS et fasciculi secum ferunt quod eis opus est); Ghostscript ad PDF/A et PDF/X, tesseract ad OCR, pyHanko ad subscriptiones digitales</dd>
+  <dt>Requirit</dt><dd>Python 3.14 aut recentiorem (AppImage, fasciculi et institutores pro Windows et macOS facti secum ferunt quod eis opus est); Ghostscript ad PDF/A et PDF/X, tesseract ad OCR, pyHanko ad subscriptiones digitales</dd>
   <dt>Licentia</dt><dd>GNU General Public License, versio 3 aut posterior</dd>
   <dt>Fontes</dt><dd>in <a href="https://github.com/{{ site.github_username }}/py-pdftools">GitHub</a></dd>
 </dl>
@@ -108,8 +108,7 @@ Omnes editiones in [GitHub](https://github.com/{{ site.github_username }}/py-pdf
 
 | Systema | Quomodo |
 |---|---|
-| Windows 10 vel posterius | institutor (`.exe`), pro uno usuario vel pro omnibus |
-| macOS 15 vel posterius, Apple silicon | imago disci (`.dmg`) |
+| Windows, macOS | institutor in ipso systemate ex fontibus factus, per `tools/bundle-installer.py` (README docet quomodo) |
 | Fedora 45 et posteriores | `sudo dnf copr enable nivaca/py-pdftools`, deinde `sudo dnf install py-pdftools` |
 | Debian 12, Ubuntu 22.04 et posteriores | fasciculus `.deb` alicuius editionis, vel meum repositorium APT obsignatum, [github.com/nivaca/apt](https://github.com/{{ site.github_username }}/apt) |
 | Quodlibet systema Linux | AppImage, quod proprium Python, Qt et bibliothecas secum fert |

@@ -19,7 +19,7 @@ py-pdftools edita documentos PDF. Los anota y los censura, cambia sus etiquetas 
   <dt>Programas</dt><dd>una ventana (<code>py-pdftools-gui</code>) y una línea de comandos (<code>py-pdftools</code>)</dd>
   <dt>Interfaz</dt><dd>inglés y español</dd>
   <dt>Escrito en</dt><dd>Python, con PyMuPDF, pikepdf, reportlab y PySide6 (Qt)</dd>
-  <dt>Requisitos</dt><dd>Python 3.14 o posterior (la AppImage, los instaladores para Windows y macOS y los paquetes traen lo que necesitan); Ghostscript para PDF/A y PDF/X, tesseract para el OCR, pyHanko para las firmas digitales</dd>
+  <dt>Requisitos</dt><dd>Python 3.14 o posterior (la AppImage, los paquetes y los instaladores que se construyen para Windows y macOS traen lo que necesitan); Ghostscript para PDF/A y PDF/X, tesseract para el OCR, pyHanko para las firmas digitales</dd>
   <dt>Licencia</dt><dd>Licencia Pública General de GNU, versión 3 o posterior</dd>
   <dt>Código</dt><dd><a href="https://github.com/{{ site.github_username }}/py-pdftools">GitHub</a></dd>
 </dl>
@@ -108,8 +108,7 @@ Cada versión se publica en [GitHub](https://github.com/{{ site.github_username 
 
 | Sistema | Cómo |
 |---|---|
-| Windows 10 o posterior | un instalador (`.exe`), para un usuario o para todos |
-| macOS 15 o posterior, Apple silicon | una imagen de disco (`.dmg`) |
+| Windows, macOS | un instalador que se construye en ese sistema a partir del código fuente, con `tools/bundle-installer.py` (el README explica cómo) |
 | Fedora 45 y posteriores | `sudo dnf copr enable nivaca/py-pdftools` y luego `sudo dnf install py-pdftools` |
 | Debian 12, Ubuntu 22.04 y posteriores | el `.deb` de una versión, o mi repositorio APT firmado, [github.com/nivaca/apt](https://github.com/{{ site.github_username }}/apt) |
 | Cualquier Linux | la AppImage, que trae su propio Python, Qt y bibliotecas |

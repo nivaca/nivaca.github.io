@@ -116,8 +116,7 @@ Omnes editiones obsignate sunt, et in [GitHub](https://github.com/{{ site.github
 
 | Systema | Quomodo |
 |---|---|
-| Windows 10 vel posterius | institutor (`.exe`), cum proprio Python |
-| macOS 11 vel posterius | institutor (`.pkg`), pro Apple silicon vel Intel |
+| Windows, macOS | institutor in ipso systemate ex fontibus factus, per `tools/bundle-installer.py` (README docet quomodo) |
 | Linux | institutor (`.run`), vel AppImage, ambo cum proprio Python |
 | Fedora | `sudo dnf copr enable nivaca/py-words`, deinde `sudo dnf install py-words` |
 | Debian, Ubuntu | fasciculus `.deb` obsignatus |

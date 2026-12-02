@@ -58,15 +58,14 @@ Cada versión está firmada y se publica en [GitHub](https://github.com/{{ site.
 
 | Sistema | Cómo |
 |---|---|
-| Windows 10 o posterior | un instalador (`.exe`), para un usuario o para todos |
-| macOS 13 o posterior | una imagen de disco (`.dmg`), para Apple silicon o Intel |
+| Windows, macOS | un instalador que se construye en ese sistema a partir del código fuente, con `tools/bundle-installer.py` (el README explica cómo) |
 | Fedora | `sudo dnf copr enable nivaca/py-slowdown` y luego `sudo dnf install py-slowdown` |
 | Debian 12, Ubuntu 22.04 y posteriores | el `.deb` de una versión, o mi repositorio APT firmado, [github.com/nivaca/apt](https://github.com/{{ site.github_username }}/apt) |
 | Cualquier Linux | un instalador (`.run`), o un AppImage, que no necesita instalarse |
 | Android 12 o posterior | la aplicación, desde sus versiones publicadas, Obtainium o F-Droid (véase arriba) |
 | Desde el código fuente | Python 3.14 o posterior y la biblioteca Rubber Band: `uv run py-slowdown`, o `install/install.sh` en Linux y macOS |
 
-Los instaladores para Windows y macOS no están firmados por Microsoft ni por Apple, así que la primera vez el sistema pregunta si se deben abrir; el README explica qué hacer.
+Un instalador hecho así no está firmado por Microsoft ni por Apple, así que la primera vez el sistema pregunta si se debe abrir; el README explica qué hacer.
 
 ## Documentación
 

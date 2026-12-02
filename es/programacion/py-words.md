@@ -116,8 +116,7 @@ Cada versión está firmada y se publica en [GitHub](https://github.com/{{ site.
 
 | Sistema | Cómo |
 |---|---|
-| Windows 10 o posterior | un instalador (`.exe`), con su propio Python |
-| macOS 11 o posterior | un instalador (`.pkg`), para Apple silicon o Intel |
+| Windows, macOS | un instalador que se construye en ese sistema a partir del código fuente, con `tools/bundle-installer.py` (el README explica cómo) |
 | Linux | un instalador (`.run`) o una AppImage, ambos con su propio Python |
 | Fedora | `sudo dnf copr enable nivaca/py-words` y luego `sudo dnf install py-words` |
 | Debian, Ubuntu | un paquete `.deb` firmado |

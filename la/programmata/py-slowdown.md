@@ -58,15 +58,14 @@ Omnis editio obsignata est, et in [GitHub](https://github.com/{{ site.github_use
 
 | Systema | Quomodo |
 |---|---|
-| Windows 10 vel posterius | institutor (`.exe`), pro uno usuario vel pro omnibus |
-| macOS 13 vel posterius | imago disci (`.dmg`), pro Apple silicon vel Intel |
+| Windows, macOS | institutor in ipso systemate ex fontibus factus, per `tools/bundle-installer.py` (README docet quomodo) |
 | Fedora | `sudo dnf copr enable nivaca/py-slowdown`, deinde `sudo dnf install py-slowdown` |
 | Debian 12, Ubuntu 22.04 et posteriores | fasciculus `.deb` editionis, vel meum repositorium APT obsignatum, [github.com/nivaca/apt](https://github.com/{{ site.github_username }}/apt) |
 | Quodlibet Linux | institutor (`.run`), vel AppImage, quod institui non oportet |
 | Android 12 vel posterius | programma, ex editionibus eius, per Obtainium vel ex F-Droid (vide supra) |
 | Ex fontibus | Python 3.14 aut recentior et bibliotheca Rubber Band: `uv run py-slowdown`, vel `install/install.sh` in Linux et macOS |
 
-Institutores pro Windows et macOS nec a Microsoft nec ab Apple obsignati sunt, ita ut prima vice systema querat an aperiendi sint; README dicit quid faciendum sit.
+Institutor sic factus nec a Microsoft nec ab Apple obsignatus est, ita ut prima vice systema querat an aperiendus sit; README dicit quid faciendum sit.
 
 ## De programmate scripta
 
