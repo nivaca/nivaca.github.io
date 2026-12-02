@@ -8,7 +8,7 @@ description: Los lenguajes de programación y las herramientas con que trabaja N
 
 ## Los lenguajes en que escribo
 
-Escribo programas sobre todo en [Python](https://www.python.org/): herramientas de línea de comandos, programas de escritorio con PySide6 (Qt) y complementos para KDE Plasma. Los scripts de Bash se encargan de las compilaciones y de las tareas menores. Buena parte de mi trabajo con textos se hace en XML: los codifico en [TEI](https://tei-c.org/), escribo personalizaciones ODD con sus esquemas RelaxNG y sus reglas Schematron, consulto los documentos con XPath y los transformo con XSLT, casi siempre a [LaTeX](https://www.latex-project.org/), que compongo con LuaLaTeX. Trabajo en [Emacs](https://www.gnu.org/software/emacs/) y escribo Emacs Lisp (Elisp) para él: mi propia configuración y paquetes como [py-schematron.el]({{ "/es/programacion/" | relative_url }}#py-schematron-el). He escrito también algo de TypeScript, para una extensión de VS Code. Mi código está en [GitHub](https://github.com/{{ site.github_username }}) y en [Codeberg](https://codeberg.org/{{ site.codeberg_username }}).
+Escribo programas sobre todo en [Python](https://www.python.org/): herramientas de línea de comandos, programas de escritorio con PySide6 (Qt) y complementos para KDE Plasma. Los scripts de Bash se encargan de las compilaciones y de las tareas menores. Buena parte de mi trabajo con textos se hace en XML: los codifico en [TEI](https://tei-c.org/), escribo personalizaciones ODD con sus esquemas RelaxNG y sus reglas Schematron, consulto los documentos con XPath y los transformo con XSLT, casi siempre a [LaTeX](https://www.latex-project.org/), que compongo con LuaLaTeX. Trabajo en [Emacs](https://www.gnu.org/software/emacs/) y escribo Emacs Lisp (Elisp) para él: mi propia configuración y paquetes como [py-schematron.el]({{ "/es/programacion/" | relative_url }}#py-schematron-el). He escrito también algo de TypeScript, para una extensión de VS Code. Mi código está en [GitHub](https://github.com/{{ site.github_username }}).
 
 ## Las herramientas que uso
 
@@ -24,7 +24,7 @@ En la terminal uso [Ghostty](https://ghostty.org/) con el shell [fish](https://f
 
 Para Python uso [uv](https://docs.astral.sh/uv/), que se ocupa de las versiones de Python, los entornos y las dependencias; para las pruebas, pytest.
 Empaqueto mis programas como RPM para Fedora (los construyo con rpmbuild y los publico en [Copr](https://copr.fedorainfracloud.org/)) y como AppImage para las demás distribuciones.
-El código está en [Codeberg](https://codeberg.org/{{ site.codeberg_username }}) y en [GitHub](https://github.com/{{ site.github_username }}), que manejo desde la terminal con git, gh y la API de Codeberg.
+El código está en [GitHub](https://github.com/{{ site.github_username }}), que manejo desde la terminal con git y gh.
 Uso [Claude Code](https://claude.com/product/claude-code) para probar y publicar código.
 
 Fuera del editor, ejecuto transformaciones XSLT y consultas XPath con [Saxon](https://www.saxonica.com/), y valido y convierto esquemas RELAX NG con [Jing](https://relaxng.org/jclark/jing.html) y [Trang](https://relaxng.org/jclark/trang.html).

@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
 """Actualiza los números de versión de la página de programación.
 
-Lee la última versión publicada de cada programa (las versiones de GitHub
-y de Codeberg, y el Visual Studio Marketplace para la extensión Schematron
-Validator) y la escribe en los tres idiomas del sitio:
+Lee la última versión publicada de cada programa (las versiones de GitHub,
+y el Visual Studio Marketplace para la extensión Schematron Validator) y la escribe en los tres idiomas del sitio:
 
 - la línea de cada entrada (`<p class="project-role">vX.Y · …`) en
   coding.md, es/programacion.md y la/programmata.md;
@@ -34,8 +33,8 @@ if sys.version_info < (3, 14):
 
 HELP = """\
 Update the version numbers of the Coding page and its detail pages, in
-English, Spanish and Latin, from the latest releases on GitHub and
-Codeberg (and the Visual Studio Marketplace for Schematron Validator).
+English, Spanish and Latin, from the latest releases on GitHub (and the
+Visual Studio Marketplace for Schematron Validator).
 Nothing is committed: check the result with `git diff`.
 
 --add-repo and --remove-repo change which repositories are checked (kept
@@ -55,8 +54,7 @@ USER_AGENT = "site-version-updater"
 
 # El enlace a un repositorio, tal como se escribe en las páginas (con las
 # variables de Liquid del sitio).
-REPO_LINK = (r"https://(?:github\.com/\{\{ site\.github_username \}\}"
-             r"|codeberg\.org/\{\{ site\.codeberg_username \}\})/([A-Za-z0-9._-]+?)")
+REPO_LINK = r"https://github\.com/\{\{ site\.github_username \}\}/([A-Za-z0-9._-]+?)"
 # La línea empieza por la versión («v1.2 · …»); antes llevaba el año delante.
 ROLE_LINE = re.compile(r'(<p class="project-role">(?:[^<]*?· )?v)([0-9][0-9.]*)( ·.*?</p>)')
 FACTS = re.compile(r"(<dt>(?:Version|Versión|Editio)</dt><dd>)(.*?)(</dd>)")
@@ -139,14 +137,14 @@ def gh_json(path: str):
 
 
 def to_date(stamp: str | None) -> date | None:
-    # Las fechas vienen en UTC (GitHub) o con su huso (Codeberg): se pasan a la hora local.
+    # GitHub da las fechas en UTC: se pasan a la hora local.
     if not stamp:
         return None
     return datetime.fromisoformat(stamp.replace("Z", "+00:00")).astimezone().date()
 
 
-def fetch_latest(repo: str, owner_gh: str, owner_cb: str) -> Latest:
-    """La versión publicada más reciente en cualquiera de los dos servidores.
+def fetch_latest(repo: str, owner_gh: str) -> Latest:
+    """La versión publicada más reciente en GitHub.
 
     Manda la última *release*: una etiqueta puede ser más vieja que la
     última versión publicada. Solo si no hay ninguna release se toma la
@@ -161,19 +159,10 @@ def fetch_latest(repo: str, owner_gh: str, owner_cb: str) -> Latest:
         if not r["draft"] and not r["prerelease"] and (v := clean_tag(r["tag_name"])):
             releases.append((vtuple(v), v, to_date(r["published_at"]), "GitHub"))
             break
-    cb_base = f"https://codeberg.org/api/v1/repos/{owner_cb}/{repo}"
-    cb_rel = http_json(f"{cb_base}/releases?limit=10") or []
-    for r in cb_rel:
-        if not r["draft"] and not r["prerelease"] and (v := clean_tag(r["tag_name"])):
-            releases.append((vtuple(v), v, to_date(r["published_at"]), "Codeberg"))
-            break
 
     for t in gh_json(f"repos/{owner_gh}/{repo}/tags?per_page=100") or []:
         if v := clean_tag(t["name"]):
             tags.append((vtuple(v), v, "GitHub tag"))
-    for t in http_json(f"{cb_base}/tags?limit=50") or []:
-        if v := clean_tag(t["name"]):
-            tags.append((vtuple(v), v, "Codeberg tag"))
 
     if releases:
         best = max(releases, key=lambda r: r[0])
@@ -191,7 +180,7 @@ def fetch_latest(repo: str, owner_gh: str, owner_cb: str) -> Latest:
     elif tags:
         best = max(tags)
         res.version, res.source = best[1], best[2] + " (no release)"
-        res.notes.append("no release on either host; version taken from the tag, date unknown")
+        res.notes.append("no release on GitHub; version taken from the tag, date unknown")
     else:
         res.notes.append("no release or tag found")
     return res
@@ -236,24 +225,19 @@ def save_repo_list(lst: dict[str, list[str]]) -> None:
     REPO_LIST.write_text(json.dumps(lst, indent=2) + "\n", encoding="utf-8")
 
 
-def repo_hosts(repo: str, owner_gh: str, owner_cb: str) -> list[str]:
-    """Where the repository exists: GitHub, Codeberg, both or neither."""
-    hosts = []
-    if gh_json(f"repos/{owner_gh}/{repo}"):
-        hosts.append("GitHub")
-    if http_json(f"https://codeberg.org/api/v1/repos/{owner_cb}/{repo}"):
-        hosts.append("Codeberg")
-    return hosts
+def repo_hosts(repo: str, owner_gh: str) -> list[str]:
+    """Whether the repository exists on GitHub."""
+    return ["GitHub"] if gh_json(f"repos/{owner_gh}/{repo}") else []
 
 
 def edit_repo_list(add: list[str], remove: list[str], on_pages: set[str],
-                   owner_gh: str, owner_cb: str) -> int:
+                   owner_gh: str) -> int:
     lst = load_repo_list()
     status = 0
     for repo in add:
-        hosts = repo_hosts(repo, owner_gh, owner_cb)
+        hosts = repo_hosts(repo, owner_gh)
         if not hosts:
-            print(f"{repo}: not found on GitHub ({owner_gh}) or Codeberg ({owner_cb}); not added",
+            print(f"{repo}: not found on GitHub ({owner_gh}); not added",
                   file=sys.stderr)
             status = 1
             continue
@@ -267,9 +251,7 @@ def edit_repo_list(add: list[str], remove: list[str], on_pages: set[str],
             continue
         else:
             lst["added"].append(repo)
-        missing = {"GitHub", "Codeberg"} - set(hosts)
-        print(f"{repo}: added (on {' and '.join(hosts)})"
-              + (f"; not on {missing.pop()}" if missing else ""))
+        print(f"{repo}: added")
     for repo in remove:
         if repo in lst["added"]:
             lst["added"].remove(repo)
@@ -286,17 +268,14 @@ def edit_repo_list(add: list[str], remove: list[str], on_pages: set[str],
 
 # --- Lectura y escritura de las páginas --------------------------------------
 
-def site_config() -> tuple[str, str]:
+def site_config() -> str:
     text = (ROOT / "_config.yml").read_text(encoding="utf-8")
-    gh = re.search(r"^github_username:\s*(\S+)", text, re.M).group(1)
-    cb = re.search(r"^codeberg_username:\s*(\S+)", text, re.M).group(1)
-    return gh, cb
+    return re.search(r"^github_username:\s*(\S+)", text, re.M).group(1)
 
 
 def role_repo(line: str) -> str | None:
-    # Se prefiere el enlace a GitHub; si no lo hay, el de Codeberg.
+    # El repositorio es el del enlace a GitHub.
     repos = re.findall(r"github\.com/\{\{ site\.github_username \}\}/([A-Za-z0-9._-]+)", line)
-    repos = repos or re.findall(r"codeberg\.org/\{\{ site\.codeberg_username \}\}/([A-Za-z0-9._-]+)", line)
     return repos[0] if repos else None
 
 
@@ -353,14 +332,14 @@ def main() -> int:
     ap.add_argument("-n", "--dry-run", action="store_true",
                     help="only report what would change; write nothing")
     ap.add_argument("--add-repo", action="append", default=[], metavar="REPO",
-                    help="also check REPO (on GitHub and Codeberg); can be repeated")
+                    help="also check REPO (on GitHub); can be repeated")
     ap.add_argument("--remove-repo", action="append", default=[], metavar="REPO",
                     help="stop checking REPO; can be repeated")
     ap.add_argument("repos", nargs="*", metavar="REPO",
                     help="check only these repositories (default: every one on the pages)")
     args = ap.parse_args()
 
-    owner_gh, owner_cb = site_config()
+    owner_gh = site_config()
     files = {rel: (ROOT / rel).read_text(encoding="utf-8") for rel in LIST_PAGES}
     details = detail_pages()
     for langs in details.values():
@@ -384,7 +363,7 @@ def main() -> int:
                 names.setdefault(repo, txt)
     on_pages = set(names)
     if args.add_repo or args.remove_repo:
-        return edit_repo_list(args.add_repo, args.remove_repo, on_pages, owner_gh, owner_cb)
+        return edit_repo_list(args.add_repo, args.remove_repo, on_pages, owner_gh)
 
     # Lo añadido se comprueba aunque no esté en las páginas; lo quitado, nunca.
     lst = load_repo_list()
@@ -400,7 +379,7 @@ def main() -> int:
 
     print(f"Checking {len(repos)} repositor{'y' if len(repos) == 1 else 'ies'}…", file=sys.stderr)
     with ThreadPoolExecutor(max_workers=8) as pool:
-        latest = dict(zip(repos, pool.map(lambda r: fetch_latest(r, owner_gh, owner_cb), repos)))
+        latest = dict(zip(repos, pool.map(lambda r: fetch_latest(r, owner_gh), repos)))
     if marketplace_repo in latest:
         latest[marketplace_repo] = fetch_marketplace(latest[marketplace_repo])
 

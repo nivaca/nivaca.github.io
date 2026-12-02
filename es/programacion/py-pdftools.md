@@ -10,7 +10,7 @@ description: py-pdftools, un programa de Nicolás Vaughan para anotar, censurar,
 py-pdftools edita documentos PDF. Los anota y los censura, cambia sus etiquetas de página, encabezados, pies de página, marcas de agua y el orden de sus páginas, los impone para imprenta y lee el texto de sus páginas escaneadas. Tiene una ventana y una línea de comandos, ambas en inglés y en español, y funciona en Linux, Windows y macOS.
 
 <div class="buttons">
-  <a class="button button-primary" href="https://codeberg.org/{{ site.codeberg_username }}/py-pdftools/releases"><i class="fas fa-download" aria-hidden="true"></i> Descargas</a>
+  <a class="button button-primary" href="https://github.com/{{ site.github_username }}/py-pdftools/releases"><i class="fas fa-download" aria-hidden="true"></i> Descargas</a>
   <a class="button" href="https://github.com/{{ site.github_username }}/py-pdftools/blob/main/docs/MANUAL_es.pdf"><i class="fas fa-file-pdf" aria-hidden="true"></i> Manual</a>
 </div>
 
@@ -21,7 +21,7 @@ py-pdftools edita documentos PDF. Los anota y los censura, cambia sus etiquetas 
   <dt>Escrito en</dt><dd>Python, con PyMuPDF, pikepdf, reportlab y PySide6 (Qt)</dd>
   <dt>Requisitos</dt><dd>Python 3.14 o posterior (la AppImage, los instaladores para Windows y macOS y los paquetes traen lo que necesitan); Ghostscript para PDF/A y PDF/X, tesseract para el OCR, pyHanko para las firmas digitales</dd>
   <dt>Licencia</dt><dd>Licencia Pública General de GNU, versión 3 o posterior</dd>
-  <dt>Código</dt><dd><a href="https://codeberg.org/{{ site.codeberg_username }}/py-pdftools">Codeberg</a> y <a href="https://github.com/{{ site.github_username }}/py-pdftools">GitHub</a></dd>
+  <dt>Código</dt><dd><a href="https://github.com/{{ site.github_username }}/py-pdftools">GitHub</a></dd>
 </dl>
 
 ## De dónde viene
@@ -104,7 +104,7 @@ py-pdftools export text book.pdf
 
 ## Instalación
 
-Cada versión se publica en [Codeberg](https://codeberg.org/{{ site.codeberg_username }}/py-pdftools/releases) y en [GitHub](https://github.com/{{ site.github_username }}/py-pdftools/releases). Cada archivo y cada etiqueta de git están firmados con la misma clave, y cada versión trae las sumas de verificación de sus archivos.
+Cada versión se publica en [GitHub](https://github.com/{{ site.github_username }}/py-pdftools/releases). Cada archivo y cada etiqueta de git están firmados con la misma clave, y cada versión trae las sumas de verificación de sus archivos.
 
 | Sistema | Cómo |
 |---|---|

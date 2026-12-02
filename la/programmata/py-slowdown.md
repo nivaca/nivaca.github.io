@@ -10,8 +10,8 @@ description: py-slowdown, programma a Nicolao Vaughan confectum quod celeritatem
 py-slowdown sonos tardius vel celerius reddit, altitudine soni non mutata. Ad musicam factum est: ad carmen meditandum et auribus discendum, eodem loco iterum atque iterum audito ea celeritate quam quis sequi possit. Documentum ut figura undarum ostenditur, instrumenta solita illud percurrunt, et signacula loca servant ad que redire libet. Que preter sonum reddendum facit, ut numeratio previa, tempus musicum vel altitudo soni per semitonia mutata, musicis destinantur; non est instrumentum ad sermonem exscribendum. In Linux, Windows et macOS operatur, et Slowdown, forma eius pro Android, eadem fere in telephono facit.
 
 <div class="buttons">
-  <a class="button button-primary" href="https://codeberg.org/{{ site.codeberg_username }}/py-slowdown/releases"><i class="fas fa-download" aria-hidden="true"></i> Fasciculi</a>
-  <a class="button" href="https://codeberg.org/{{ site.codeberg_username }}/slowdown-android/releases"><i class="fab fa-android" aria-hidden="true"></i> Programma pro Android</a>
+  <a class="button button-primary" href="https://github.com/{{ site.github_username }}/py-slowdown/releases"><i class="fas fa-download" aria-hidden="true"></i> Fasciculi</a>
+  <a class="button" href="https://github.com/{{ site.github_username }}/slowdown-android/releases"><i class="fab fa-android" aria-hidden="true"></i> Programma pro Android</a>
 </div>
 
 <dl class="facts">
@@ -21,7 +21,7 @@ py-slowdown sonos tardius vel celerius reddit, altitudine soni non mutata. Ad mu
   <dt>Interfacies</dt><dd>Anglica et Hispanica</dd>
   <dt>Requirit</dt><dd>nichil amplius, si institutores et fasciculi adhibentur (proprium Python, Qt, FFmpeg et Rubber Band secum ferunt); ex fontibus, Python 3.14 aut recentiorem et bibliothecam Rubber Band; in telephono, Android 12 aut recentiorem in instrumento ARM 64 bitorum</dd>
   <dt>Licentia</dt><dd>GNU General Public License, versio 3 aut posterior</dd>
-  <dt>Fontes</dt><dd>py-slowdown in <a href="https://codeberg.org/{{ site.codeberg_username }}/py-slowdown">Codeberg</a> et <a href="https://github.com/{{ site.github_username }}/py-slowdown">GitHub</a>; Slowdown pro Android in <a href="https://codeberg.org/{{ site.codeberg_username }}/slowdown-android">Codeberg</a> et <a href="https://github.com/{{ site.github_username }}/slowdown-android">GitHub</a></dd>
+  <dt>Fontes</dt><dd>py-slowdown in <a href="https://github.com/{{ site.github_username }}/py-slowdown">GitHub</a>; Slowdown pro Android in <a href="https://github.com/{{ site.github_username }}/slowdown-android">GitHub</a></dd>
 </dl>
 
 <figure class="screenshot">
@@ -50,11 +50,11 @@ Cuiusque documenti signacula, circulos, locum ubi relictum est et modum quo redd
 
 [Slowdown pro Android](https://github.com/{{ site.github_username }}/slowdown-android) (editio 1.8) idem programma est pro telephono. Eandem machinam habet, eadem documenta `.slx` legit et scribit, et fenestra eius eodem ordine disponitur eisdemque coloribus pingitur ac fenestra programmatis py-slowdown: figura undarum, bulle reddendi, orbiculi celeritatis, vis soni et altitudinis, et tabula signaculorum et circulorum. Tactus in figura undarum locum movet, digitus tractus percurrit, digitis contractis vel diductis figura circa eos amplificatur vel contrahitur. Celeritatem et altitudinem soni sicut programma computatri mutat, partem electam vel totum documentum sine intervallo iterat, circulos et signacula cum nominibus servat, et quomodo quodque documentum redditum sit meminit. Documenta MP3, FLAC, WAV et AIFF ipsum programma resolvit, carmen quinque minutorum dimidio secundo; ceteras formas instrumenta ipsius Android, tardius. Claviatura vel pedale cum clavibus programmatis py-slowdown operatur, et bulla auricularium sonum reddit et sistit. Tabula eius Note notam invenit, altitudinem sequitur et sonum normalem reddit, sicut programma mense impositum.
 
-Ab editione 1.2 etiam numerationem previam, modos audiendi et sonum exportandum (forma WAV vel M4A) habet, sonum quadro obscurato reddere pergit, et documenta eius `.slx` exportari et onerari possunt, vel in capsula electa, iuxta recitationes, servari. Lingua Kotlin scriptum est, machina soni lingua C++, et Android 12 aut recentiorem in instrumento ARM 64 bitorum requirit. Institui potest ex editionibus eius ([Codeberg](https://codeberg.org/{{ site.codeberg_username }}/slowdown-android/releases), [GitHub](https://github.com/{{ site.github_username }}/slowdown-android/releases)), per [Obtainium](https://github.com/ImranR98/Obtainium), vel ex meo repositorio F-Droid, [nivaca.codeberg.page/fdroid](https://nivaca.codeberg.page/fdroid/); omnes tres vie eodem fasciculo APK obsignato utuntur, ita ut quelibet renovet quod per ceteras institutum est.
+Ab editione 1.2 etiam numerationem previam, modos audiendi et sonum exportandum (forma WAV vel M4A) habet, sonum quadro obscurato reddere pergit, et documenta eius `.slx` exportari et onerari possunt, vel in capsula electa, iuxta recitationes, servari. Lingua Kotlin scriptum est, machina soni lingua C++, et Android 12 aut recentiorem in instrumento ARM 64 bitorum requirit. Institui potest ex [editionibus eius in GitHub](https://github.com/{{ site.github_username }}/slowdown-android/releases), per [Obtainium](https://github.com/ImranR98/Obtainium), vel ex meo repositorio F-Droid, [nivaca.codeberg.page/fdroid](https://nivaca.codeberg.page/fdroid/); omnes tres vie eodem fasciculo APK obsignato utuntur, ita ut quelibet renovet quod per ceteras institutum est.
 
 ## Quomodo instituatur
 
-Omnis editio obsignata est, et in [Codeberg](https://codeberg.org/{{ site.codeberg_username }}/py-slowdown/releases) et [GitHub](https://github.com/{{ site.github_username }}/py-slowdown/releases) invenitur. Institutores omnia que programma requirit secum ferunt, ita ut nichil aliud instituendum sit.
+Omnis editio obsignata est, et in [GitHub](https://github.com/{{ site.github_username }}/py-slowdown/releases) invenitur. Institutores omnia que programma requirit secum ferunt, ita ut nichil aliud instituendum sit.
 
 | Systema | Quomodo |
 |---|---|

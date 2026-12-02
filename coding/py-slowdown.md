@@ -10,8 +10,8 @@ description: py-slowdown, a player by Nicolás Vaughan that changes the speed of
 py-slowdown plays audio slower or faster without changing its pitch. It is made for music: for practising a piece and learning it by ear, hearing a passage again and again at a speed one can follow. The file is shown as a waveform, the usual player controls move through it, and bookmarks keep the places one wants to come back to. What it does besides playing, such as the count-in, the tempo or the pitch in semitones, is meant for musicians; it is not a tool for transcribing speech. It runs on Linux, Windows and macOS, and Slowdown, its Android version, does most of the same on a phone.
 
 <div class="buttons">
-  <a class="button button-primary" href="https://codeberg.org/{{ site.codeberg_username }}/py-slowdown/releases"><i class="fas fa-download" aria-hidden="true"></i> Downloads</a>
-  <a class="button" href="https://codeberg.org/{{ site.codeberg_username }}/slowdown-android/releases"><i class="fab fa-android" aria-hidden="true"></i> Android app</a>
+  <a class="button button-primary" href="https://github.com/{{ site.github_username }}/py-slowdown/releases"><i class="fas fa-download" aria-hidden="true"></i> Downloads</a>
+  <a class="button" href="https://github.com/{{ site.github_username }}/slowdown-android/releases"><i class="fab fa-android" aria-hidden="true"></i> Android app</a>
 </div>
 
 <dl class="facts">
@@ -21,7 +21,7 @@ py-slowdown plays audio slower or faster without changing its pitch. It is made 
   <dt>Interface</dt><dd>English and Spanish</dd>
   <dt>Needs</dt><dd>nothing else, with the installers and packages (they bring their own Python, Qt, FFmpeg and Rubber Band); from the source, Python 3.14 or later and the Rubber Band Library; on a phone, Android 12 or later on a 64-bit ARM device</dd>
   <dt>Licence</dt><dd>GNU General Public License, version 3 or later</dd>
-  <dt>Code</dt><dd>py-slowdown on <a href="https://codeberg.org/{{ site.codeberg_username }}/py-slowdown">Codeberg</a> and <a href="https://github.com/{{ site.github_username }}/py-slowdown">GitHub</a>; Slowdown for Android on <a href="https://codeberg.org/{{ site.codeberg_username }}/slowdown-android">Codeberg</a> and <a href="https://github.com/{{ site.github_username }}/slowdown-android">GitHub</a></dd>
+  <dt>Code</dt><dd>py-slowdown on <a href="https://github.com/{{ site.github_username }}/py-slowdown">GitHub</a>; Slowdown for Android on <a href="https://github.com/{{ site.github_username }}/slowdown-android">GitHub</a></dd>
 </dl>
 
 <figure class="screenshot">
@@ -50,11 +50,11 @@ For each file it remembers its bookmarks, its loops, the point where it was left
 
 [Slowdown for Android](https://github.com/{{ site.github_username }}/slowdown-android) (version 1.8) is the same program for a phone. It has the same engine, reads and writes the same `.slx` files, and its window is laid out and coloured like that of py-slowdown: the waveform, the player's buttons, the knobs of the speed, the volume and the pitch, and the panel of the bookmarks and the loops. A tap on the waveform moves the position, dragging scrolls, and pinching zooms around the fingers. It changes the speed and the pitch as the desktop program does, repeats a selection or the whole file without a gap, keeps loops and bookmarks with names, and remembers how each file was played. MP3, FLAC, WAV and AIFF are decoded by the app itself, a five-minute song in half a second; other formats by the codecs of Android, more slowly. A keyboard or a foot pedal works with the keys of py-slowdown, and the play button of headphones plays and pauses. Its tab Notes finds the note, follows the pitch and sounds the reference tone, as the desktop program does.
 
-Since version 1.2 it also has the count-in, the ways of hearing and the export of the audio (as WAV or M4A), plays on with the screen off, and its `.slx` files can be exported and loaded, or kept in a folder of one's choice, beside the recordings. It is written in Kotlin, with the sound engine in C++, and needs Android 12 or later on a 64-bit ARM device. It can be installed from its releases ([Codeberg](https://codeberg.org/{{ site.codeberg_username }}/slowdown-android/releases), [GitHub](https://github.com/{{ site.github_username }}/slowdown-android/releases)), with [Obtainium](https://github.com/ImranR98/Obtainium), or from my own F-Droid repository, [nivaca.codeberg.page/fdroid](https://nivaca.codeberg.page/fdroid/); all three use the same signed APK, so any one of them updates the others.
+Since version 1.2 it also has the count-in, the ways of hearing and the export of the audio (as WAV or M4A), plays on with the screen off, and its `.slx` files can be exported and loaded, or kept in a folder of one's choice, beside the recordings. It is written in Kotlin, with the sound engine in C++, and needs Android 12 or later on a 64-bit ARM device. It can be installed from its [releases on GitHub](https://github.com/{{ site.github_username }}/slowdown-android/releases), with [Obtainium](https://github.com/ImranR98/Obtainium), or from my own F-Droid repository, [nivaca.codeberg.page/fdroid](https://nivaca.codeberg.page/fdroid/); all three use the same signed APK, so any one of them updates the others.
 
 ## Installing it
 
-Every release is signed, and is on [Codeberg](https://codeberg.org/{{ site.codeberg_username }}/py-slowdown/releases) and [GitHub](https://github.com/{{ site.github_username }}/py-slowdown/releases). The installers carry all the program needs, so nothing else has to be installed.
+Every release is signed, and is on [GitHub](https://github.com/{{ site.github_username }}/py-slowdown/releases). The installers carry all the program needs, so nothing else has to be installed.
 
 | System | How |
 |---|---|

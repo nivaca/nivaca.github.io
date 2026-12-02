@@ -10,7 +10,7 @@ description: py-pdftools, programma a Nicolao Vaughan scriptum ad documenta PDF 
 py-pdftools documenta PDF tractat. Ea annotat et expungit, titulos paginarum, capita et calces, signa aquatica et ordinem paginarum mutat, ad impressionem imponit, et textum paginarum in imagines translatarum legit. Fenestram et lineam mandatorum habet, que ambe Anglice et Hispanice loquuntur, et in Linux, Windows et macOS currit.
 
 <div class="buttons">
-  <a class="button button-primary" href="https://codeberg.org/{{ site.codeberg_username }}/py-pdftools/releases"><i class="fas fa-download" aria-hidden="true"></i> Fasciculi</a>
+  <a class="button button-primary" href="https://github.com/{{ site.github_username }}/py-pdftools/releases"><i class="fas fa-download" aria-hidden="true"></i> Fasciculi</a>
   <a class="button" href="https://github.com/{{ site.github_username }}/py-pdftools/blob/main/docs/MANUAL_en.pdf"><i class="fas fa-file-pdf" aria-hidden="true"></i> Manuale</a>
 </div>
 
@@ -21,7 +21,7 @@ py-pdftools documenta PDF tractat. Ea annotat et expungit, titulos paginarum, ca
   <dt>Scriptum</dt><dd>lingua Python, cum PyMuPDF, pikepdf, reportlab et PySide6 (Qt)</dd>
   <dt>Requirit</dt><dd>Python 3.14 aut recentiorem (AppImage, institutores pro Windows et macOS et fasciculi secum ferunt quod eis opus est); Ghostscript ad PDF/A et PDF/X, tesseract ad OCR, pyHanko ad subscriptiones digitales</dd>
   <dt>Licentia</dt><dd>GNU General Public License, versio 3 aut posterior</dd>
-  <dt>Fontes</dt><dd>in <a href="https://codeberg.org/{{ site.codeberg_username }}/py-pdftools">Codeberg</a> et <a href="https://github.com/{{ site.github_username }}/py-pdftools">GitHub</a></dd>
+  <dt>Fontes</dt><dd>in <a href="https://github.com/{{ site.github_username }}/py-pdftools">GitHub</a></dd>
 </dl>
 
 ## Unde ortum sit
@@ -104,7 +104,7 @@ py-pdftools export text book.pdf
 
 ## Quomodo instituatur
 
-Omnes editiones in [Codeberg](https://codeberg.org/{{ site.codeberg_username }}/py-pdftools/releases) et [GitHub](https://github.com/{{ site.github_username }}/py-pdftools/releases) inveniuntur. Omnis fasciculus et omnis nota (tag) eadem clave obsignantur, et quelibet editio summas probatorias fasciculorum suorum habet.
+Omnes editiones in [GitHub](https://github.com/{{ site.github_username }}/py-pdftools/releases) inveniuntur. Omnis fasciculus et omnis nota (tag) eadem clave obsignantur, et quelibet editio summas probatorias fasciculorum suorum habet.
 
 | Systema | Quomodo |
 |---|---|

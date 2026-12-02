@@ -6,13 +6,13 @@ permalink: /coding/
 description: Software, scripts and programming tools by Nicolás Vaughan.
 ---
 
-I write software mostly in [Python](https://www.python.org/): command-line tools, desktop programs with PySide6 (Qt), plugins for KDE Plasma, and a few Android apps in Kotlin. Most of it grew out of my own work with Latin texts, TEI-XML, PDF documents and music. The code is on [Codeberg](https://codeberg.org/{{ site.codeberg_username }}) and [GitHub](https://github.com/{{ site.github_username }}); the languages and tools I work with have [a page of their own]({{ "/coding/tools/" | relative_url }}).
+I write software mostly in [Python](https://www.python.org/): command-line tools, desktop programs with PySide6 (Qt), plugins for KDE Plasma, and a few Android apps in Kotlin. Most of it grew out of my own work with Latin texts, TEI-XML, PDF documents and music. The code is on [GitHub](https://github.com/{{ site.github_username }}); the languages and tools I work with have [a page of their own]({{ "/coding/tools/" | relative_url }}).
 
 <ul class="projects">
   <li class="project project-featured" id="py-words">
     <p class="feature-label">Main project</p>
-    <h2><a href="https://codeberg.org/{{ site.codeberg_username }}/py-words">py-words: a Latin dictionary with morphology</a></h2>
-    <p class="project-role">v3.35 · <span class="project-tags"><abbr title="in a window">GUI</abbr> · <abbr title="in a full-screen terminal">TUI</abbr> · <abbr title="on the command line">CLI</abbr> · Web · KRunner · Android</span> · <a href="https://codeberg.org/{{ site.codeberg_username }}/py-words">Codeberg</a> · <a href="https://github.com/{{ site.github_username }}/py-words">GitHub</a></p>
+    <h2><a href="https://github.com/{{ site.github_username }}/py-words">py-words: a Latin dictionary with morphology</a></h2>
+    <p class="project-role">v3.35 · <span class="project-tags"><abbr title="in a window">GUI</abbr> · <abbr title="in a full-screen terminal">TUI</abbr> · <abbr title="on the command line">CLI</abbr> · Web · KRunner · Android</span> · <a href="https://github.com/{{ site.github_username }}/py-words">GitHub</a></p>
     <a class="project-shot" href="{{ "/coding/py-words/" | relative_url }}"><img src="{{ "/images/py-words/gui_en.webp" | relative_url }}" alt="The window of py-words in dark mode, showing the entries of perspicio" loading="lazy"></a>
     <p><b>py-words</b> is a Latin-English-Latin and Latin-Spanish-Latin dictionary written in Python. It started from William Whitaker's WORDS, but both code and data have been redesigned, and it now includes Lewis and Short's English dictionary and the Spanish ones of Echave-Sustaeta and De Miguel. It analyses inflected Latin words, and whole lines of Latin, into their forms and dictionary entries, with meanings in English or Spanish, and finds the Latin for English or Spanish words. It runs in a window, on the command line, in the terminal or in a web browser, and needs only Python 3.13 or later. It also works in KRunner, the launcher of KDE Plasma, and as an Android app that carries the whole dictionary and needs no Internet connection.</p>
     <p><a class="button button-primary" href="{{ "/py-words/" | relative_url }}"><i class="fas fa-book-open" aria-hidden="true"></i> Try it in your browser</a>
@@ -23,7 +23,7 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project project-featured" id="py-pdftools">
     <p class="feature-label">Main project</p>
     <h2><a href="https://github.com/{{ site.github_username }}/py-pdftools">py-pdftools: annotate, redact, label, impose and OCR PDF documents in one program</a></h2>
-    <p class="project-role">v1.39.1 · <span class="project-tags"><abbr title="in a window">GUI</abbr> · <abbr title="on the command line">CLI</abbr></span> · <a href="https://codeberg.org/{{ site.codeberg_username }}/py-pdftools">Codeberg</a> · <a href="https://github.com/{{ site.github_username }}/py-pdftools">GitHub</a></p>
+    <p class="project-role">v1.39.1 · <span class="project-tags"><abbr title="in a window">GUI</abbr> · <abbr title="on the command line">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-pdftools">GitHub</a></p>
     <a class="project-shot" href="{{ "/coding/py-pdftools/" | relative_url }}"><img src="{{ "/images/py-pdftools/annotate_en.webp" | relative_url }}" alt="py-pdftools in the mode Annotate" loading="lazy"></a>
     <p><b>py-pdftools</b> edits PDF documents: it annotates and redacts them, changes their page labels, headers, footers, watermarks and the order of their pages, imposes them for printing, and reads the text of their scanned pages with tesseract. It brings together, in one window and one command line, seven programs I wrote before it (py-annotate, py-redact, py-foliation, py-imposition, py-pdfocr, pdf-word-finder and pdf2iso), and adds forms, digital signatures, passwords, bookmarks, and the combining, splitting and exporting of documents. It is in English and Spanish, and is written in Python with PyMuPDF, pikepdf, reportlab and PySide6; it comes as an AppImage for Linux, as Fedora and Debian packages, with installers for Linux, macOS and Windows, or from the source with Python 3.14 or later.</p>
     <p><a class="button button-primary" href="{{ "/coding/py-pdftools/" | relative_url }}"><i class="fas fa-info-circle" aria-hidden="true"></i> More about it</a></p>
@@ -36,16 +36,16 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project" id="py-wk">
     <h3><a href="https://github.com/{{ site.github_username }}/py-wk">py-wk</a></h3>
     <p class="project-tagline">Wiktionary from the terminal or the desktop</p>
-    <p class="project-role">v1.18 · <span class="project-tags"><abbr title="on the command line">CLI</abbr> · <abbr title="in a full-screen terminal">TUI</abbr> · <abbr title="in a window">GUI</abbr></span> · <a href="https://codeberg.org/{{ site.codeberg_username }}/py-wk">Codeberg</a> · <a href="https://github.com/{{ site.github_username }}/py-wk">GitHub</a></p>
+    <p class="project-role">v1.18 · <span class="project-tags"><abbr title="on the command line">CLI</abbr> · <abbr title="in a full-screen terminal">TUI</abbr> · <abbr title="in a window">GUI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-wk">GitHub</a></p>
     <p>Looks up words in the English <a href="https://en.wiktionary.org">Wiktionary</a> without a web browser, and shows the whole entry: etymology, pronunciation, inflection tables, quotations and translations, for the languages you choose.</p>
     <div class="project-companion" id="krunner-py-wk">
       <h4><a href="https://github.com/{{ site.github_username }}/krunner-py-wk">krunner-py-wk</a></h4>
-      <p class="project-role">v1.1 · <span class="project-tags">KRunner</span> · <a href="https://codeberg.org/{{ site.codeberg_username }}/krunner-py-wk">Codeberg</a> · <a href="https://github.com/{{ site.github_username }}/krunner-py-wk">GitHub</a></p>
+      <p class="project-role">v1.1 · <span class="project-tags">KRunner</span> · <a href="https://github.com/{{ site.github_username }}/krunner-py-wk">GitHub</a></p>
       <p>py-wk in KRunner: type <code>wk</code> and a word.</p>
     </div>
     <div class="project-companion" id="wk">
       <h4><a href="https://github.com/{{ site.github_username }}/wk-android">wk: Wiktionary Reader</a></h4>
-      <p class="project-role">v1.4 · <span class="project-tags">Android</span> · <a href="https://codeberg.org/{{ site.codeberg_username }}/wk-android">Codeberg</a> · <a href="https://github.com/{{ site.github_username }}/wk-android">GitHub</a></p>
+      <p class="project-role">v1.4 · <span class="project-tags">Android</span> · <a href="https://github.com/{{ site.github_username }}/wk-android">GitHub</a></p>
       <p>A small Android app for reading Wiktionary on a phone, with the languages you prefer first.</p>
     </div>
     <details>
@@ -63,7 +63,7 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project" id="krunner-abbr">
     <h3><a href="https://github.com/{{ site.github_username }}/krunner-abbr">krunner-abbr</a></h3>
     <p class="project-tagline">Abbreviation expander for KDE Plasma</p>
-    <p class="project-role">v2.0.1 · <span class="project-tags">KRunner</span> · <a href="https://codeberg.org/{{ site.codeberg_username }}/krunner-abbr">Codeberg</a> · <a href="https://github.com/{{ site.github_username }}/krunner-abbr">GitHub</a></p>
+    <p class="project-role">v2.0.1 · <span class="project-tags">KRunner</span> · <a href="https://github.com/{{ site.github_username }}/krunner-abbr">GitHub</a></p>
     <p>A KRunner plugin that expands abbreviations, kept in a TOML file, and copies the result to the clipboard. Placeholders and filters insert dates, the clipboard, Roman numerals or the BibTeX of a DOI.</p>
     <details>
       <summary>Read more</summary>
@@ -74,7 +74,7 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project" id="quickview">
     <h3><a href="https://github.com/{{ site.github_username }}/QuickView">QuickView</a></h3>
     <p class="project-tagline">Quick Look-style file previews for KDE Plasma</p>
-    <p class="project-role">v1.0.4 · <span class="project-tags">KDE Plasma</span> · <a href="https://codeberg.org/{{ site.codeberg_username }}/QuickView">Codeberg</a> · <a href="https://github.com/{{ site.github_username }}/QuickView">GitHub</a></p>
+    <p class="project-role">v1.0.4 · <span class="project-tags">KDE Plasma</span> · <a href="https://github.com/{{ site.github_username }}/QuickView">GitHub</a></p>
     <p>Press Space on a file in Dolphin and a preview appears: images, PDFs, EPUB books, Markdown, code, audio, video, spreadsheets and office documents. A reworked fork of Mustapha Alioglou's program.</p>
     <details>
       <summary>Read more</summary>
@@ -89,7 +89,7 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project" id="py-slowdown">
     <h3><a href="https://github.com/{{ site.github_username }}/py-slowdown">py-slowdown</a></h3>
     <p class="project-tagline">Play music slower or faster without changing its pitch</p>
-    <p class="project-role">v2.1.1 · <span class="project-tags"><abbr title="in a window">GUI</abbr> · Android</span> · <a href="https://codeberg.org/{{ site.codeberg_username }}/py-slowdown">Codeberg</a> · <a href="https://github.com/{{ site.github_username }}/py-slowdown">GitHub</a></p>
+    <p class="project-role">v2.1.1 · <span class="project-tags"><abbr title="in a window">GUI</abbr> · Android</span> · <a href="https://github.com/{{ site.github_username }}/py-slowdown">GitHub</a></p>
     <p>Plays music slower or faster without changing its pitch, for practising a piece and learning it by ear. It has loops, finds the note of a passage, counts in, and has an Android version that opens the same files.</p>
     <p><a class="button button-primary" href="{{ "/coding/py-slowdown/" | relative_url }}"><i class="fas fa-info-circle" aria-hidden="true"></i> More about it</a></p>
   </li>
@@ -97,7 +97,7 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project" id="py-tuner">
     <h3><a href="https://github.com/{{ site.github_username }}/py-tuner">py-tuner</a></h3>
     <p class="project-tagline">An accurate tuner for strings, with a needle and a strobe</p>
-    <p class="project-role">v0.6.1 · <span class="project-tags"><abbr title="in a window">GUI</abbr> · <abbr title="in a full-screen terminal">TUI</abbr> · <abbr title="on the command line">CLI</abbr></span> · <a href="https://codeberg.org/{{ site.codeberg_username }}/py-tuner">Codeberg</a> · <a href="https://github.com/{{ site.github_username }}/py-tuner">GitHub</a></p>
+    <p class="project-role">v0.6.1 · <span class="project-tags"><abbr title="in a window">GUI</abbr> · <abbr title="in a full-screen terminal">TUI</abbr> · <abbr title="on the command line">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-tuner">GitHub</a></p>
     <p>A tuner for guitar, bass, double bass and violin, or chromatic, with a needle and a strobe. It finds the fundamental from all the harmonics, so even a low string heard through a small microphone tunes well.</p>
     <details>
       <summary>Read more</summary>
@@ -108,11 +108,11 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project" id="py-metronome">
     <h3><a href="https://github.com/{{ site.github_username }}/py-metronome">py-metronome</a></h3>
     <p class="project-tagline">A metronome with accents, subdivisions and tap tempo</p>
-    <p class="project-role">v0.1.1 · <span class="project-tags"><abbr title="in a window">GUI</abbr> · <abbr title="in a full-screen terminal">TUI</abbr> · <abbr title="on the command line">CLI</abbr></span> · <a href="https://codeberg.org/{{ site.codeberg_username }}/py-metronome">Codeberg</a> · <a href="https://github.com/{{ site.github_username }}/py-metronome">GitHub</a></p>
+    <p class="project-role">v0.1.1 · <span class="project-tags"><abbr title="in a window">GUI</abbr> · <abbr title="in a full-screen terminal">TUI</abbr> · <abbr title="on the command line">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-metronome">GitHub</a></p>
     <p>A metronome with accents, subdivisions, seven sounds and tap tempo. Each click falls on its exact sample, and an animation shows the beat.</p>
     <div class="project-companion" id="py-metronome-android">
       <h4><a href="https://github.com/{{ site.github_username }}/py-metronome-android">py-metronome for Android</a></h4>
-      <p class="project-role">v1.2 · <span class="project-tags">Android</span> · <a href="https://codeberg.org/{{ site.codeberg_username }}/py-metronome-android">Codeberg</a> · <a href="https://github.com/{{ site.github_username }}/py-metronome-android">GitHub</a></p>
+      <p class="project-role">v1.2 · <span class="project-tags">Android</span> · <a href="https://github.com/{{ site.github_username }}/py-metronome-android">GitHub</a></p>
       <p>The same metronome on the phone; it keeps playing with the screen off.</p>
     </div>
     <details>
@@ -129,7 +129,7 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project" id="py-schematron">
     <h3><a href="https://github.com/{{ site.github_username }}/py-schematron">py-schematron</a></h3>
     <p class="project-tagline">Schematron validation for TEI-XML from the terminal</p>
-    <p class="project-role">v2.7 · <span class="project-tags"><abbr title="on the command line">CLI</abbr></span> · <a href="https://codeberg.org/{{ site.codeberg_username }}/py-schematron">Codeberg</a> · <a href="https://github.com/{{ site.github_username }}/py-schematron">GitHub</a></p>
+    <p class="project-role">v2.7 · <span class="project-tags"><abbr title="on the command line">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-schematron">GitHub</a></p>
     <p>Checks TEI-XML documents against the Schematron rules of an ODD and reports every violation, not only the first hundred. Its JSON report drives the two editor plugins that follow.</p>
     <details>
       <summary>Read more</summary>
@@ -141,7 +141,7 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project" id="schematron-validator">
     <h3><a href="https://marketplace.visualstudio.com/items?itemName=NicolasVaughan.validate-schematron">Schematron Validator</a></h3>
     <p class="project-tagline">TEI-XML validation as you type in VS Code</p>
-    <p class="project-role">v0.12.0 · <span class="project-tags">VS Code</span> · <a href="https://marketplace.visualstudio.com/items?itemName=NicolasVaughan.validate-schematron">Marketplace</a> · <a href="https://codeberg.org/{{ site.codeberg_username }}/py-schematron-vscode">Codeberg</a> · <a href="https://github.com/{{ site.github_username }}/py-schematron-vscode">GitHub</a></p>
+    <p class="project-role">v0.12.0 · <span class="project-tags">VS Code</span> · <a href="https://marketplace.visualstudio.com/items?itemName=NicolasVaughan.validate-schematron">Marketplace</a> · <a href="https://github.com/{{ site.github_username }}/py-schematron-vscode">GitHub</a></p>
     <p>py-schematron in VS Code: each violation is underlined as you type and listed in the Problems panel, with the RelaxNG errors too if jing is installed.</p>
     <details>
       <summary>Read more</summary>
@@ -153,7 +153,7 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project" id="py-schematron-el">
     <h3><a href="https://github.com/{{ site.github_username }}/py-schematron.el">py-schematron.el</a></h3>
     <p class="project-tagline">TEI-XML validation as you type in Emacs, with Flycheck or Flymake</p>
-    <p class="project-role">v1.0.2 · <span class="project-tags">Emacs</span> · <a href="https://codeberg.org/{{ site.codeberg_username }}/py-schematron.el">Codeberg</a> · <a href="https://github.com/{{ site.github_username }}/py-schematron.el">GitHub</a></p>
+    <p class="project-role">v1.0.2 · <span class="project-tags">Emacs</span> · <a href="https://github.com/{{ site.github_username }}/py-schematron.el">GitHub</a></p>
     <p>py-schematron in Emacs, with Flycheck or Flymake: problems underlined as you type, and completion from the RelaxNG schema in nxml-mode.</p>
     <details>
       <summary>Read more</summary>
@@ -164,7 +164,7 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project" id="odd2rng">
     <h3><a href="https://github.com/{{ site.github_username }}/ODD2RNG">ODD2RNG</a></h3>
     <p class="project-tagline">RELAX NG schemas from TEI ODDs, from the command line</p>
-    <p class="project-role">v1.3 · <span class="project-tags"><abbr title="on the command line">CLI</abbr></span> · <a href="https://codeberg.org/{{ site.codeberg_username }}/ODD2RNG">Codeberg</a> · <a href="https://github.com/{{ site.github_username }}/ODD2RNG">GitHub</a></p>
+    <p class="project-role">v1.3 · <span class="project-tags"><abbr title="on the command line">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/ODD2RNG">GitHub</a></p>
     <p>Makes the RELAX NG schema of a TEI ODD from the command line, with the same two TEI transformations that oXygen runs, and says whether the schema really changed.</p>
     <details>
       <summary>Read more</summary>
@@ -175,7 +175,7 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project" id="py-oxytempel">
     <h3><a href="https://github.com/{{ site.github_username }}/py-oxytempel">py-oxytempel</a></h3>
     <p class="project-tagline">The code templates of Oxygen XML Editor in Emacs, and back</p>
-    <p class="project-role">v0.1.1 · <span class="project-tags"><abbr title="on the command line">CLI</abbr> · Emacs</span> · <a href="https://codeberg.org/{{ site.codeberg_username }}/py-oxytempel">Codeberg</a> · <a href="https://github.com/{{ site.github_username }}/py-oxytempel">GitHub</a></p>
+    <p class="project-role">v0.1.1 · <span class="project-tags"><abbr title="on the command line">CLI</abbr> · Emacs</span> · <a href="https://github.com/{{ site.github_username }}/py-oxytempel">GitHub</a></p>
     <p>Converts the code templates of Oxygen XML Editor into Tempel templates for Emacs, and back. An Emacs package makes them behave as they did in Oxygen.</p>
     <details>
       <summary>Read more</summary>
@@ -192,7 +192,7 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project" id="py-svg2tikz">
     <h3><a href="https://github.com/{{ site.github_username }}/py-svg2tikz">py-svg2tikz</a></h3>
     <p class="project-tagline">SVG drawings as clean TikZ code for LaTeX</p>
-    <p class="project-role">v0.5.0 · <span class="project-tags"><abbr title="on the command line">CLI</abbr></span> · <a href="https://codeberg.org/{{ site.codeberg_username }}/py-svg2tikz">Codeberg</a> · <a href="https://github.com/{{ site.github_username }}/py-svg2tikz">GitHub</a></p>
+    <p class="project-role">v0.5.0 · <span class="project-tags"><abbr title="on the command line">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-svg2tikz">GitHub</a></p>
     <p>Converts SVG drawings into TikZ code that reads as if written by hand: rectangles, circles, arcs and nodes instead of Bézier curves, with named styles.</p>
     <details>
       <summary>Read more</summary>

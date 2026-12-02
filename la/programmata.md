@@ -6,13 +6,13 @@ permalink: /la/programmata/
 description: Programmata, scripta et instrumenta programmandi Nicolai Vaughan.
 ---
 
-Programmata scribo maxime lingua [Python](https://www.python.org/): instrumenta ex linea mandatorum, programmata in fenestra cum PySide6 (Qt), additamenta pro KDE Plasma et pauca programmata pro Android lingua Kotlin scripta. Pleraque ex labore meo proprio circa textus Latinos, TEI-XML, documenta PDF et musicam orta sunt. Fontes in [Codeberg](https://codeberg.org/{{ site.codeberg_username }}) et in [GitHub](https://github.com/{{ site.github_username }}) reperiuntur; de linguis et instrumentis quibus utor [pagina propria]({{ "/la/programmata/instrumenta/" | relative_url }}) agit.
+Programmata scribo maxime lingua [Python](https://www.python.org/): instrumenta ex linea mandatorum, programmata in fenestra cum PySide6 (Qt), additamenta pro KDE Plasma et pauca programmata pro Android lingua Kotlin scripta. Pleraque ex labore meo proprio circa textus Latinos, TEI-XML, documenta PDF et musicam orta sunt. Fontes in [GitHub](https://github.com/{{ site.github_username }}) reperiuntur; de linguis et instrumentis quibus utor [pagina propria]({{ "/la/programmata/instrumenta/" | relative_url }}) agit.
 
 <ul class="projects">
   <li class="project project-featured" id="py-words">
     <p class="feature-label">Opus precipuum</p>
-    <h2><a href="https://codeberg.org/{{ site.codeberg_username }}/py-words">py-words: lexicon Latinum cum morphologia</a></h2>
-    <p class="project-role">v3.35 · <span class="project-tags"><abbr title="in fenestra">GUI</abbr> · <abbr title="in terminali totum quadrum occupans">TUI</abbr> · <abbr title="in linea mandatorum">CLI</abbr> · Web · KRunner · Android</span> · <a href="https://codeberg.org/{{ site.codeberg_username }}/py-words">Codeberg</a> · <a href="https://github.com/{{ site.github_username }}/py-words">GitHub</a></p>
+    <h2><a href="https://github.com/{{ site.github_username }}/py-words">py-words: lexicon Latinum cum morphologia</a></h2>
+    <p class="project-role">v3.35 · <span class="project-tags"><abbr title="in fenestra">GUI</abbr> · <abbr title="in terminali totum quadrum occupans">TUI</abbr> · <abbr title="in linea mandatorum">CLI</abbr> · Web · KRunner · Android</span> · <a href="https://github.com/{{ site.github_username }}/py-words">GitHub</a></p>
     <a class="project-shot" href="{{ "/la/programmata/py-words/" | relative_url }}"><img src="{{ "/images/py-words/gui_la.webp" | relative_url }}" alt="Fenestra py-words in modo obscuro, articulos vocis perspicio ostendens" loading="lazy"></a>
     <p><b>py-words</b> lexicon est Latino-Anglicum et Latino-Hispanicum, in utramque partem, lingua Python scriptum. Ex programmate WORDS Guillelmi Whitaker ortum est, sed et codex et data de novo ordinata sunt, et nunc lexicon Anglicum Lewis et Short continet et Hispanica Echave-Sustaeta et De Miguel. Voces Latinas declinatas vel coniugatas, et integros versus, in formas suas et lemmata resolvit, cum significationibus Anglice vel Hispanice redditis, et voces Latinas pro Anglicis aut Hispanicis invenit. In fenestra, in linea mandatorum, in terminali vel in navigatro operatur, et nichil aliud quam Python 3.13 aut recentiorem requirit. Operatur etiam in KRunner, instrumento KDE Plasma ad programmata incipienda, et ut applicatio Android, que totum lexicon secum fert nec rete requirit.</p>
     <p><a class="button button-primary" href="{{ "/py-words/" | relative_url }}"><i class="fas fa-book-open" aria-hidden="true"></i> In navigatro tuo experire</a>
@@ -23,7 +23,7 @@ Programmata scribo maxime lingua [Python](https://www.python.org/): instrumenta 
   <li class="project project-featured" id="py-pdftools">
     <p class="feature-label">Opus precipuum</p>
     <h2><a href="https://github.com/{{ site.github_username }}/py-pdftools">py-pdftools: documenta PDF uno programmate annotare, expungere, foliare, imponere et per OCR legere</a></h2>
-    <p class="project-role">v1.39.1 · <span class="project-tags"><abbr title="in fenestra">GUI</abbr> · <abbr title="in linea mandatorum">CLI</abbr></span> · <a href="https://codeberg.org/{{ site.codeberg_username }}/py-pdftools">Codeberg</a> · <a href="https://github.com/{{ site.github_username }}/py-pdftools">GitHub</a></p>
+    <p class="project-role">v1.39.1 · <span class="project-tags"><abbr title="in fenestra">GUI</abbr> · <abbr title="in linea mandatorum">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-pdftools">GitHub</a></p>
     <a class="project-shot" href="{{ "/la/programmata/py-pdftools/" | relative_url }}"><img src="{{ "/images/py-pdftools/annotate_en.webp" | relative_url }}" alt="py-pdftools in modo Annotare" loading="lazy"></a>
     <p><b>py-pdftools</b> documenta PDF tractat: ea annotat et expungit, titulos, capita et calces paginarum, signa aquatica et ordinem earum mutat, ad impressionem imponit, et textum paginarum in imagines translatarum per tesseract legit. Septem programmata que ante ipsum scripsi (py-annotate, py-redact, py-foliation, py-imposition, py-pdfocr, pdf-word-finder et pdf2iso) in una fenestra et una linea mandatorum coniungit, et eis addit formulas, subscriptiones digitales, verba arcana, signacula, et documenta coniungere, dividere et exportare. Anglice et Hispanice loquitur, et lingua Python cum PyMuPDF, pikepdf, reportlab et PySide6 scriptum est; vel ut AppImage pro Linux, vel ut fasciculus Fedore aut Debian, vel per programmata instituendi pro Linux, macOS et Windows, vel ex fontibus cum Python 3.14 aut recentiore instituitur.</p>
     <p><a class="button button-primary" href="{{ "/la/programmata/py-pdftools/" | relative_url }}"><i class="fas fa-info-circle" aria-hidden="true"></i> Plura de eo</a></p>
@@ -36,16 +36,16 @@ Programmata scribo maxime lingua [Python](https://www.python.org/): instrumenta 
   <li class="project" id="py-wk">
     <h3><a href="https://github.com/{{ site.github_username }}/py-wk">py-wk</a></h3>
     <p class="project-tagline">Victionarium ex terminali vel ex mensa</p>
-    <p class="project-role">v1.18 · <span class="project-tags"><abbr title="in linea mandatorum">CLI</abbr> · <abbr title="in terminali totum quadrum occupans">TUI</abbr> · <abbr title="in fenestra">GUI</abbr></span> · <a href="https://codeberg.org/{{ site.codeberg_username }}/py-wk">Codeberg</a> · <a href="https://github.com/{{ site.github_username }}/py-wk">GitHub</a></p>
+    <p class="project-role">v1.18 · <span class="project-tags"><abbr title="in linea mandatorum">CLI</abbr> · <abbr title="in terminali totum quadrum occupans">TUI</abbr> · <abbr title="in fenestra">GUI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-wk">GitHub</a></p>
     <p>Verba in <a href="https://en.wiktionary.org">Victionario</a> Anglico sine navigatro querit et totum articulum ostendit: etymologiam, pronuntiationem, tabulas flexionum, testimonia et translationes, in linguis quas elegeris.</p>
     <div class="project-companion" id="krunner-py-wk">
       <h4><a href="https://github.com/{{ site.github_username }}/krunner-py-wk">krunner-py-wk</a></h4>
-      <p class="project-role">v1.1 · <span class="project-tags">KRunner</span> · <a href="https://codeberg.org/{{ site.codeberg_username }}/krunner-py-wk">Codeberg</a> · <a href="https://github.com/{{ site.github_username }}/krunner-py-wk">GitHub</a></p>
+      <p class="project-role">v1.1 · <span class="project-tags">KRunner</span> · <a href="https://github.com/{{ site.github_username }}/krunner-py-wk">GitHub</a></p>
       <p>py-wk in KRunner: scribe <code>wk</code> et verbum.</p>
     </div>
     <div class="project-companion" id="wk">
       <h4><a href="https://github.com/{{ site.github_username }}/wk-android">wk: Wiktionary Reader</a></h4>
-      <p class="project-role">v1.4 · <span class="project-tags">Android</span> · <a href="https://codeberg.org/{{ site.codeberg_username }}/wk-android">Codeberg</a> · <a href="https://github.com/{{ site.github_username }}/wk-android">GitHub</a></p>
+      <p class="project-role">v1.4 · <span class="project-tags">Android</span> · <a href="https://github.com/{{ site.github_username }}/wk-android">GitHub</a></p>
       <p>Parvum programma pro Android, quo Victionarium in telephono legitur, linguis quas mavis primo loco positis.</p>
     </div>
     <details>
@@ -63,7 +63,7 @@ Programmata scribo maxime lingua [Python](https://www.python.org/): instrumenta 
   <li class="project" id="krunner-abbr">
     <h3><a href="https://github.com/{{ site.github_username }}/krunner-abbr">krunner-abbr</a></h3>
     <p class="project-tagline">Abbreviationes in KDE Plasma explicare</p>
-    <p class="project-role">v2.0.1 · <span class="project-tags">KRunner</span> · <a href="https://codeberg.org/{{ site.codeberg_username }}/krunner-abbr">Codeberg</a> · <a href="https://github.com/{{ site.github_username }}/krunner-abbr">GitHub</a></p>
+    <p class="project-role">v2.0.1 · <span class="project-tags">KRunner</span> · <a href="https://github.com/{{ site.github_username }}/krunner-abbr">GitHub</a></p>
     <p>Additamentum KRunner quod abbreviationes, in documento TOML servatas, explicat et in memoriam transcriptoriam exscribit. Loca vacua et cola dies, memoriam transcriptoriam, numeros Romanos vel BibTeX alicuius DOI inserunt.</p>
     <details>
       <summary>Plura lege</summary>
@@ -74,7 +74,7 @@ Programmata scribo maxime lingua [Python](https://www.python.org/): instrumenta 
   <li class="project" id="quickview">
     <h3><a href="https://github.com/{{ site.github_username }}/QuickView">QuickView</a></h3>
     <p class="project-tagline">Documenta in KDE Plasma celeriter inspicere</p>
-    <p class="project-role">v1.0.4 · <span class="project-tags">KDE Plasma</span> · <a href="https://codeberg.org/{{ site.codeberg_username }}/QuickView">Codeberg</a> · <a href="https://github.com/{{ site.github_username }}/QuickView">GitHub</a></p>
+    <p class="project-role">v1.0.4 · <span class="project-tags">KDE Plasma</span> · <a href="https://github.com/{{ site.github_username }}/QuickView">GitHub</a></p>
     <p>Elige documentum in Dolphin, preme clavem spatii, et prospectus apparet: imagines, PDF, libri EPUB, Markdown, codex, soni, pellicule, tabule calculatorie et documenta officii. Furca est retractata programmatis Mustaphe Alioglou.</p>
     <details>
       <summary>Plura lege</summary>
@@ -89,7 +89,7 @@ Programmata scribo maxime lingua [Python](https://www.python.org/): instrumenta 
   <li class="project" id="py-slowdown">
     <h3><a href="https://github.com/{{ site.github_username }}/py-slowdown">py-slowdown</a></h3>
     <p class="project-tagline">Musicam tardius vel celerius reddere, altitudine soni non mutata</p>
-    <p class="project-role">v2.1.1 · <span class="project-tags"><abbr title="in fenestra">GUI</abbr> · Android</span> · <a href="https://codeberg.org/{{ site.codeberg_username }}/py-slowdown">Codeberg</a> · <a href="https://github.com/{{ site.github_username }}/py-slowdown">GitHub</a></p>
+    <p class="project-role">v2.1.1 · <span class="project-tags"><abbr title="in fenestra">GUI</abbr> · Android</span> · <a href="https://github.com/{{ site.github_username }}/py-slowdown">GitHub</a></p>
     <p>Musicam tardius vel celerius reddit, altitudine soni non mutata, ut opus exerceatur et auribus discatur. Partes iterat, notam loci invenit, ante sonum numerat, et formam pro Android habet que eadem documenta aperit.</p>
     <p><a class="button button-primary" href="{{ "/la/programmata/py-slowdown/" | relative_url }}"><i class="fas fa-info-circle" aria-hidden="true"></i> Plura de eo</a></p>
   </li>
@@ -97,7 +97,7 @@ Programmata scribo maxime lingua [Python](https://www.python.org/): instrumenta 
   <li class="project" id="py-tuner">
     <h3><a href="https://github.com/{{ site.github_username }}/py-tuner">py-tuner</a></h3>
     <p class="project-tagline">Instrumentum accuratum ad chordas temperandas, cum acu et stroboscopio</p>
-    <p class="project-role">v0.6.1 · <span class="project-tags"><abbr title="in fenestra">GUI</abbr> · <abbr title="in terminali totum quadrum occupans">TUI</abbr> · <abbr title="in linea mandatorum">CLI</abbr></span> · <a href="https://codeberg.org/{{ site.codeberg_username }}/py-tuner">Codeberg</a> · <a href="https://github.com/{{ site.github_username }}/py-tuner">GitHub</a></p>
+    <p class="project-role">v0.6.1 · <span class="project-tags"><abbr title="in fenestra">GUI</abbr> · <abbr title="in terminali totum quadrum occupans">TUI</abbr> · <abbr title="in linea mandatorum">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-tuner">GitHub</a></p>
     <p>Instrumentum ad citharam, citharam gravem, contrabassum et violinam temperandam, vel chromaticum, cum acu et stroboscopio. Sonum fundamentalem ex omnibus sonis harmonicis invenit, ita ut etiam chordam gravem per parvum microphonum auditam recte legat.</p>
     <details>
       <summary>Plura lege</summary>
@@ -108,11 +108,11 @@ Programmata scribo maxime lingua [Python](https://www.python.org/): instrumenta 
   <li class="project" id="py-metronome">
     <h3><a href="https://github.com/{{ site.github_username }}/py-metronome">py-metronome</a></h3>
     <p class="project-tagline">Metronomum cum accentibus, subdivisionibus et tempore pulsando indicato</p>
-    <p class="project-role">v0.1.1 · <span class="project-tags"><abbr title="in fenestra">GUI</abbr> · <abbr title="in terminali totum quadrum occupans">TUI</abbr> · <abbr title="in linea mandatorum">CLI</abbr></span> · <a href="https://codeberg.org/{{ site.codeberg_username }}/py-metronome">Codeberg</a> · <a href="https://github.com/{{ site.github_username }}/py-metronome">GitHub</a></p>
+    <p class="project-role">v0.1.1 · <span class="project-tags"><abbr title="in fenestra">GUI</abbr> · <abbr title="in terminali totum quadrum occupans">TUI</abbr> · <abbr title="in linea mandatorum">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-metronome">GitHub</a></p>
     <p>Metronomum cum accentibus, subdivisionibus, septem sonis et tempore pulsando indicato. Quisque sonitus in ipsum punctum suum (sample) cadit, et imago mobilis ictum ostendit.</p>
     <div class="project-companion" id="py-metronome-android">
       <h4><a href="https://github.com/{{ site.github_username }}/py-metronome-android">py-metronome pro Android</a></h4>
-      <p class="project-role">v1.2 · <span class="project-tags">Android</span> · <a href="https://codeberg.org/{{ site.codeberg_username }}/py-metronome-android">Codeberg</a> · <a href="https://github.com/{{ site.github_username }}/py-metronome-android">GitHub</a></p>
+      <p class="project-role">v1.2 · <span class="project-tags">Android</span> · <a href="https://github.com/{{ site.github_username }}/py-metronome-android">GitHub</a></p>
       <p>Idem metronomum in telephono; sonare pergit etiam quadro extincto.</p>
     </div>
     <details>
@@ -129,7 +129,7 @@ Programmata scribo maxime lingua [Python](https://www.python.org/): instrumenta 
   <li class="project" id="py-schematron">
     <h3><a href="https://github.com/{{ site.github_username }}/py-schematron">py-schematron</a></h3>
     <p class="project-tagline">TEI-XML secundum Schematron ex terminali probare</p>
-    <p class="project-role">v2.7 · <span class="project-tags"><abbr title="in linea mandatorum">CLI</abbr></span> · <a href="https://codeberg.org/{{ site.codeberg_username }}/py-schematron">Codeberg</a> · <a href="https://github.com/{{ site.github_username }}/py-schematron">GitHub</a></p>
+    <p class="project-role">v2.7 · <span class="project-tags"><abbr title="in linea mandatorum">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-schematron">GitHub</a></p>
     <p>Documenta TEI-XML secundum regulas Schematron alicuius ODD probat et omnia peccata refert, non sola centum prima. Relatio eius in forma JSON duo additamenta editorum que sequuntur alit.</p>
     <details>
       <summary>Plura lege</summary>
@@ -141,7 +141,7 @@ Programmata scribo maxime lingua [Python](https://www.python.org/): instrumenta 
   <li class="project" id="schematron-validator">
     <h3><a href="https://marketplace.visualstudio.com/items?itemName=NicolasVaughan.validate-schematron">Schematron Validator</a></h3>
     <p class="project-tagline">TEI-XML in VS Code dum scribis probare</p>
-    <p class="project-role">v0.12.0 · <span class="project-tags">VS Code</span> · <a href="https://marketplace.visualstudio.com/items?itemName=NicolasVaughan.validate-schematron">Marketplace</a> · <a href="https://codeberg.org/{{ site.codeberg_username }}/py-schematron-vscode">Codeberg</a> · <a href="https://github.com/{{ site.github_username }}/py-schematron-vscode">GitHub</a></p>
+    <p class="project-role">v0.12.0 · <span class="project-tags">VS Code</span> · <a href="https://marketplace.visualstudio.com/items?itemName=NicolasVaughan.validate-schematron">Marketplace</a> · <a href="https://github.com/{{ site.github_username }}/py-schematron-vscode">GitHub</a></p>
     <p>py-schematron in VS Code: quodque peccatum dum scribis sublineatur et in tabula problematum (Problems) recensetur, una cum erroribus RelaxNG si jing institutum est.</p>
     <details>
       <summary>Plura lege</summary>
@@ -153,7 +153,7 @@ Programmata scribo maxime lingua [Python](https://www.python.org/): instrumenta 
   <li class="project" id="py-schematron-el">
     <h3><a href="https://github.com/{{ site.github_username }}/py-schematron.el">py-schematron.el</a></h3>
     <p class="project-tagline">TEI-XML in Emacs dum scribis probare, per Flycheck aut Flymake</p>
-    <p class="project-role">v1.0.2 · <span class="project-tags">Emacs</span> · <a href="https://codeberg.org/{{ site.codeberg_username }}/py-schematron.el">Codeberg</a> · <a href="https://github.com/{{ site.github_username }}/py-schematron.el">GitHub</a></p>
+    <p class="project-role">v1.0.2 · <span class="project-tags">Emacs</span> · <a href="https://github.com/{{ site.github_username }}/py-schematron.el">GitHub</a></p>
     <p>py-schematron in Emacs, per Flycheck aut Flymake: peccata dum scribis sublineat, et in nxml-mode elementa et attributa ex schemate RelaxNG proponit.</p>
     <details>
       <summary>Plura lege</summary>
@@ -164,7 +164,7 @@ Programmata scribo maxime lingua [Python](https://www.python.org/): instrumenta 
   <li class="project" id="odd2rng">
     <h3><a href="https://github.com/{{ site.github_username }}/ODD2RNG">ODD2RNG</a></h3>
     <p class="project-tagline">Schemata RELAX NG ex ODD TEI facta, ex linea mandatorum</p>
-    <p class="project-role">v1.3 · <span class="project-tags"><abbr title="in linea mandatorum">CLI</abbr></span> · <a href="https://codeberg.org/{{ site.codeberg_username }}/ODD2RNG">Codeberg</a> · <a href="https://github.com/{{ site.github_username }}/ODD2RNG">GitHub</a></p>
+    <p class="project-role">v1.3 · <span class="project-tags"><abbr title="in linea mandatorum">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/ODD2RNG">GitHub</a></p>
     <p>Schema RELAX NG alicuius ODD TEI ex linea mandatorum facit, easdem duas transformationes TEI exsequens quas oXygen, et dicit utrum schema re vera mutatum sit.</p>
     <details>
       <summary>Plura lege</summary>
@@ -175,7 +175,7 @@ Programmata scribo maxime lingua [Python](https://www.python.org/): instrumenta 
   <li class="project" id="py-oxytempel">
     <h3><a href="https://github.com/{{ site.github_username }}/py-oxytempel">py-oxytempel</a></h3>
     <p class="project-tagline">Forme codicis Oxygen XML Editor in Emacs, et retro</p>
-    <p class="project-role">v0.1.1 · <span class="project-tags"><abbr title="in linea mandatorum">CLI</abbr> · Emacs</span> · <a href="https://codeberg.org/{{ site.codeberg_username }}/py-oxytempel">Codeberg</a> · <a href="https://github.com/{{ site.github_username }}/py-oxytempel">GitHub</a></p>
+    <p class="project-role">v0.1.1 · <span class="project-tags"><abbr title="in linea mandatorum">CLI</abbr> · Emacs</span> · <a href="https://github.com/{{ site.github_username }}/py-oxytempel">GitHub</a></p>
     <p>Formas codicis Oxygen XML Editor in formas Tempel pro Emacs convertit, et e contrario. Fasciculus pro Emacs qui una cum eo prebetur efficit ut forme converse sicut in Oxygen se gerant.</p>
     <details>
       <summary>Plura lege</summary>
@@ -192,7 +192,7 @@ Programmata scribo maxime lingua [Python](https://www.python.org/): instrumenta 
   <li class="project" id="py-svg2tikz">
     <h3><a href="https://github.com/{{ site.github_username }}/py-svg2tikz">py-svg2tikz</a></h3>
     <p class="project-tagline">Delineationes SVG in codicem TikZ mundum pro LaTeX converse</p>
-    <p class="project-role">v0.5.0 · <span class="project-tags"><abbr title="in linea mandatorum">CLI</abbr></span> · <a href="https://codeberg.org/{{ site.codeberg_username }}/py-svg2tikz">Codeberg</a> · <a href="https://github.com/{{ site.github_username }}/py-svg2tikz">GitHub</a></p>
+    <p class="project-role">v0.5.0 · <span class="project-tags"><abbr title="in linea mandatorum">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-svg2tikz">GitHub</a></p>
     <p>Delineationes SVG in codicem TikZ convertit qui quasi manu scriptus videtur: rectangula, circuli, arcus et nodi pro curvis Bézier, cum stilis nominatis.</p>
     <details>
       <summary>Plura lege</summary>

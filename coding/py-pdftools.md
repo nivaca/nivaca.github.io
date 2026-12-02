@@ -10,7 +10,7 @@ description: py-pdftools, a program by Nicolás Vaughan to annotate, redact, lab
 py-pdftools edits PDF documents. It annotates and redacts them, changes their page labels, headers, footers, watermarks and the order of their pages, imposes them for printing, and reads the text of their scanned pages. It has a window and a command line, both in English and in Spanish, and runs on Linux, Windows and macOS.
 
 <div class="buttons">
-  <a class="button button-primary" href="https://codeberg.org/{{ site.codeberg_username }}/py-pdftools/releases"><i class="fas fa-download" aria-hidden="true"></i> Downloads</a>
+  <a class="button button-primary" href="https://github.com/{{ site.github_username }}/py-pdftools/releases"><i class="fas fa-download" aria-hidden="true"></i> Downloads</a>
   <a class="button" href="https://github.com/{{ site.github_username }}/py-pdftools/blob/main/docs/MANUAL_en.pdf"><i class="fas fa-file-pdf" aria-hidden="true"></i> Manual</a>
 </div>
 
@@ -21,7 +21,7 @@ py-pdftools edits PDF documents. It annotates and redacts them, changes their pa
   <dt>Written in</dt><dd>Python, with PyMuPDF, pikepdf, reportlab and PySide6 (Qt)</dd>
   <dt>Needs</dt><dd>Python 3.14 or later (the AppImage, the installers for Windows and macOS and the packages bring what they need); Ghostscript for PDF/A and PDF/X, tesseract for OCR, pyHanko for digital signatures</dd>
   <dt>Licence</dt><dd>GNU General Public License, version 3 or later</dd>
-  <dt>Code</dt><dd><a href="https://codeberg.org/{{ site.codeberg_username }}/py-pdftools">Codeberg</a> and <a href="https://github.com/{{ site.github_username }}/py-pdftools">GitHub</a></dd>
+  <dt>Code</dt><dd><a href="https://github.com/{{ site.github_username }}/py-pdftools">GitHub</a></dd>
 </dl>
 
 ## Where it comes from
@@ -104,7 +104,7 @@ py-pdftools export text book.pdf
 
 ## Installing it
 
-Every release is on [Codeberg](https://codeberg.org/{{ site.codeberg_username }}/py-pdftools/releases) and [GitHub](https://github.com/{{ site.github_username }}/py-pdftools/releases). Every file and every tag is signed with the same key, and each release has the checksums of its files.
+Every release is on [GitHub](https://github.com/{{ site.github_username }}/py-pdftools/releases). Every file and every tag is signed with the same key, and each release has the checksums of its files.
 
 | System | How |
 |---|---|

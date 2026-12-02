@@ -12,7 +12,7 @@ py-words analiza palabras latinas flexionadas, y líneas enteras de latín, en s
 <div class="buttons">
   <a class="button button-primary" href="{{ "/py-words/" | relative_url }}"><i class="fas fa-book-open" aria-hidden="true"></i> Abrir py-words en línea</a>
   <a class="button" href="https://nivaca.pythonanywhere.com/"><i class="fas fa-server" aria-hidden="true"></i> Sitio espejo</a>
-  <a class="button" href="https://codeberg.org/{{ site.codeberg_username }}/py-words/releases"><i class="fas fa-download" aria-hidden="true"></i> Descargas</a>
+  <a class="button" href="https://github.com/{{ site.github_username }}/py-words/releases"><i class="fas fa-download" aria-hidden="true"></i> Descargas</a>
 </div>
 
 <dl class="facts">
@@ -22,7 +22,7 @@ py-words analiza palabras latinas flexionadas, y líneas enteras de latín, en s
   <dt>Interfaz</dt><dd>inglés, español y latín medieval</dd>
   <dt>Requisitos</dt><dd>Python 3.13 o posterior y su biblioteca estándar, nada más (los instaladores y la AppImage traen su propio Python)</dd>
   <dt>Licencia</dt><dd>Licencia Pública General de GNU, versión 3 o posterior</dd>
-  <dt>Código</dt><dd><a href="https://codeberg.org/{{ site.codeberg_username }}/py-words">Codeberg</a> y <a href="https://github.com/{{ site.github_username }}/py-words">GitHub</a></dd>
+  <dt>Código</dt><dd><a href="https://github.com/{{ site.github_username }}/py-words">GitHub</a></dd>
 </dl>
 
 ## Qué ofrece
@@ -86,7 +86,7 @@ Todos comparten el mismo diccionario, los mismos ajustes y el mismo historial de
 
 ### En Android
 
-[py-words para Android](https://github.com/{{ site.github_username }}/py-words-android) (versión 2.11) lleva dentro el propio py-words, con sus datos y un Python 3.13 para correrlo, así que funciona en el teléfono sin internet. Un menú cambia la fuente al sitio en línea, y viceversa; las dos muestran la misma página, y al cambiar de fuente se conserva la búsqueda que hay en pantalla. La primera vez, el diccionario tarda unos segundos en cargar en el teléfono; después, menos. Desde cualquier aplicación puede consultarse una palabra o una línea de latín: se selecciona y se elige *Buscar en py-words*, o se comparte el texto con la aplicación. Está escrita en Kotlin, con Chaquopy para correr Python, y necesita Android 10 o posterior en un dispositivo ARM de 64 bits. Se instala desde sus versiones publicadas ([Codeberg](https://codeberg.org/{{ site.codeberg_username }}/py-words-android/releases), [GitHub](https://github.com/{{ site.github_username }}/py-words-android/releases)), con [Obtainium](https://github.com/ImranR98/Obtainium) o desde mi propio repositorio de F-Droid, [nivaca.codeberg.page/fdroid](https://nivaca.codeberg.page/fdroid/). Los tres usan el mismo APK firmado, de modo que cualquiera de ellos actualiza a los otros.
+[py-words para Android](https://github.com/{{ site.github_username }}/py-words-android) (versión 2.11) lleva dentro el propio py-words, con sus datos y un Python 3.13 para correrlo, así que funciona en el teléfono sin internet. Un menú cambia la fuente al sitio en línea, y viceversa; las dos muestran la misma página, y al cambiar de fuente se conserva la búsqueda que hay en pantalla. La primera vez, el diccionario tarda unos segundos en cargar en el teléfono; después, menos. Desde cualquier aplicación puede consultarse una palabra o una línea de latín: se selecciona y se elige *Buscar en py-words*, o se comparte el texto con la aplicación. Está escrita en Kotlin, con Chaquopy para correr Python, y necesita Android 10 o posterior en un dispositivo ARM de 64 bits. Se instala desde sus [versiones publicadas en GitHub](https://github.com/{{ site.github_username }}/py-words-android/releases), con [Obtainium](https://github.com/ImranR98/Obtainium) o desde mi propio repositorio de F-Droid, [nivaca.codeberg.page/fdroid](https://nivaca.codeberg.page/fdroid/). Los tres usan el mismo APK firmado, de modo que cualquiera de ellos actualiza a los otros.
 
 <figure class="screenshot phone">
   <img src="{{ "/images/py-words/android.webp" | relative_url }}" alt="py-words para Android, con el análisis de arma y la entrada del DMLBS en Logeion" loading="lazy">
@@ -112,7 +112,7 @@ Dos editores, uno en una ventana y otro en la terminal, añaden, corrigen y borr
 
 ## Instalación
 
-Cada versión está firmada y se publica en [Codeberg](https://codeberg.org/{{ site.codeberg_username }}/py-words/releases) y en [GitHub](https://github.com/{{ site.github_username }}/py-words/releases).
+Cada versión está firmada y se publica en [GitHub](https://github.com/{{ site.github_username }}/py-words/releases).
 
 | Sistema | Cómo |
 |---|---|

@@ -8,7 +8,7 @@ description: The programming languages and the tools Nicolás Vaughan works with
 
 ## What I write in
 
-I write software mostly in [Python](https://www.python.org/): command-line tools, desktop programs with PySide6 (Qt) and plugins for KDE Plasma. Bash scripts take care of the builds and the smaller jobs. Much of my work with texts is done in XML: I encode them in [TEI](https://tei-c.org/), write ODD customisations with their RelaxNG schemas and Schematron rules, query the documents with XPath and transform them with XSLT, most often into [LaTeX](https://www.latex-project.org/), which I typeset with LuaLaTeX. I work in [Emacs](https://www.gnu.org/software/emacs/), and write Emacs Lisp (Elisp) for it: my own configuration and packages such as [py-schematron.el]({{ "/coding/" | relative_url }}#py-schematron-el). I have also written some TypeScript, for a VS Code extension. My code is on [GitHub](https://github.com/{{ site.github_username }}) and [Codeberg](https://codeberg.org/{{ site.codeberg_username }}).
+I write software mostly in [Python](https://www.python.org/): command-line tools, desktop programs with PySide6 (Qt) and plugins for KDE Plasma. Bash scripts take care of the builds and the smaller jobs. Much of my work with texts is done in XML: I encode them in [TEI](https://tei-c.org/), write ODD customisations with their RelaxNG schemas and Schematron rules, query the documents with XPath and transform them with XSLT, most often into [LaTeX](https://www.latex-project.org/), which I typeset with LuaLaTeX. I work in [Emacs](https://www.gnu.org/software/emacs/), and write Emacs Lisp (Elisp) for it: my own configuration and packages such as [py-schematron.el]({{ "/coding/" | relative_url }}#py-schematron-el). I have also written some TypeScript, for a VS Code extension. My code is on [GitHub](https://github.com/{{ site.github_username }}).
 
 ## Tools I use
 
@@ -24,7 +24,7 @@ In the terminal I use [Ghostty](https://ghostty.org/) with the [fish](https://fi
 
 For Python I use [uv](https://docs.astral.sh/uv/), which takes care of the Python versions, the environments and the dependencies; for the tests, pytest.
 I package my programs as RPMs for Fedora, built with rpmbuild and published on [Copr](https://copr.fedorainfracloud.org/), and as AppImages for other distributions.
-The code is on [Codeberg](https://codeberg.org/{{ site.codeberg_username }}) and [GitHub](https://github.com/{{ site.github_username }}), which I use from the terminal with git, gh and Codeberg's API.
+The code is on [GitHub](https://github.com/{{ site.github_username }}), which I use from the terminal with git and gh.
 I use [Claude Code](https://claude.com/product/claude-code) for testing and publishing code.
 
 Outside the editor, I run XSLT transformations and XPath queries with [Saxon](https://www.saxonica.com/), and validate and convert RELAX NG schemas with [Jing](https://relaxng.org/jclark/jing.html) and [Trang](https://relaxng.org/jclark/trang.html).

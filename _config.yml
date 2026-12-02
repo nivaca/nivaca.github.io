@@ -19,7 +19,6 @@ profile_url: https://artehum.uniandes.edu.co/profesores/nicolas-vaughan/
 
 # Profile links (shown on the home page and in the footer)
 github_username:  nivaca
-codeberg_username: nivaca
 orcid_id: 0000-0002-2877-0539
 google_scholar_id:  bfRCzHMAAAAJ
 academia_url: https://uniandes.academia.edu/NicolasVaughan
@@ -33,7 +32,6 @@ social:
   links:
     - https://orcid.org/0000-0002-2877-0539
     - https://github.com/nivaca
-    - https://codeberg.org/nivaca
     - https://scholar.google.com/citations?user=bfRCzHMAAAAJ
 defaults:
   - scope:

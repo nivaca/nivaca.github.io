@@ -10,8 +10,8 @@ description: py-slowdown, un reproductor de Nicolás Vaughan que cambia la veloc
 py-slowdown reproduce audio más lento o más rápido sin cambiarle la altura. Está hecho para la música: para practicar una pieza y sacarla de oído, oyendo un pasaje una y otra vez a una velocidad que se pueda seguir. El archivo se ve como una forma de onda, los mandos de siempre lo recorren y los marcadores guardan los lugares a los que se quiere volver. Lo que hace además de reproducir, como la cuenta previa, el tempo o la altura en semitonos, está pensado para músicos; no es una herramienta para transcribir la voz hablada. Funciona en Linux, Windows y macOS, y Slowdown, su versión para Android, hace casi lo mismo en el teléfono.
 
 <div class="buttons">
-  <a class="button button-primary" href="https://codeberg.org/{{ site.codeberg_username }}/py-slowdown/releases"><i class="fas fa-download" aria-hidden="true"></i> Descargas</a>
-  <a class="button" href="https://codeberg.org/{{ site.codeberg_username }}/slowdown-android/releases"><i class="fab fa-android" aria-hidden="true"></i> Aplicación para Android</a>
+  <a class="button button-primary" href="https://github.com/{{ site.github_username }}/py-slowdown/releases"><i class="fas fa-download" aria-hidden="true"></i> Descargas</a>
+  <a class="button" href="https://github.com/{{ site.github_username }}/slowdown-android/releases"><i class="fab fa-android" aria-hidden="true"></i> Aplicación para Android</a>
 </div>
 
 <dl class="facts">
@@ -21,7 +21,7 @@ py-slowdown reproduce audio más lento o más rápido sin cambiarle la altura. E
   <dt>Interfaz</dt><dd>inglés y español</dd>
   <dt>Requisitos</dt><dd>nada más, con los instaladores y los paquetes (traen su propio Python, Qt, FFmpeg y Rubber Band); desde el código fuente, Python 3.14 o posterior y la biblioteca Rubber Band; en el teléfono, Android 12 o posterior en un dispositivo ARM de 64 bits</dd>
   <dt>Licencia</dt><dd>GNU General Public License, versión 3 o posterior</dd>
-  <dt>Código</dt><dd>py-slowdown en <a href="https://codeberg.org/{{ site.codeberg_username }}/py-slowdown">Codeberg</a> y <a href="https://github.com/{{ site.github_username }}/py-slowdown">GitHub</a>; Slowdown para Android en <a href="https://codeberg.org/{{ site.codeberg_username }}/slowdown-android">Codeberg</a> y <a href="https://github.com/{{ site.github_username }}/slowdown-android">GitHub</a></dd>
+  <dt>Código</dt><dd>py-slowdown en <a href="https://github.com/{{ site.github_username }}/py-slowdown">GitHub</a>; Slowdown para Android en <a href="https://github.com/{{ site.github_username }}/slowdown-android">GitHub</a></dd>
 </dl>
 
 <figure class="screenshot">
@@ -50,11 +50,11 @@ De cada archivo recuerda sus marcadores, sus bucles, el punto donde se dejó y c
 
 [Slowdown para Android](https://github.com/{{ site.github_username }}/slowdown-android) (versión 1.8) es el mismo programa para el teléfono. Tiene el mismo motor, lee y escribe los mismos archivos `.slx`, y su ventana está dispuesta y coloreada como la de py-slowdown: la forma de onda, los botones de la reproducción, las perillas de la velocidad, el volumen y la altura, y el panel de los marcadores y los bucles. Un toque en la forma de onda mueve la posición, arrastrar desplaza la vista y pellizcar acerca o aleja alrededor de los dedos. Cambia la velocidad y la altura como el programa de escritorio, repite una selección o el archivo entero sin cortes, guarda bucles y marcadores con nombre y recuerda cómo se tocó cada archivo. MP3, FLAC, WAV y AIFF los decodifica la aplicación misma, una canción de cinco minutos en medio segundo; los demás formatos, los códecs de Android, más despacio. Se puede usar un teclado o un pedal, con las mismas teclas que en py-slowdown, y el botón de los auriculares reproduce y pausa. Su pestaña Notas halla la nota, sigue la altura y hace sonar el tono de referencia, como el programa de escritorio.
 
-Desde la versión 1.2 tiene también la cuenta previa, las maneras de oír y la exportación del audio (en WAV o M4A), sigue sonando con la pantalla apagada, y sus archivos `.slx` pueden exportarse y cargarse, o guardarse en una carpeta elegida, junto a las grabaciones. Está escrita en Kotlin, con el motor de sonido en C++, y necesita Android 12 o posterior en un dispositivo ARM de 64 bits. Puede instalarse desde sus versiones publicadas ([Codeberg](https://codeberg.org/{{ site.codeberg_username }}/slowdown-android/releases), [GitHub](https://github.com/{{ site.github_username }}/slowdown-android/releases)), con [Obtainium](https://github.com/ImranR98/Obtainium) o desde mi propio repositorio de F-Droid, [nivaca.codeberg.page/fdroid](https://nivaca.codeberg.page/fdroid/); los tres usan el mismo APK firmado, así que cualquiera de ellos actualiza a los otros.
+Desde la versión 1.2 tiene también la cuenta previa, las maneras de oír y la exportación del audio (en WAV o M4A), sigue sonando con la pantalla apagada, y sus archivos `.slx` pueden exportarse y cargarse, o guardarse en una carpeta elegida, junto a las grabaciones. Está escrita en Kotlin, con el motor de sonido en C++, y necesita Android 12 o posterior en un dispositivo ARM de 64 bits. Se instala desde sus [versiones publicadas en GitHub](https://github.com/{{ site.github_username }}/slowdown-android/releases), con [Obtainium](https://github.com/ImranR98/Obtainium) o desde mi propio repositorio de F-Droid, [nivaca.codeberg.page/fdroid](https://nivaca.codeberg.page/fdroid/). Los tres usan el mismo APK firmado, de modo que cualquiera de ellos actualiza a los otros.
 
 ## Cómo instalarlo
 
-Cada versión está firmada y se publica en [Codeberg](https://codeberg.org/{{ site.codeberg_username }}/py-slowdown/releases) y [GitHub](https://github.com/{{ site.github_username }}/py-slowdown/releases). Los instaladores traen todo lo que el programa necesita, así que no hay que instalar nada más.
+Cada versión está firmada y se publica en [GitHub](https://github.com/{{ site.github_username }}/py-slowdown/releases). Los instaladores traen todo lo que el programa necesita, así que no hay que instalar nada más.
 
 | Sistema | Cómo |
 |---|---|
