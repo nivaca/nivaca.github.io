@@ -7,7 +7,7 @@ permalink: /es/programacion/py-pdftools/
 description: py-pdftools, un programa de Nicolás Vaughan para anotar, censurar, foliar e imponer documentos PDF y leerlos con OCR, con sus modos, su línea de comandos, cómo instalarlo y sus versiones.
 ---
 
-py-pdftools edita documentos PDF. Los anota y los censura, cambia sus etiquetas de página, encabezados, pies de página, marcas de agua y el orden de sus páginas, los impone para imprenta y lee el texto de sus páginas escaneadas. Tiene una ventana y una línea de comandos, ambas en inglés y en español, y funciona en Linux, Windows y macOS.
+py-pdftools edita documentos PDF. Los anota y los censura, cambia sus etiquetas de página, encabezados, pies de página, marcas de agua y el orden de sus páginas, los impone para imprenta, lee el texto de sus páginas escaneadas y cambia el texto y las imágenes de las páginas mismas. Tiene una ventana y una línea de comandos, ambas en inglés y en español, y funciona en Linux, Windows y macOS.
 
 <div class="buttons">
   <a class="button button-primary" href="https://github.com/{{ site.github_username }}/py-pdftools/releases"><i class="fas fa-download" aria-hidden="true"></i> Descargas</a>
@@ -15,7 +15,7 @@ py-pdftools edita documentos PDF. Los anota y los censura, cambia sus etiquetas 
 </div>
 
 <dl class="facts">
-  <dt>Versión</dt><dd>1.42.1 (1 de diciembre de 2026)</dd>
+  <dt>Versión</dt><dd>1.42.3 (2 de diciembre de 2026)</dd>
   <dt>Programas</dt><dd>una ventana (<code>py-pdftools-gui</code>) y una línea de comandos (<code>py-pdftools</code>)</dd>
   <dt>Interfaz</dt><dd>inglés y español</dd>
   <dt>Escrito en</dt><dd>Python, con PyMuPDF, pikepdf, reportlab y PySide6 (Qt)</dd>
@@ -81,9 +81,12 @@ py-pdftools hace también muchas cosas que no hacía ninguno de los programas an
 - combina archivos, o algunas de sus páginas, hace PDF de imágenes, divide documentos (cada tantas páginas, en sus marcadores o por tamaño) y ordena las páginas en una cuadrícula de miniaturas grandes;
 - exporta las páginas como imágenes, las imágenes del documento o su texto (Markdown, HTML o texto simple), y hace copias más pequeñas o copias como otra versión de PDF;
 - compara dos PDF página por página, y aplica los mismos pasos (OCR, un encabezado, una marca de agua, un tamaño menor, PDF/A) a muchos archivos a la vez;
+- cambia la página misma: su texto, sus imágenes y sus dibujos pueden moverse, cambiar de tamaño o de color, borrarse o reemplazarse, y Editar texto reescribe palabras con la fuente, el tamaño y el color del propio texto;
 - encuentra las páginas en que aparece cada palabra de una lista, según sus etiquetas, en renglones listos para el índice de un libro.
 
 La ventana abre los documentos en pestañas, puede mostrar dos lado a lado y tiene una búsqueda rápida que encuentra a cada letra que se escribe. Puede seguir funcionando en segundo plano, con un icono en la bandeja, para que los documentos se abran al instante.
+
+Desde la versión 1.43.0, Archivo &gt; Abrir un PDF en línea baja un PDF desde su dirección web y lo abre, después de examinarlo con ClamAV si Configuración &gt; Documentos lo pide. Una extensión de Firefox, «Abrir en py-pdftools», añade *Abrir el enlace en py-pdftools* al menú de los enlaces y un botón que abre el PDF que muestra la pestaña. Firefox baja el archivo por sí mismo, de modo que un sitio en el que usted haya iniciado sesión funciona como en el navegador, y se lo da a un pequeño puente que se instala con el programa y lo abre en la ventana. La extensión viene con cada versión, firmada por Mozilla; funciona con el Firefox de los paquetes de la distribución o de Mozilla, no con el Snap ni con el Flatpak, que no pueden iniciar programas fuera de su caja.
 
 ## La línea de comandos
 
@@ -148,5 +151,5 @@ py-pdftools es joven: su primera versión salió el 19 de noviembre de 2026. Sig
   <li><span class="when">1.35.0, 1.36.0<br>30 nov.</span><span>Los diálogos de copias y exportaciones recuerdan lo elegido; una barra Color y grosor en Anotar; Ver &gt; Pantalla completa para leer (Ctrl+F11), con las herramientas a mano; zoom en la pantalla completa de F11.</span></li>
   <li><span class="when">1.37.0–1.38.1<br>30 nov.</span><span>El programa sigue esperando en la bandeja después de Archivo &gt; Salir, salvo que se configure otra cosa; un zoom más suave; páginas arrastradas en las miniaturas, y copiadas entre documentos; los trabajos largos, con su avance a la vista y la opción de cancelarlos.</span></li>
   <li><span class="when">1.39.0, 1.39.1<br>1 dic.</span><span>El ajuste al dibujar; el botón lateral del lápiz como herramienta; botones de las barras movidos con Mayús y un arrastre; brillo, contraste y gamma para los escaneos desvaídos; copias en colores de lectura, o con todas las fuentes incrustadas; Vigilar una carpeta; Ver &gt; Zoom &gt; Leer por columnas (Ctrl+Alt+C).</span></li>
-  <li><span class="when">1.40.0–1.42.1<br>1 dic.</span><span>Editar texto conserva la fuente, el tamaño y el color del propio texto, dentro de los márgenes; varios marcadores elegidos a la vez; las teclas de Okular, Skim, Evince, Papers o SumatraPDF; los documentos, abiertos en el modo Leer; nueve temas de color más; la primera página, antes; las versiones publicadas, ya sin instaladores para Windows y macOS.</span></li>
+  <li><span class="when">1.40.0–1.42.3<br>1–2 dic.</span><span>Editar texto conserva la fuente, el tamaño y el color del propio texto, dentro de los márgenes; varios marcadores elegidos a la vez; las teclas de Okular, Skim, Evince, Papers o SumatraPDF; los documentos, abiertos en el modo Leer; nueve temas de color más; la primera página, antes; las versiones publicadas, ya sin instaladores para Windows y macOS, y solo en GitHub; los documentos con muchos enlaces, abiertos antes.</span></li>
 </ul>

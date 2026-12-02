@@ -154,11 +154,14 @@ def fetch_latest(repo: str, owner_gh: str) -> Latest:
     releases: list[tuple[tuple[int, ...], str, date | None, str]] = []
     tags: list[tuple[tuple[int, ...], str, str]] = []
 
-    gh_rel = gh_json(f"repos/{owner_gh}/{repo}/releases?per_page=10") or []
+    # GitHub no siempre pone primero la más nueva: se toma la versión más alta.
+    gh_rel = gh_json(f"repos/{owner_gh}/{repo}/releases?per_page=20") or []
+    # La lista puede tardar en mostrar una versión recién publicada; «latest» no.
+    if latest_rel := gh_json(f"repos/{owner_gh}/{repo}/releases/latest"):
+        gh_rel = [latest_rel] + gh_rel
     for r in gh_rel:
         if not r["draft"] and not r["prerelease"] and (v := clean_tag(r["tag_name"])):
             releases.append((vtuple(v), v, to_date(r["published_at"]), "GitHub"))
-            break
 
     for t in gh_json(f"repos/{owner_gh}/{repo}/tags?per_page=100") or []:
         if v := clean_tag(t["name"]):
@@ -172,9 +175,6 @@ def fetch_latest(repo: str, owner_gh: str) -> Latest:
         # Si la misma versión está en los dos, vale la fecha más temprana.
         dates = [r[2] for r in releases if r[0] == best[0] and r[2]]
         res.released = min(dates) if dates else None
-        if len({r[0] for r in releases}) > 1:
-            lag = [f"{r[3]} has {r[1]}" for r in releases if r[0] != best[0]]
-            res.notes.append("hosts differ: " + ", ".join(lag))
         if tags and max(tags)[0] > best[0]:
             res.notes.append(f"a newer tag exists without a release: {max(tags)[1]}")
     elif tags:

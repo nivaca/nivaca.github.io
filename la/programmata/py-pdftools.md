@@ -7,7 +7,7 @@ permalink: /la/programmata/py-pdftools/
 description: py-pdftools, programma a Nicolao Vaughan scriptum ad documenta PDF annotanda, expungenda, folianda, imponenda et per OCR legenda; modi eius, linea mandatorum, quomodo instituatur, et editiones eius.
 ---
 
-py-pdftools documenta PDF tractat. Ea annotat et expungit, titulos paginarum, capita et calces, signa aquatica et ordinem paginarum mutat, ad impressionem imponit, et textum paginarum in imagines translatarum legit. Fenestram et lineam mandatorum habet, que ambe Anglice et Hispanice loquuntur, et in Linux, Windows et macOS currit.
+py-pdftools documenta PDF tractat. Ea annotat et expungit, titulos paginarum, capita et calces, signa aquatica et ordinem paginarum mutat, ad impressionem imponit, textum paginarum in imagines translatarum legit, et ipsum textum imaginesque earum mutat. Fenestram et lineam mandatorum habet, que ambe Anglice et Hispanice loquuntur, et in Linux, Windows et macOS currit.
 
 <div class="buttons">
   <a class="button button-primary" href="https://github.com/{{ site.github_username }}/py-pdftools/releases"><i class="fas fa-download" aria-hidden="true"></i> Fasciculi</a>
@@ -15,7 +15,7 @@ py-pdftools documenta PDF tractat. Ea annotat et expungit, titulos paginarum, ca
 </div>
 
 <dl class="facts">
-  <dt>Editio</dt><dd>1.42.1 (die I mensis Decembris anni MMXXVI)</dd>
+  <dt>Editio</dt><dd>1.42.3 (die II mensis Decembris anni MMXXVI)</dd>
   <dt>Programmata</dt><dd>fenestra (<code>py-pdftools-gui</code>) et linea mandatorum (<code>py-pdftools</code>)</dd>
   <dt>Interfacies</dt><dd>Anglica et Hispanica</dd>
   <dt>Scriptum</dt><dd>lingua Python, cum PyMuPDF, pikepdf, reportlab et PySide6 (Qt)</dd>
@@ -81,9 +81,12 @@ py-pdftools multa quoque facit que nullum ex prioribus programmatibus faciebat:
 - fasciculos, vel quasdam eorum paginas, in unum coniungit, documenta PDF ex imaginibus conficit, documenta dividit (post certum numerum paginarum, ad eorum signacula, vel secundum magnitudinem), et paginas in reticulo magnarum imaguncularum ordinat;
 - paginas ut imagines, imagines documenti, vel textum eius (Markdown, HTML vel textum simplicem) exportat, et exemplaria minora facit, vel exemplaria in alia versione PDF;
 - duo documenta PDF paginatim comparat, et eosdem gradus (OCR, caput pagine, signum aquaticum, magnitudinem minorem, PDF/A) in multis fasciculis simul exsequitur;
+- ipsam paginam mutat: textus, imagines et delineationes eius moveri, maiores minoresve fieri, colore mutari, deleri vel commutari possunt, et Edit text verba rescribit eadem forma litterarum, magnitudine et colore ipsius textus;
 - paginas, titulis suis designatas, invenit in quibus singule voces alicuius indicis apparent, easque in lineis ad indicem libri paratis reddit.
 
 Fenestra documenta in schedulis aperit, duo iuxta se ostendere potest, et inquisitionem celerem habet que ad quamque litteram scriptam invenit. In occulto currens manere potest, cum icone in area systematis, ut documenta statim aperiantur.
+
+Ab editione 1.43.0, File &gt; Open online PDF documentum PDF ex inscriptione sua in rete deducit et aperit, prius per ClamAV inspectum si Settings &gt; Documents id postulat. Extensio Firefox, «Open in py-pdftools», indici nexuum addit *Open link in py-pdftools* et bullam que PDF in tabula ostensum aperit. Firefox ipse documentum deducit, ita ut situs in quem quis nomine suo ingressus est sicut in navigatro operetur, et id parvo ponti tradit qui cum programmate instituitur et id in fenestra aperit. Extensio cum quaque editione prebetur, a Mozilla obsignata; cum Firefox ex fasciculis distributionis vel a Mozilla prebito operatur, non cum Snap vel Flatpak, que programmata extra capsam suam incipere non possunt.
 
 ## Linea mandatorum
 
@@ -148,5 +151,5 @@ py-pdftools recens est: prima eius editio die XIX mensis Novembris anni MMXXVI p
   <li><span class="when">1.35.0, 1.36.0<br>XXX Nov.</span><span>Fenestre exemplorum et exportationum que electa sunt meminerunt; tabula instrumentorum Color et latitudo (Colour and width) in Annotate; View &gt; Full screen for reading (Ctrl+F11), instrumentis ad manum; amplificatio in toto quadro clavis F11.</span></li>
   <li><span class="when">1.37.0–1.38.1<br>XXX Nov.</span><span>Programma post File &gt; Quit in tabula notificationum (tray) exspectat, nisi aliter statuitur; amplificatio lenior; pagine in imaginibus minutis tracte, et inter documenta exscripte; opera longa quantum processerint ostendunt, et abrumpi possunt.</span></li>
   <li><span class="when">1.39.0, 1.39.1<br>I Dec.</span><span>Puncta, dum delineatur, ad loca propinqua attracta (Snap while drawing); clavis lateralis calami ut instrumentum; claves tabularum instrumentorum Shift et tractu mote; claritas, contentio et gamma pro paginis pallidis; exemplaria in coloribus legendi, vel omnibus litterarum formis insertis; Watch a folder; View &gt; Zoom &gt; Read by columns (Ctrl+Alt+C).</span></li>
-  <li><span class="when">1.40.0–1.42.1<br>I Dec.</span><span>Edit text formam litterarum, magnitudinem et colorem ipsius textus servat, intra margines; plura signacula simul electa; claves Okular, Skim, Evince, Papers vel SumatraPDF; documenta in modo Read aperta; novem colorum species (themes) addite; prima pagina celerius; editiones iam sine institutoribus pro Windows et macOS.</span></li>
+  <li><span class="when">1.40.0–1.42.3<br>I–II Dec.</span><span>Edit text formam litterarum, magnitudinem et colorem ipsius textus servat, intra margines; plura signacula simul electa; claves Okular, Skim, Evince, Papers vel SumatraPDF; documenta in modo Read aperta; novem colorum species (themes) addite; prima pagina celerius; editiones iam sine institutoribus pro Windows et macOS, et in GitHub tantum; documenta multis nexibus instructa celerius aperta.</span></li>
 </ul>

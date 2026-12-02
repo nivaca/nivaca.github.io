@@ -15,7 +15,7 @@ py-slowdown reproduce audio más lento o más rápido sin cambiarle la altura. E
 </div>
 
 <dl class="facts">
-  <dt>Versión</dt><dd>2.1.1 (29 de noviembre de 2026); Slowdown para Android 1.8 (29 de noviembre de 2026)</dd>
+  <dt>Versión</dt><dd>2.1.2 (1 de diciembre de 2026); Slowdown para Android 1.9 (1 de diciembre de 2026)</dd>
   <dt>Programas</dt><dd>una ventana para Linux, Windows y macOS; una aplicación para Android</dd>
   <dt>Motor</dt><dd>la biblioteca Rubber Band, con su motor R3, el de mayor calidad</dd>
   <dt>Interfaz</dt><dd>inglés y español</dd>
@@ -48,7 +48,7 @@ De cada archivo recuerda sus marcadores, sus bucles, el punto donde se dejó y c
 
 ## En Android
 
-[Slowdown para Android](https://github.com/{{ site.github_username }}/slowdown-android) (versión 1.8) es el mismo programa para el teléfono. Tiene el mismo motor, lee y escribe los mismos archivos `.slx`, y su ventana está dispuesta y coloreada como la de py-slowdown: la forma de onda, los botones de la reproducción, las perillas de la velocidad, el volumen y la altura, y el panel de los marcadores y los bucles. Un toque en la forma de onda mueve la posición, arrastrar desplaza la vista y pellizcar acerca o aleja alrededor de los dedos. Cambia la velocidad y la altura como el programa de escritorio, repite una selección o el archivo entero sin cortes, guarda bucles y marcadores con nombre y recuerda cómo se tocó cada archivo. MP3, FLAC, WAV y AIFF los decodifica la aplicación misma, una canción de cinco minutos en medio segundo; los demás formatos, los códecs de Android, más despacio. Se puede usar un teclado o un pedal, con las mismas teclas que en py-slowdown, y el botón de los auriculares reproduce y pausa. Su pestaña Notas halla la nota, sigue la altura y hace sonar el tono de referencia, como el programa de escritorio.
+[Slowdown para Android](https://github.com/{{ site.github_username }}/slowdown-android) (versión 1.9) es el mismo programa para el teléfono. Tiene el mismo motor, lee y escribe los mismos archivos `.slx`, y su ventana está dispuesta y coloreada como la de py-slowdown: la forma de onda, los botones de la reproducción, las perillas de la velocidad, el volumen y la altura, y el panel de los marcadores y los bucles. Un toque en la forma de onda mueve la posición, arrastrar desplaza la vista y pellizcar acerca o aleja alrededor de los dedos. Cambia la velocidad y la altura como el programa de escritorio, repite una selección o el archivo entero sin cortes, guarda bucles y marcadores con nombre y recuerda cómo se tocó cada archivo. MP3, FLAC, WAV y AIFF los decodifica la aplicación misma, una canción de cinco minutos en medio segundo; los demás formatos, los códecs de Android, más despacio. Se puede usar un teclado o un pedal, con las mismas teclas que en py-slowdown, y el botón de los auriculares reproduce y pausa. Su pestaña Notas halla la nota, sigue la altura y hace sonar el tono de referencia, como el programa de escritorio.
 
 Desde la versión 1.2 tiene también la cuenta previa, las maneras de oír y la exportación del audio (en WAV o M4A), sigue sonando con la pantalla apagada, y sus archivos `.slx` pueden exportarse y cargarse, o guardarse en una carpeta elegida, junto a las grabaciones. Está escrita en Kotlin, con el motor de sonido en C++, y necesita Android 12 o posterior en un dispositivo ARM de 64 bits. Se instala desde sus [versiones publicadas en GitHub](https://github.com/{{ site.github_username }}/slowdown-android/releases), con [Obtainium](https://github.com/ImranR98/Obtainium) o desde mi propio repositorio de F-Droid, [nivaca.codeberg.page/fdroid](https://nivaca.codeberg.page/fdroid/). Los tres usan el mismo APK firmado, de modo que cualquiera de ellos actualiza a los otros.
 
@@ -93,4 +93,5 @@ Los pasos principales, desde la primera versión hasta la actual. El [registro d
   <li><span class="when">2.0.0<br>27 nov.</span><span>La altura de un pasaje, seguida nota por nota y dibujada como una curva sobre la forma de onda, con el detector de altura de py-tuner; la nota hallada, medida hasta centésimas de cent; el espectro de la selección.</span></li>
   <li><span class="when">2.1.0, 2.1.1<br>29 nov.</span><span>Controles más grandes, para una pantalla vista desde el atril o una pantalla táctil; un velocímetro en el botón de las velocidades.</span></li>
   <li><span class="when">Android 1.6–1.8<br>29 nov.</span><span>La pestaña Notas de py-slowdown 1.9 y 2.0, con un tono de referencia que sigue sonando con la pantalla bloqueada; controles más grandes; el velocímetro.</span></li>
+  <li><span class="when">2.1.2; Android 1.9<br>1 dic.</span><span>Las versiones del programa y de la aplicación de Android, solo en GitHub.</span></li>
 </ul>

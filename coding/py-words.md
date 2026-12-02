@@ -16,7 +16,7 @@ py-words analyses inflected Latin words, and whole lines of Latin, into their fo
 </div>
 
 <dl class="facts">
-  <dt>Version</dt><dd>3.35 (28 November 2026)</dd>
+  <dt>Version</dt><dd>3.36 (2 December 2026)</dd>
   <dt>Programs</dt><dd>a window, the command line, the terminal in full screen, a web page; also in KRunner and on Android</dd>
   <dt>Dictionary</dt><dd>93,373 entries, with meanings in English and in Spanish</dd>
   <dt>Interface</dt><dd>English, Spanish and Medieval Latin</dd>
@@ -82,11 +82,11 @@ All of them share the same dictionary, the same settings and the same history of
 
 ### In KRunner (KDE Plasma)
 
-[krunner-py-words](https://github.com/{{ site.github_username }}/krunner-py-words) (version 1.1.2) puts the dictionary in KRunner, the launcher of KDE Plasma 6. Type `pw` and a Latin word, or a whole line, and the entries appear as you type, each with its dictionary form, its meaning and its forms; `pw ~e friend` goes from English or Spanish to Latin. Enter opens the search in the window of py-words, and other actions copy the results or open the search online. The runner stays in memory with the dictionary loaded, so each query is quick. It follows the settings of py-words, and has a small settings window of its own (`pw ?`) for the prefix, the languages and the number of results. On Fedora, its package on [Copr](https://copr.fedorainfracloud.org/coprs/nivaca/krunner-py-words/) brings py-words with it.
+[krunner-py-words](https://github.com/{{ site.github_username }}/krunner-py-words) (version 1.1.3) puts the dictionary in KRunner, the launcher of KDE Plasma 6. Type `pw` and a Latin word, or a whole line, and the entries appear as you type, each with its dictionary form, its meaning and its forms; `pw ~e friend` goes from English or Spanish to Latin. Enter opens the search in the window of py-words, and other actions copy the results or open the search online. The runner stays in memory with the dictionary loaded, so each query is quick. It follows the settings of py-words, and has a small settings window of its own (`pw ?`) for the prefix, the languages and the number of results. On Fedora, its package on [Copr](https://copr.fedorainfracloud.org/coprs/nivaca/krunner-py-words/) brings py-words with it.
 
 ### On Android
 
-[py-words for Android](https://github.com/{{ site.github_username }}/py-words-android) (version 2.11) carries py-words itself, with its data and a Python 3.13 to run it, so it works on the phone without the Internet. A menu changes the source to the online site, and back; both show the same page, and changing the source keeps the search on the screen. The first time, the dictionary takes a few seconds to load on the phone, and less afterwards. A word or a line of Latin can be looked up from any app, by selecting it and choosing *Look up in py-words*, or by sharing the text with the app. The app is written in Kotlin, with Chaquopy to run Python, and needs Android 10 or later on a 64-bit ARM device. It can be installed from its [releases on GitHub](https://github.com/{{ site.github_username }}/py-words-android/releases), with [Obtainium](https://github.com/ImranR98/Obtainium), or from my own F-Droid repository, [nivaca.codeberg.page/fdroid](https://nivaca.codeberg.page/fdroid/); all three use the same signed APK, so any one of them updates the others.
+[py-words for Android](https://github.com/{{ site.github_username }}/py-words-android) (version 2.12) carries py-words itself, with its data and a Python 3.13 to run it, so it works on the phone without the Internet. A menu changes the source to the online site, and back; both show the same page, and changing the source keeps the search on the screen. The first time, the dictionary takes a few seconds to load on the phone, and less afterwards. A word or a line of Latin can be looked up from any app, by selecting it and choosing *Look up in py-words*, or by sharing the text with the app. The app is written in Kotlin, with Chaquopy to run Python, and needs Android 10 or later on a 64-bit ARM device. It can be installed from its [releases on GitHub](https://github.com/{{ site.github_username }}/py-words-android/releases), with [Obtainium](https://github.com/ImranR98/Obtainium), or from my own F-Droid repository, [nivaca.codeberg.page/fdroid](https://nivaca.codeberg.page/fdroid/); all three use the same signed APK, so any one of them updates the others.
 
 <figure class="screenshot phone">
   <img src="{{ "/images/py-words/android.webp" | relative_url }}" alt="py-words for Android, with the analysis of arma and the DMLBS entry from Logeion" loading="lazy">
@@ -150,4 +150,5 @@ The main steps, from the first version to the present one. The [changelog](https
   <li><span class="when">3.30, 3.31<br>22–24 Nov.</span><span>Every file of a release signed, with its checksums; the ways to get the Android app.</span></li>
   <li><span class="when">3.32, 3.33<br>26–27 Nov.</span><span>Logeion reached again from the installer for Windows; the cookie consent of the Universidad de los Andes on the public web page.</span></li>
   <li><span class="when">3.34, 3.35<br>28 Nov.</span><span>The most usual readings first, by the counts of the LASLA, as Collatinus uses them; each word of a line read in its context; the vocabulary of a text; the stress, if wished. 93,373 entries.</span></li>
+  <li><span class="when">3.36<br>2 Dec.</span><span>Releases on GitHub only; no more installers for Windows and macOS in them (they are built from the source).</span></li>
 </ul>
