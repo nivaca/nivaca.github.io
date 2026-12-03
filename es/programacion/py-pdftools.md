@@ -15,11 +15,11 @@ py-pdftools edita documentos PDF. Los anota y los censura, cambia sus etiquetas 
 </div>
 
 <dl class="facts">
-  <dt>Versión</dt><dd>1.45.0 (2 de diciembre de 2026)</dd>
+  <dt>Versión</dt><dd>1.47.0 (3 de diciembre de 2026)</dd>
   <dt>Programas</dt><dd>una ventana (<code>py-pdftools-gui</code>) y una línea de comandos (<code>py-pdftools</code>)</dd>
   <dt>Interfaz</dt><dd>inglés y español</dd>
   <dt>Escrito en</dt><dd>Python, con PyMuPDF, pikepdf, reportlab y PySide6 (Qt)</dd>
-  <dt>Requisitos</dt><dd>Python 3.14 o posterior (la AppImage, los paquetes y los instaladores que se construyen para Windows y macOS traen lo que necesitan); Ghostscript para PDF/A y PDF/X, tesseract para el OCR, pyHanko para las firmas digitales</dd>
+  <dt>Requisitos</dt><dd>Python 3.14 o posterior (la AppImage, el Flatpak, los paquetes y los instaladores que se construyen para Windows y macOS traen lo que necesitan); Ghostscript para PDF/A y PDF/X, tesseract para el OCR, pyHanko para las firmas digitales</dd>
   <dt>Licencia</dt><dd>Licencia Pública General de GNU, versión 3 o posterior</dd>
   <dt>Código</dt><dd><a href="https://github.com/{{ site.github_username }}/py-pdftools">GitHub</a></dd>
 </dl>
@@ -86,7 +86,7 @@ py-pdftools hace también muchas cosas que no hacía ninguno de los programas an
 
 La ventana abre los documentos en pestañas, puede mostrar dos lado a lado y tiene una búsqueda rápida que encuentra a cada letra que se escribe. Puede seguir funcionando en segundo plano, con un icono en la bandeja, para que los documentos se abran al instante.
 
-Desde la versión 1.43.0, Archivo &gt; Abrir un PDF en línea baja un PDF desde su dirección web y lo abre, después de examinarlo con ClamAV si Configuración &gt; Documentos lo pide. Una extensión de Firefox, «Abrir en py-pdftools», añade *Abrir el enlace en py-pdftools* al menú de los enlaces y un botón que abre el PDF que muestra la pestaña. La extensión le pasa la dirección del PDF a py-pdftools, cuya ventana lo baja; solo cuando el sitio no entrega el PDF sin el navegador (si muestra una página de inicio de sesión) lo baja Firefox, con las cookies del sitio, y se lo da a un pequeño puente que se instala con el programa y lo abre en la ventana. Una opción de la extensión, *Abrir todos los PDF en py-pdftools*, abre allí todo PDF que una pestaña vaya a mostrar. La extensión viene con cada versión, firmada por Mozilla; funciona con el Firefox de los paquetes de la distribución o de Mozilla, no con el Snap ni con el Flatpak, que no pueden iniciar programas fuera de su caja.
+Desde la versión 1.43.0, Archivo &gt; Abrir un PDF en línea baja un PDF desde su dirección web y lo abre, después de examinarlo con ClamAV si Configuración &gt; Documentos lo pide. Una extensión de Firefox, «Abrir en py-pdftools», añade *Abrir el enlace en py-pdftools* al menú de los enlaces y un botón que abre el PDF que muestra la pestaña. La extensión le pasa la dirección del PDF a py-pdftools, cuya ventana lo baja; solo cuando el sitio no entrega el PDF sin el navegador (si muestra una página de inicio de sesión) lo baja Firefox, con las cookies del sitio, y se lo da a un pequeño puente que se instala con el programa y lo abre en la ventana. Una opción de la extensión, *Abrir todos los PDF en py-pdftools*, abre allí todo PDF que una pestaña vaya a mostrar, salvo los de los sitios de la lista de su página de opciones (uno por línea, con `*` por cualquier parte de un nombre, como `*annas*`), que muestra Firefox. La extensión viene con cada versión, firmada por Mozilla; funciona con el Firefox de los paquetes de la distribución o de Mozilla, no con el Snap ni con el Flatpak, que no pueden iniciar programas fuera de su caja.
 
 ## La línea de comandos
 
@@ -115,6 +115,7 @@ Cada versión se publica en [GitHub](https://github.com/{{ site.github_username 
 | Fedora 45 y posteriores | `sudo dnf copr enable nivaca/py-pdftools` y luego `sudo dnf install py-pdftools` |
 | Debian 12, Ubuntu 22.04 y posteriores | el `.deb` de una versión, o mi repositorio APT firmado, [github.com/nivaca/apt](https://github.com/{{ site.github_username }}/apt) |
 | Cualquier Linux | la AppImage, que trae su propio Python, Qt y bibliotecas |
+| Cualquier Linux | el Flatpak, un solo archivo sobre el runtime de Freedesktop, que Flatpak trae de Flathub: `flatpak install --user py-pdftools-VERSIÓN-x86_64.flatpak` y luego `flatpak run io.github.nivaca.py-pdftools` (desde su caja no llega a LaTeX, Tesseract, Ghostscript ni a otros programas instalados fuera de ella) |
 | Linux, macOS, Windows | los scripts de instalación del código fuente (`install/install.sh`, `install\install.bat`), con Python 3.14 o posterior |
 | Desde el código fuente | `uv run py-pdftools-gui`, con [uv](https://docs.astral.sh/uv/) |
 
@@ -153,4 +154,5 @@ py-pdftools es joven: su primera versión salió el 19 de noviembre de 2026. Sig
   <li><span class="when">1.39.0, 1.39.1<br>1 dic.</span><span>El ajuste al dibujar; el botón lateral del lápiz como herramienta; botones de las barras movidos con Mayús y un arrastre; brillo, contraste y gamma para los escaneos desvaídos; copias en colores de lectura, o con todas las fuentes incrustadas; Vigilar una carpeta; Ver &gt; Zoom &gt; Leer por columnas (Ctrl+Alt+C).</span></li>
   <li><span class="when">1.40.0–1.42.3<br>1–2 dic.</span><span>Editar texto conserva la fuente, el tamaño y el color del propio texto, dentro de los márgenes; varios marcadores elegidos a la vez; las teclas de Okular, Skim, Evince, Papers o SumatraPDF; los documentos, abiertos en el modo Leer; nueve temas de color más; la primera página, antes; las versiones publicadas, ya sin instaladores para Windows y macOS, y solo en GitHub; los documentos con muchos enlaces, abiertos antes.</span></li>
   <li><span class="when">1.43.0–1.45.0<br>2 dic.</span><span>Archivo &gt; Abrir un PDF en línea, y la extensión de Firefox «Abrir en py-pdftools», que puede abrir en el programa todos los PDF; Ayuda &gt; Buscar una orden, en todos los modos; un aviso cuando un documento declara seguir PDF/A, PDF/X, PDF/UA o PDF/E; Renombrar… en el menú de una pestaña.</span></li>
+  <li><span class="when">1.46.0, 1.47.0<br>2–3 dic.</span><span>Sitios que siempre quedan para Firefox, en las opciones de la extensión; un Flatpak con cada versión.</span></li>
 </ul>

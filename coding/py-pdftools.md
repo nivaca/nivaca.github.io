@@ -15,11 +15,11 @@ py-pdftools edits PDF documents. It annotates and redacts them, changes their pa
 </div>
 
 <dl class="facts">
-  <dt>Version</dt><dd>1.45.0 (2 December 2026)</dd>
+  <dt>Version</dt><dd>1.47.0 (3 December 2026)</dd>
   <dt>Programs</dt><dd>a window (<code>py-pdftools-gui</code>) and a command line (<code>py-pdftools</code>)</dd>
   <dt>Interface</dt><dd>English and Spanish</dd>
   <dt>Written in</dt><dd>Python, with PyMuPDF, pikepdf, reportlab and PySide6 (Qt)</dd>
-  <dt>Needs</dt><dd>Python 3.14 or later (the AppImage, the packages and the installers built for Windows and macOS bring what they need); Ghostscript for PDF/A and PDF/X, tesseract for OCR, pyHanko for digital signatures</dd>
+  <dt>Needs</dt><dd>Python 3.14 or later (the AppImage, the Flatpak, the packages and the installers built for Windows and macOS bring what they need); Ghostscript for PDF/A and PDF/X, tesseract for OCR, pyHanko for digital signatures</dd>
   <dt>Licence</dt><dd>GNU General Public License, version 3 or later</dd>
   <dt>Code</dt><dd><a href="https://github.com/{{ site.github_username }}/py-pdftools">GitHub</a></dd>
 </dl>
@@ -86,7 +86,7 @@ py-pdftools also does much that none of the earlier programs did:
 
 The window opens documents in tabs, can show two side by side, and has a quick search that finds at every letter typed. It can keep running in the background, with an icon in the tray, so that documents open at once.
 
-From version 1.43.0, File &gt; Open online PDF downloads a PDF from its web address and opens it, after a scan with ClamAV if Settings &gt; Documents asks for it. A Firefox extension, “Open in py-pdftools”, adds *Open link in py-pdftools* to the menu of links and a button that opens the PDF shown in the tab. The extension gives the PDF's address to py-pdftools, whose window downloads it; only when the site does not give the PDF without the browser (a login page) does Firefox download it, with the site's cookies, and hand it to a small bridge installed with the program, which opens it in the window. A setting of the extension, *Open every PDF in py-pdftools*, opens there every PDF a tab is about to show. The extension comes with each release, signed by Mozilla; it works with Firefox from the distribution's packages or from Mozilla, not with the Snap or the Flatpak, which cannot start programs outside their box.
+From version 1.43.0, File &gt; Open online PDF downloads a PDF from its web address and opens it, after a scan with ClamAV if Settings &gt; Documents asks for it. A Firefox extension, “Open in py-pdftools”, adds *Open link in py-pdftools* to the menu of links and a button that opens the PDF shown in the tab. The extension gives the PDF's address to py-pdftools, whose window downloads it; only when the site does not give the PDF without the browser (a login page) does Firefox download it, with the site's cookies, and hand it to a small bridge installed with the program, which opens it in the window. A setting of the extension, *Open every PDF in py-pdftools*, opens there every PDF a tab is about to show, except those of the sites listed on its options page (one per line, with `*` for any part of a name, as `*annas*`), which Firefox shows. The extension comes with each release, signed by Mozilla; it works with Firefox from the distribution's packages or from Mozilla, not with the Snap or the Flatpak, which cannot start programs outside their box.
 
 ## The command line
 
@@ -115,6 +115,7 @@ Every release is on [GitHub](https://github.com/{{ site.github_username }}/py-pd
 | Fedora 45 and later | `sudo dnf copr enable nivaca/py-pdftools`, then `sudo dnf install py-pdftools` |
 | Debian 12, Ubuntu 22.04 and later | the `.deb` of a release, or my signed APT repository, [github.com/nivaca/apt](https://github.com/{{ site.github_username }}/apt) |
 | Any Linux | the AppImage, which brings its own Python, Qt and libraries |
+| Any Linux | the Flatpak, one file on the Freedesktop runtime, which Flatpak fetches from Flathub: `flatpak install --user py-pdftools-VERSION-x86_64.flatpak`, then `flatpak run io.github.nivaca.py-pdftools` (in its box it doesn't reach LaTeX, Tesseract, Ghostscript and other programs installed outside it) |
 | Linux, macOS, Windows | the install scripts in the source (`install/install.sh`, `install\install.bat`), with Python 3.14 or later |
 | From the source | `uv run py-pdftools-gui`, with [uv](https://docs.astral.sh/uv/) |
 
@@ -153,4 +154,5 @@ py-pdftools is young: its first version came out on 19 November 2026. The main s
   <li><span class="when">1.39.0, 1.39.1<br>1 Dec.</span><span>Snapping while drawing; the pen's side button as a tool; toolbar buttons moved with Shift and a drag; brightness, contrast and gamma for faded scans; copies in reading colours, or with every font embedded; Watch a folder; View &gt; Zoom &gt; Read by columns (Ctrl+Alt+C).</span></li>
   <li><span class="when">1.40.0–1.42.3<br>1–2 Dec.</span><span>Edit text keeps the text's own font, size and colour, within the margins; several bookmarks chosen at once; the keys of Okular, Skim, Evince, Papers or SumatraPDF; documents open in the mode Read; nine more colour themes; the first page sooner; no more installers for Windows and macOS in the releases, which are on GitHub only; documents with many links open sooner.</span></li>
   <li><span class="when">1.43.0–1.45.0<br>2 Dec.</span><span>File &gt; Open online PDF, and the Firefox extension “Open in py-pdftools”, which can open every PDF in it; Help &gt; Find a command searches every mode; a notice when a document claims to follow PDF/A, PDF/X, PDF/UA or PDF/E; Rename… in the menu of a tab.</span></li>
+  <li><span class="when">1.46.0, 1.47.0<br>2–3 Dec.</span><span>Sites always left to Firefox, in the options of the extension; a Flatpak with each release.</span></li>
 </ul>

@@ -15,11 +15,11 @@ py-pdftools documenta PDF tractat. Ea annotat et expungit, titulos paginarum, ca
 </div>
 
 <dl class="facts">
-  <dt>Editio</dt><dd>1.45.0 (die II mensis Decembris anni MMXXVI)</dd>
+  <dt>Editio</dt><dd>1.47.0 (die III mensis Decembris anni MMXXVI)</dd>
   <dt>Programmata</dt><dd>fenestra (<code>py-pdftools-gui</code>) et linea mandatorum (<code>py-pdftools</code>)</dd>
   <dt>Interfacies</dt><dd>Anglica et Hispanica</dd>
   <dt>Scriptum</dt><dd>lingua Python, cum PyMuPDF, pikepdf, reportlab et PySide6 (Qt)</dd>
-  <dt>Requirit</dt><dd>Python 3.14 aut recentiorem (AppImage, fasciculi et institutores pro Windows et macOS facti secum ferunt quod eis opus est); Ghostscript ad PDF/A et PDF/X, tesseract ad OCR, pyHanko ad subscriptiones digitales</dd>
+  <dt>Requirit</dt><dd>Python 3.14 aut recentiorem (AppImage, Flatpak, fasciculi et institutores pro Windows et macOS facti secum ferunt quod eis opus est); Ghostscript ad PDF/A et PDF/X, tesseract ad OCR, pyHanko ad subscriptiones digitales</dd>
   <dt>Licentia</dt><dd>GNU General Public License, versio 3 aut posterior</dd>
   <dt>Fontes</dt><dd>in <a href="https://github.com/{{ site.github_username }}/py-pdftools">GitHub</a></dd>
 </dl>
@@ -86,7 +86,7 @@ py-pdftools multa quoque facit que nullum ex prioribus programmatibus faciebat:
 
 Fenestra documenta in schedulis aperit, duo iuxta se ostendere potest, et inquisitionem celerem habet que ad quamque litteram scriptam invenit. In occulto currens manere potest, cum icone in area systematis, ut documenta statim aperiantur.
 
-Ab editione 1.43.0, File &gt; Open online PDF documentum PDF ex inscriptione sua in rete deducit et aperit, prius per ClamAV inspectum si Settings &gt; Documents id postulat. Extensio Firefox, «Open in py-pdftools», indici nexuum addit *Open link in py-pdftools* et bullam que PDF in tabula ostensum aperit. Extensio inscriptionem documenti PDF programmati py-pdftools tradit, cuius fenestra id deducit; tantum si situs PDF nisi per navigatrum non prebet (cum nomine suo ingrediendum est), Firefox ipse documentum deducit, cum crustulis (cookies) situs, et id parvo ponti tradit qui cum programmate instituitur et id in fenestra aperit. Optio extensionis, *Open every PDF in py-pdftools*, ibi aperit omne PDF quod tabula mox ostensura est. Extensio cum quaque editione prebetur, a Mozilla obsignata; cum Firefox ex fasciculis distributionis vel a Mozilla prebito operatur, non cum Snap vel Flatpak, que programmata extra capsam suam incipere non possunt.
+Ab editione 1.43.0, File &gt; Open online PDF documentum PDF ex inscriptione sua in rete deducit et aperit, prius per ClamAV inspectum si Settings &gt; Documents id postulat. Extensio Firefox, «Open in py-pdftools», indici nexuum addit *Open link in py-pdftools* et bullam que PDF in tabula ostensum aperit. Extensio inscriptionem documenti PDF programmati py-pdftools tradit, cuius fenestra id deducit; tantum si situs PDF nisi per navigatrum non prebet (cum nomine suo ingrediendum est), Firefox ipse documentum deducit, cum crustulis (cookies) situs, et id parvo ponti tradit qui cum programmate instituitur et id in fenestra aperit. Optio extensionis, *Open every PDF in py-pdftools*, ibi aperit omne PDF quod tabula mox ostensura est, preter ea situum qui in pagina optionum eius enumerantur (singuli in singulis lineis, cum `*` pro qualibet nominis parte, ut `*annas*`), que Firefox ipse ostendit. Extensio cum quaque editione prebetur, a Mozilla obsignata; cum Firefox ex fasciculis distributionis vel a Mozilla prebito operatur, non cum Snap vel Flatpak, que programmata extra capsam suam incipere non possunt.
 
 ## Linea mandatorum
 
@@ -115,6 +115,7 @@ Omnes editiones in [GitHub](https://github.com/{{ site.github_username }}/py-pdf
 | Fedora 45 et posteriores | `sudo dnf copr enable nivaca/py-pdftools`, deinde `sudo dnf install py-pdftools` |
 | Debian 12, Ubuntu 22.04 et posteriores | fasciculus `.deb` alicuius editionis, vel meum repositorium APT obsignatum, [github.com/nivaca/apt](https://github.com/{{ site.github_username }}/apt) |
 | Quodlibet systema Linux | AppImage, quod proprium Python, Qt et bibliothecas secum fert |
+| Quodlibet systema Linux | Flatpak, unus fasciculus super runtime Freedesktop, quod Flatpak ex Flathub petit: `flatpak install --user py-pdftools-VERSIO-x86_64.flatpak`, deinde `flatpak run io.github.nivaca.py-pdftools` (ex capsa sua LaTeX, Tesseract, Ghostscript aliaque programmata extra eam instituta non attingit) |
 | Linux, macOS, Windows | scripta instituendi in fontibus (`install/install.sh`, `install\install.bat`), cum Python 3.14 aut recentiore |
 | Ex fontibus | `uv run py-pdftools-gui`, cum [uv](https://docs.astral.sh/uv/) |
 
@@ -153,4 +154,5 @@ py-pdftools recens est: prima eius editio die XIX mensis Novembris anni MMXXVI p
   <li><span class="when">1.39.0, 1.39.1<br>I Dec.</span><span>Puncta, dum delineatur, ad loca propinqua attracta (Snap while drawing); clavis lateralis calami ut instrumentum; claves tabularum instrumentorum Shift et tractu mote; claritas, contentio et gamma pro paginis pallidis; exemplaria in coloribus legendi, vel omnibus litterarum formis insertis; Watch a folder; View &gt; Zoom &gt; Read by columns (Ctrl+Alt+C).</span></li>
   <li><span class="when">1.40.0–1.42.3<br>I–II Dec.</span><span>Edit text formam litterarum, magnitudinem et colorem ipsius textus servat, intra margines; plura signacula simul electa; claves Okular, Skim, Evince, Papers vel SumatraPDF; documenta in modo Read aperta; novem colorum species (themes) addite; prima pagina celerius; editiones iam sine institutoribus pro Windows et macOS, et in GitHub tantum; documenta multis nexibus instructa celerius aperta.</span></li>
   <li><span class="when">1.43.0–1.45.0<br>II Dec.</span><span>File &gt; Open online PDF, et extensio Firefox «Open in py-pdftools», que omnia PDF in programmate aperire potest; Help &gt; Find a command in omnibus modis quaerit; monitum cum documentum se PDF/A, PDF/X, PDF/UA vel PDF/E sequi profitetur; Rename… etiam in tabella tabule documenti.</span></li>
+  <li><span class="when">1.46.0, 1.47.0<br>II–III Dec.</span><span>Situs qui semper Firefox relinquuntur, in optionibus extensionis; Flatpak cum quaque editione.</span></li>
 </ul>
