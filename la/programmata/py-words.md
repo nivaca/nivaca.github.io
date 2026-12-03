@@ -16,11 +16,11 @@ py-words voces Latinas flexas, et integras lineas Latinas, in formas suas et in 
 </div>
 
 <dl class="facts">
-  <dt>Editio</dt><dd>3.36 (die II mensis Decembris anni MMXXVI)</dd>
+  <dt>Editio</dt><dd>3.40 (die III mensis Decembris anni MMXXVI)</dd>
   <dt>Programmata</dt><dd>fenestra, linea mandatorum, terminale totum quadrum occupans, pagina interretialis; etiam in KRunner et in Android</dd>
   <dt>Lexicon</dt><dd>93.373 articuli, cum significationibus Anglicis et Hispanicis</dd>
   <dt>Interfacies</dt><dd>Anglica, Hispanica et Latina medii evi</dd>
-  <dt>Requirit</dt><dd>Python 3.13 aut recentiorem cum bibliotheca eius communi, nec quicquam amplius (institutores et AppImage proprium Python secum ferunt)</dd>
+  <dt>Requirit</dt><dd>Python 3.13 aut recentiorem; PySide6 pro fenestra (sine eo fenestra antiquior, per Tk facta, aperitur); nichil amplius pro linea mandatorum, terminali et pagina interretiali (institutores, AppImage, Flatpak et fasciculi secum ferunt quod eis opus est)</dd>
   <dt>Licentia</dt><dd>GNU General Public License, versio 3 aut posterior</dd>
   <dt>Fontes</dt><dd>in <a href="https://github.com/{{ site.github_username }}/py-words">GitHub</a></dd>
 </dl>
@@ -46,7 +46,7 @@ Omnia eodem lexico, eisdem optionibus et eadem historia inquisitionum utuntur.
 
 ### Fenestra
 
-`words_gui.py` via usitata est qua programma adhibetur: area inquisitionis, directio (a Latino in Anglicum vel Hispanicum, vel e contrario), lingua significationum, et inventa, in quibus ictus muris in prima voce articuli, vel duplex ictus in quacumque voce, eam querit. Modum obscurum habet, ductum auxilii, optiones et duos editores lexici.
+`words_gui.py` via usitata est qua programma adhibetur: area inquisitionis, directio (a Latino in Anglicum vel Hispanicum, vel e contrario), lingua significationum, et inventa, in quibus ictus muris in prima voce articuli, vel duplex ictus in quacumque voce, eam querit. Modum obscurum habet, ductum auxilii, optiones et duos editores lexici. Ab editione 3.37 fenestra per Qt facta est, ope PySide6; ubi PySide6 deest, fenestra antiquior, per Tk facta, eius loco aperitur, et in optionibus utralibet eligi potest.
 
 <figure class="screenshot">
   <img src="{{ "/images/py-words/gui_la.webp" | relative_url }}" alt="Fenestra py-words in modo obscuro, articulos vocis perspicio ostendens" loading="lazy">
@@ -86,7 +86,7 @@ Omnia eodem lexico, eisdem optionibus et eadem historia inquisitionum utuntur.
 
 ### In Android
 
-[py-words pro Android](https://github.com/{{ site.github_username }}/py-words-android) (editio 2.12) ipsum py-words in se continet, cum datis eius et Python 3.13 quo currit, ita ut in telephono sine rete operetur. Per tabellam fons a telephono ad situm in rete transfertur, et rursus ad telephonum; uterque eandem paginam ostendit, et mutato fonte inquisitio in quadro manet. Prima vice lexicon in telephono paucis momentis oneratur, postea celerius. Vox vel linea Latina ex quolibet programmate queri potest, eam eligendo et *Look up in py-words* premendo, vel textum cum programmate communicando. Programma lingua Kotlin scriptum est, cum Chaquopy, per quod Python currit, et Android 10 aut recentiorem in machina ARM 64 bitorum requirit. Institui potest ex [editionibus eius in GitHub](https://github.com/{{ site.github_username }}/py-words-android/releases), per [Obtainium](https://github.com/ImranR98/Obtainium), vel ex meo repositorio F-Droid, [nivaca.codeberg.page/fdroid](https://nivaca.codeberg.page/fdroid/); omnes tres vie eodem fasciculo APK obsignato utuntur, ita ut quelibet renovet quod per ceteras institutum est.
+[py-words pro Android](https://github.com/{{ site.github_username }}/py-words-android) (editio 2.15) ipsum py-words in se continet, cum datis eius et Python 3.13 quo currit, ita ut in telephono sine rete operetur. Per tabellam fons a telephono ad situm in rete transfertur, et rursus ad telephonum; uterque eandem paginam ostendit, et mutato fonte inquisitio in quadro manet. Prima vice lexicon in telephono paucis momentis oneratur, postea celerius. Vox vel linea Latina ex quolibet programmate queri potest, eam eligendo et *Look up in py-words* premendo, vel textum cum programmate communicando. Programma lingua Kotlin scriptum est, cum Chaquopy, per quod Python currit, et Android 10 aut recentiorem in machina ARM 64 bitorum requirit. Institui potest ex [editionibus eius in GitHub](https://github.com/{{ site.github_username }}/py-words-android/releases), per [Obtainium](https://github.com/ImranR98/Obtainium), vel ex meo repositorio F-Droid, [nivaca.codeberg.page/fdroid](https://nivaca.codeberg.page/fdroid/); omnes tres vie eodem fasciculo APK obsignato utuntur, ita ut quelibet renovet quod per ceteras institutum est.
 
 <figure class="screenshot phone">
   <img src="{{ "/images/py-words/android.webp" | relative_url }}" alt="py-words pro Android, cum analysi vocis arma et articulo DMLBS ex Logeion" loading="lazy">
@@ -118,10 +118,11 @@ Omnes editiones obsignate sunt, et in [GitHub](https://github.com/{{ site.github
 |---|---|
 | Windows, macOS | institutor in ipso systemate ex fontibus factus, per `tools/bundle-installer.py` (README docet quomodo) |
 | Linux | institutor (`.run`), vel AppImage, ambo cum proprio Python |
+| Quodlibet systema Linux | Flatpak, unus fasciculus super runtime KDE, quod Flatpak ex Flathub petit: `flatpak install --user py-words-v.VERSIO.flatpak`, deinde `flatpak run io.github.nivaca.PyWords` (addito `cli`, `tui` vel `web` pro ceteris programmatis) |
 | Fedora | `sudo dnf copr enable nivaca/py-words`, deinde `sudo dnf install py-words` |
 | Debian, Ubuntu | fasciculus `.deb` obsignatus |
 | Android | programma, ex editionibus eius, per Obtainium vel ex F-Droid (vide supra) |
-| Ubicumque est Python 3.13 | fasciculus zip, vel exemplar repositorii: `python3 words_gui.py` |
+| Ubicumque est Python 3.13 | fasciculus zip, vel exemplar repositorii: `python3 words_gui.py` (cum PySide6 pro fenestra), vel `uv run words_gui.py` |
 
 Institutores et fasciculi locos in tabella applicationum et mandatum `py-words` addunt (`py-words` fenestram aperit, `py-words cli amicus` vocem querit). Ut programma ex fontibus adhibeatur, nichil construendum est: capsula ipsa est programma.
 
@@ -151,4 +152,5 @@ Precipui gradus, a prima editione usque ad presentem. [Index mutationum](https:/
   <li><span class="when">3.32, 3.33<br>XXVI–XXVII Nov.</span><span>Aditus ad Logeion ex institutore pro Windows restitutus; in pagina interretiali publica consensus de crustulis Universitatis de los Andes.</span></li>
   <li><span class="when">3.34, 3.35<br>XXVIII Nov.</span><span>Lectiones usitatissime primo loco, ex numeris LASLA, ut eis Collatinus utitur; singula verba linee in contextu suo lecta; vocabularium textus; accentus, si placet. 93.373 articuli.</span></li>
   <li><span class="when">3.36<br>II Dec.</span><span>Editiones in GitHub tantum, iam sine institutoribus pro Windows et macOS (ex fontibus fiunt).</span></li>
+  <li><span class="when">3.37–3.40<br>II–III Dec.</span><span>Fenestra et editor per Qt (PySide6) facta, antiquioribus per Tk factis ut subsidio et ut optione servatis; inceptum (project) uv; monitum de crustulis (cookies) pagine publice iterum visibile; Flatpak iterum.</span></li>
 </ul>

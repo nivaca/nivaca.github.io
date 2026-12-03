@@ -16,11 +16,11 @@ py-words analiza palabras latinas flexionadas, y líneas enteras de latín, en s
 </div>
 
 <dl class="facts">
-  <dt>Versión</dt><dd>3.36 (2 de diciembre de 2026)</dd>
+  <dt>Versión</dt><dd>3.40 (3 de diciembre de 2026)</dd>
   <dt>Programas</dt><dd>una ventana, la línea de comandos, la terminal a pantalla completa y una página web; también en KRunner y en Android</dd>
   <dt>Diccionario</dt><dd>93&nbsp;373 entradas, con significados en inglés y en español</dd>
   <dt>Interfaz</dt><dd>inglés, español y latín medieval</dd>
-  <dt>Requisitos</dt><dd>Python 3.13 o posterior y su biblioteca estándar, nada más (los instaladores y la AppImage traen su propio Python)</dd>
+  <dt>Requisitos</dt><dd>Python 3.13 o posterior; PySide6 para la ventana (sin él se abre la ventana anterior, hecha con Tk); nada más para la línea de comandos, la terminal y la página web (los instaladores, la AppImage, el Flatpak y los paquetes traen lo que necesitan)</dd>
   <dt>Licencia</dt><dd>Licencia Pública General de GNU, versión 3 o posterior</dd>
   <dt>Código</dt><dd><a href="https://github.com/{{ site.github_username }}/py-words">GitHub</a></dd>
 </dl>
@@ -46,7 +46,7 @@ Todos comparten el mismo diccionario, los mismos ajustes y el mismo historial de
 
 ### La ventana
 
-`words_gui.py` es la manera habitual de usarlo: un cuadro de búsqueda, la dirección (del latín al inglés o al español, o al revés), el idioma de los significados y los resultados, donde un clic sobre la primera palabra de una entrada, o un doble clic sobre cualquier palabra, la busca. Tiene modo oscuro, una ayuda, ajustes y los dos editores del diccionario.
+`words_gui.py` es la manera habitual de usarlo: un cuadro de búsqueda, la dirección (del latín al inglés o al español, o al revés), el idioma de los significados y los resultados, donde un clic sobre la primera palabra de una entrada, o un doble clic sobre cualquier palabra, la busca. Tiene modo oscuro, una ayuda, ajustes y los dos editores del diccionario. Desde la versión 3.37 la ventana está hecha con Qt, mediante PySide6; donde falta PySide6 se abre en su lugar la ventana anterior, hecha con Tk, y en los ajustes puede elegirse cualquiera de las dos.
 
 <figure class="screenshot">
   <img src="{{ "/images/py-words/gui_es.webp" | relative_url }}" alt="La ventana de py-words en modo oscuro, con las entradas de perspicio" loading="lazy">
@@ -86,7 +86,7 @@ Todos comparten el mismo diccionario, los mismos ajustes y el mismo historial de
 
 ### En Android
 
-[py-words para Android](https://github.com/{{ site.github_username }}/py-words-android) (versión 2.12) lleva dentro el propio py-words, con sus datos y un Python 3.13 para correrlo, así que funciona en el teléfono sin internet. Un menú cambia la fuente al sitio en línea, y viceversa; las dos muestran la misma página, y al cambiar de fuente se conserva la búsqueda que hay en pantalla. La primera vez, el diccionario tarda unos segundos en cargar en el teléfono; después, menos. Desde cualquier aplicación puede consultarse una palabra o una línea de latín: se selecciona y se elige *Buscar en py-words*, o se comparte el texto con la aplicación. Está escrita en Kotlin, con Chaquopy para correr Python, y necesita Android 10 o posterior en un dispositivo ARM de 64 bits. Se instala desde sus [versiones publicadas en GitHub](https://github.com/{{ site.github_username }}/py-words-android/releases), con [Obtainium](https://github.com/ImranR98/Obtainium) o desde mi propio repositorio de F-Droid, [nivaca.codeberg.page/fdroid](https://nivaca.codeberg.page/fdroid/). Los tres usan el mismo APK firmado, de modo que cualquiera de ellos actualiza a los otros.
+[py-words para Android](https://github.com/{{ site.github_username }}/py-words-android) (versión 2.15) lleva dentro el propio py-words, con sus datos y un Python 3.13 para correrlo, así que funciona en el teléfono sin internet. Un menú cambia la fuente al sitio en línea, y viceversa; las dos muestran la misma página, y al cambiar de fuente se conserva la búsqueda que hay en pantalla. La primera vez, el diccionario tarda unos segundos en cargar en el teléfono; después, menos. Desde cualquier aplicación puede consultarse una palabra o una línea de latín: se selecciona y se elige *Buscar en py-words*, o se comparte el texto con la aplicación. Está escrita en Kotlin, con Chaquopy para correr Python, y necesita Android 10 o posterior en un dispositivo ARM de 64 bits. Se instala desde sus [versiones publicadas en GitHub](https://github.com/{{ site.github_username }}/py-words-android/releases), con [Obtainium](https://github.com/ImranR98/Obtainium) o desde mi propio repositorio de F-Droid, [nivaca.codeberg.page/fdroid](https://nivaca.codeberg.page/fdroid/). Los tres usan el mismo APK firmado, de modo que cualquiera de ellos actualiza a los otros.
 
 <figure class="screenshot phone">
   <img src="{{ "/images/py-words/android.webp" | relative_url }}" alt="py-words para Android, con el análisis de arma y la entrada del DMLBS en Logeion" loading="lazy">
@@ -118,10 +118,11 @@ Cada versión está firmada y se publica en [GitHub](https://github.com/{{ site.
 |---|---|
 | Windows, macOS | un instalador que se construye en ese sistema a partir del código fuente, con `tools/bundle-installer.py` (el README explica cómo) |
 | Linux | un instalador (`.run`) o una AppImage, ambos con su propio Python |
+| Cualquier Linux | el Flatpak, un solo archivo sobre el runtime de KDE, que Flatpak trae de Flathub: `flatpak install --user py-words-v.VERSIÓN.flatpak` y luego `flatpak run io.github.nivaca.PyWords` (con `cli`, `tui` o `web` para los otros programas) |
 | Fedora | `sudo dnf copr enable nivaca/py-words` y luego `sudo dnf install py-words` |
 | Debian, Ubuntu | un paquete `.deb` firmado |
 | Android | la aplicación, desde sus versiones publicadas, Obtainium o F-Droid (véase arriba) |
-| Cualquier sistema con Python 3.13 | el zip, o un clon del repositorio: `python3 words_gui.py` |
+| Cualquier sistema con Python 3.13 | el zip, o un clon del repositorio: `python3 words_gui.py` (con PySide6 para la ventana), o `uv run words_gui.py` |
 
 Los instaladores y los paquetes añaden entradas al menú y un comando `py-words` (`py-words` abre la ventana; `py-words cli amicus` busca una palabra). Para usarlo desde el código fuente no hay nada que compilar: la carpeta es el programa.
 
@@ -151,4 +152,5 @@ Los pasos principales, desde la primera versión hasta la actual. El [registro d
   <li><span class="when">3.32, 3.33<br>26–27 nov.</span><span>Logeion, accesible de nuevo desde el instalador para Windows; el aviso de cookies de la Universidad de los Andes en la página web pública.</span></li>
   <li><span class="when">3.34, 3.35<br>28 nov.</span><span>Las lecturas más usuales primero, según los recuentos del LASLA, como los usa Collatinus; cada palabra de una línea, leída en su contexto; el vocabulario de un texto; el acento, si se quiere. 93&nbsp;373 entradas.</span></li>
   <li><span class="when">3.36<br>2 dic.</span><span>Las versiones, solo en GitHub, y ya sin instaladores para Windows y macOS (se construyen a partir del código fuente).</span></li>
+  <li><span class="when">3.37–3.40<br>2–3 dic.</span><span>La ventana y el editor, hechos con Qt (PySide6), con los anteriores en Tk como reserva y como opción en los ajustes; un proyecto de uv; el aviso de cookies de la página pública, otra vez visible; de nuevo un Flatpak.</span></li>
 </ul>

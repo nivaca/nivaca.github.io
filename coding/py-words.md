@@ -16,11 +16,11 @@ py-words analyses inflected Latin words, and whole lines of Latin, into their fo
 </div>
 
 <dl class="facts">
-  <dt>Version</dt><dd>3.36 (2 December 2026)</dd>
+  <dt>Version</dt><dd>3.40 (3 December 2026)</dd>
   <dt>Programs</dt><dd>a window, the command line, the terminal in full screen, a web page; also in KRunner and on Android</dd>
   <dt>Dictionary</dt><dd>93,373 entries, with meanings in English and in Spanish</dd>
   <dt>Interface</dt><dd>English, Spanish and Medieval Latin</dd>
-  <dt>Needs</dt><dd>Python 3.13 or later and its standard library, nothing more (the installers and the AppImage bring their own Python)</dd>
+  <dt>Needs</dt><dd>Python 3.13 or later; PySide6 for the window (without it, the older window made with Tk opens); nothing else for the command line, the terminal and the web page (the installers, the AppImage, the Flatpak and the packages bring what they need)</dd>
   <dt>Licence</dt><dd>GNU General Public License, version 3 or later</dd>
   <dt>Code</dt><dd><a href="https://github.com/{{ site.github_username }}/py-words">GitHub</a></dd>
 </dl>
@@ -46,7 +46,7 @@ All of them share the same dictionary, the same settings and the same history of
 
 ### The window
 
-`words_gui.py` is the usual way to use it: a search box, the direction (Latin to English or Spanish, or back), the language of the meanings, and the results, where a click on the first word of an entry, or a double click on any word, looks it up. It has a dark mode, a help guide, settings, and the two editors of the dictionary.
+`words_gui.py` is the usual way to use it: a search box, the direction (Latin to English or Spanish, or back), the language of the meanings, and the results, where a click on the first word of an entry, or a double click on any word, looks it up. It has a dark mode, a help guide, settings, and the two editors of the dictionary. Since version 3.37 the window is made with Qt, through PySide6; where PySide6 is missing, the older window, made with Tk, opens instead, and the settings can choose either.
 
 <figure class="screenshot">
   <img src="{{ "/images/py-words/gui_en.webp" | relative_url }}" alt="The window of py-words in dark mode, showing the entries of perspicio" loading="lazy">
@@ -86,7 +86,7 @@ All of them share the same dictionary, the same settings and the same history of
 
 ### On Android
 
-[py-words for Android](https://github.com/{{ site.github_username }}/py-words-android) (version 2.12) carries py-words itself, with its data and a Python 3.13 to run it, so it works on the phone without the Internet. A menu changes the source to the online site, and back; both show the same page, and changing the source keeps the search on the screen. The first time, the dictionary takes a few seconds to load on the phone, and less afterwards. A word or a line of Latin can be looked up from any app, by selecting it and choosing *Look up in py-words*, or by sharing the text with the app. The app is written in Kotlin, with Chaquopy to run Python, and needs Android 10 or later on a 64-bit ARM device. It can be installed from its [releases on GitHub](https://github.com/{{ site.github_username }}/py-words-android/releases), with [Obtainium](https://github.com/ImranR98/Obtainium), or from my own F-Droid repository, [nivaca.codeberg.page/fdroid](https://nivaca.codeberg.page/fdroid/); all three use the same signed APK, so any one of them updates the others.
+[py-words for Android](https://github.com/{{ site.github_username }}/py-words-android) (version 2.15) carries py-words itself, with its data and a Python 3.13 to run it, so it works on the phone without the Internet. A menu changes the source to the online site, and back; both show the same page, and changing the source keeps the search on the screen. The first time, the dictionary takes a few seconds to load on the phone, and less afterwards. A word or a line of Latin can be looked up from any app, by selecting it and choosing *Look up in py-words*, or by sharing the text with the app. The app is written in Kotlin, with Chaquopy to run Python, and needs Android 10 or later on a 64-bit ARM device. It can be installed from its [releases on GitHub](https://github.com/{{ site.github_username }}/py-words-android/releases), with [Obtainium](https://github.com/ImranR98/Obtainium), or from my own F-Droid repository, [nivaca.codeberg.page/fdroid](https://nivaca.codeberg.page/fdroid/); all three use the same signed APK, so any one of them updates the others.
 
 <figure class="screenshot phone">
   <img src="{{ "/images/py-words/android.webp" | relative_url }}" alt="py-words for Android, with the analysis of arma and the DMLBS entry from Logeion" loading="lazy">
@@ -118,10 +118,11 @@ Every release is signed, and is on [GitHub](https://github.com/{{ site.github_us
 |---|---|
 | Windows, macOS | an installer built on that system from the source, with `tools/bundle-installer.py` (the README says how) |
 | Linux | an installer (`.run`), or an AppImage, both with their own Python |
+| Any Linux | the Flatpak, one file on the KDE runtime, which Flatpak fetches from Flathub: `flatpak install --user py-words-v.VERSION.flatpak`, then `flatpak run io.github.nivaca.PyWords` (add `cli`, `tui` or `web` for the other programs) |
 | Fedora | `sudo dnf copr enable nivaca/py-words`, then `sudo dnf install py-words` |
 | Debian, Ubuntu | a signed `.deb` package |
 | Android | the app, from its releases, Obtainium or F-Droid (see above) |
-| Anywhere with Python 3.13 | the zip, or a clone of the repository: `python3 words_gui.py` |
+| Anywhere with Python 3.13 | the zip, or a clone of the repository: `python3 words_gui.py` (with PySide6 for the window), or `uv run words_gui.py` |
 
 The installers and the packages add menu entries and a `py-words` command (`py-words` opens the window, `py-words cli amicus` looks up a word). To use it from the source there is nothing to build: the folder is the program.
 
@@ -151,4 +152,5 @@ The main steps, from the first version to the present one. The [changelog](https
   <li><span class="when">3.32, 3.33<br>26–27 Nov.</span><span>Logeion reached again from the installer for Windows; the cookie consent of the Universidad de los Andes on the public web page.</span></li>
   <li><span class="when">3.34, 3.35<br>28 Nov.</span><span>The most usual readings first, by the counts of the LASLA, as Collatinus uses them; each word of a line read in its context; the vocabulary of a text; the stress, if wished. 93,373 entries.</span></li>
   <li><span class="when">3.36<br>2 Dec.</span><span>Releases on GitHub only; no more installers for Windows and macOS in them (they are built from the source).</span></li>
+  <li><span class="when">3.37–3.40<br>2–3 Dec.</span><span>The window and the editor made with Qt (PySide6), with the older ones in Tk kept as a reserve and as a choice in the settings; a project of uv; the cookie banner of the public page shown again; a Flatpak again.</span></li>
 </ul>
