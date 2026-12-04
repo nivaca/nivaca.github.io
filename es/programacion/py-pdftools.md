@@ -15,7 +15,7 @@ py-pdftools edita documentos PDF. Los anota y los censura, cambia sus etiquetas 
 </div>
 
 <dl class="facts">
-  <dt>Versión</dt><dd>1.47.0 (3 de diciembre de 2026)</dd>
+  <dt>Versión</dt><dd>1.48.0 (4 de diciembre de 2026)</dd>
   <dt>Programas</dt><dd>una ventana (<code>py-pdftools-gui</code>) y una línea de comandos (<code>py-pdftools</code>)</dd>
   <dt>Interfaz</dt><dd>inglés y español</dd>
   <dt>Escrito en</dt><dd>Python, con PyMuPDF, pikepdf, reportlab y PySide6 (Qt)</dd>
@@ -155,4 +155,5 @@ py-pdftools es joven: su primera versión salió el 19 de noviembre de 2026. Sig
   <li><span class="when">1.40.0–1.42.3<br>1–2 dic.</span><span>Editar texto conserva la fuente, el tamaño y el color del propio texto, dentro de los márgenes; varios marcadores elegidos a la vez; las teclas de Okular, Skim, Evince, Papers o SumatraPDF; los documentos, abiertos en el modo Leer; nueve temas de color más; la primera página, antes; las versiones publicadas, ya sin instaladores para Windows y macOS, y solo en GitHub; los documentos con muchos enlaces, abiertos antes.</span></li>
   <li><span class="when">1.43.0–1.45.0<br>2 dic.</span><span>Archivo &gt; Abrir un PDF en línea, y la extensión de Firefox «Abrir en py-pdftools», que puede abrir en el programa todos los PDF; Ayuda &gt; Buscar una orden, en todos los modos; un aviso cuando un documento declara seguir PDF/A, PDF/X, PDF/UA o PDF/E; Renombrar… en el menú de una pestaña.</span></li>
   <li><span class="when">1.46.0, 1.47.0<br>2–3 dic.</span><span>Sitios que siempre quedan para Firefox, en las opciones de la extensión; un Flatpak con cada versión.</span></li>
+  <li><span class="when">1.48.0<br>4 dic.</span><span>Texto seleccionado y marcado letra por letra; una columna marcada con Alt y un arrastre; un resaltado y su nota en un solo paso; una marca pasada a otro texto; nuevos valores por omisión (el programa en segundo plano, la última sesión abierta de nuevo, pestañas).</span></li>
 </ul>
