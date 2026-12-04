@@ -161,7 +161,7 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project" id="schematron-validator">
     <h3><a href="https://marketplace.visualstudio.com/items?itemName=NicolasVaughan.validate-schematron">Schematron Validator</a></h3>
     <p class="project-tagline">TEI-XML validation as you type in VS Code</p>
-    <p class="project-role">v0.13.0 · <span class="project-tags">VS Code</span> · <a href="https://marketplace.visualstudio.com/items?itemName=NicolasVaughan.validate-schematron">Marketplace</a> · <a href="https://github.com/{{ site.github_username }}/py-schematron-vscode">GitHub</a></p>
+    <p class="project-role">v0.13.1 · <span class="project-tags">VS Code</span> · <a href="https://marketplace.visualstudio.com/items?itemName=NicolasVaughan.validate-schematron">Marketplace</a> · <a href="https://github.com/{{ site.github_username }}/py-schematron-vscode">GitHub</a></p>
     <p>py-schematron in VS Code: each violation is underlined as you type and listed in the Problems panel, with the RelaxNG errors too if jing is installed.</p>
     <details>
       <summary>Read more</summary>

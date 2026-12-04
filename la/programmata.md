@@ -161,7 +161,7 @@ Programmata scribo maxime lingua [Python](https://www.python.org/): instrumenta 
   <li class="project" id="schematron-validator">
     <h3><a href="https://marketplace.visualstudio.com/items?itemName=NicolasVaughan.validate-schematron">Schematron Validator</a></h3>
     <p class="project-tagline">TEI-XML in VS Code dum scribis probare</p>
-    <p class="project-role">v0.13.0 · <span class="project-tags">VS Code</span> · <a href="https://marketplace.visualstudio.com/items?itemName=NicolasVaughan.validate-schematron">Marketplace</a> · <a href="https://github.com/{{ site.github_username }}/py-schematron-vscode">GitHub</a></p>
+    <p class="project-role">v0.13.1 · <span class="project-tags">VS Code</span> · <a href="https://marketplace.visualstudio.com/items?itemName=NicolasVaughan.validate-schematron">Marketplace</a> · <a href="https://github.com/{{ site.github_username }}/py-schematron-vscode">GitHub</a></p>
     <p>py-schematron in VS Code: quodque peccatum dum scribis sublineatur et in tabula problematum (Problems) recensetur, una cum erroribus RelaxNG si jing institutum est.</p>
     <details>
       <summary>Plura lege</summary>
