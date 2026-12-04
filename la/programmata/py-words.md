@@ -16,7 +16,7 @@ py-words voces Latinas flexas, et integras lineas Latinas, in formas suas et in 
 </div>
 
 <dl class="facts">
-  <dt>Editio</dt><dd>3.40 (die III mensis Decembris anni MMXXVI)</dd>
+  <dt>Editio</dt><dd>3.41 (die IV mensis Decembris anni MMXXVI)</dd>
   <dt>Programmata</dt><dd>fenestra, linea mandatorum, terminale totum quadrum occupans, pagina interretialis; etiam in KRunner et in Android</dd>
   <dt>Lexicon</dt><dd>93.373 articuli, cum significationibus Anglicis et Hispanicis</dd>
   <dt>Interfacies</dt><dd>Anglica, Hispanica et Latina medii evi</dd>
@@ -86,7 +86,7 @@ Omnia eodem lexico, eisdem optionibus et eadem historia inquisitionum utuntur.
 
 ### In Android
 
-[py-words pro Android](https://github.com/{{ site.github_username }}/py-words-android) (editio 2.15) ipsum py-words in se continet, cum datis eius et Python 3.13 quo currit, ita ut in telephono sine rete operetur. Per tabellam fons a telephono ad situm in rete transfertur, et rursus ad telephonum; uterque eandem paginam ostendit, et mutato fonte inquisitio in quadro manet. Prima vice lexicon in telephono paucis momentis oneratur, postea celerius. Vox vel linea Latina ex quolibet programmate queri potest, eam eligendo et *Look up in py-words* premendo, vel textum cum programmate communicando. Programma lingua Kotlin scriptum est, cum Chaquopy, per quod Python currit, et Android 10 aut recentiorem in machina ARM 64 bitorum requirit. Institui potest ex [editionibus eius in GitHub](https://github.com/{{ site.github_username }}/py-words-android/releases), per [Obtainium](https://github.com/ImranR98/Obtainium), vel ex meo repositorio F-Droid, [nivaca.codeberg.page/fdroid](https://nivaca.codeberg.page/fdroid/); omnes tres vie eodem fasciculo APK obsignato utuntur, ita ut quelibet renovet quod per ceteras institutum est.
+[py-words pro Android](https://github.com/{{ site.github_username }}/py-words-android) (editio 2.17) ipsum py-words in se continet, cum datis eius et Python 3.13 quo currit, ita ut in telephono sine rete operetur. Per tabellam fons a telephono ad situm in rete transfertur, et rursus ad telephonum; uterque eandem paginam ostendit, et mutato fonte inquisitio in quadro manet. Prima vice lexicon in telephono paucis momentis oneratur, postea celerius. Vox vel linea Latina ex quolibet programmate queri potest, eam eligendo et *Look up in py-words* premendo, vel textum cum programmate communicando. Programma lingua Kotlin scriptum est, cum Chaquopy, per quod Python currit, et Android 10 aut recentiorem in machina ARM 64 bitorum requirit. Institui potest ex [editionibus eius in GitHub](https://github.com/{{ site.github_username }}/py-words-android/releases), per [Obtainium](https://github.com/ImranR98/Obtainium), vel ex meo repositorio F-Droid, [nivaca.codeberg.page/fdroid](https://nivaca.codeberg.page/fdroid/); omnes tres vie eodem fasciculo APK obsignato utuntur, ita ut quelibet renovet quod per ceteras institutum est.
 
 <figure class="screenshot phone">
   <img src="{{ "/images/py-words/android.webp" | relative_url }}" alt="py-words pro Android, cum analysi vocis arma et articulo DMLBS ex Logeion" loading="lazy">
@@ -118,7 +118,7 @@ Omnes editiones obsignate sunt, et in [GitHub](https://github.com/{{ site.github
 |---|---|
 | Windows, macOS | institutor in ipso systemate ex fontibus factus, per `tools/bundle-installer.py` (README docet quomodo) |
 | Linux | institutor (`.run`), vel AppImage, ambo cum proprio Python |
-| Quodlibet systema Linux | Flatpak, unus fasciculus super runtime KDE, quod Flatpak ex Flathub petit: `flatpak install --user py-words-v.VERSIO.flatpak`, deinde `flatpak run io.github.nivaca.PyWords` (addito `cli`, `tui` vel `web` pro ceteris programmatis) |
+| Quodlibet systema Linux | Flatpak, unus fasciculus super runtime KDE, quod Flatpak ex Flathub petit: `flatpak install --user py-words-v.VERSIO.flatpak`, deinde `flatpak run io.github.nivaca.py-words` (addito `cli`, `tui` vel `web` pro ceteris programmatis) |
 | Fedora | `sudo dnf copr enable nivaca/py-words`, deinde `sudo dnf install py-words` |
 | Debian, Ubuntu | fasciculus `.deb` obsignatus |
 | Android | programma, ex editionibus eius, per Obtainium vel ex F-Droid (vide supra) |
@@ -153,4 +153,5 @@ Precipui gradus, a prima editione usque ad presentem. [Index mutationum](https:/
   <li><span class="when">3.34, 3.35<br>XXVIII Nov.</span><span>Lectiones usitatissime primo loco, ex numeris LASLA, ut eis Collatinus utitur; singula verba linee in contextu suo lecta; vocabularium textus; accentus, si placet. 93.373 articuli.</span></li>
   <li><span class="when">3.36<br>II Dec.</span><span>Editiones in GitHub tantum, iam sine institutoribus pro Windows et macOS (ex fontibus fiunt).</span></li>
   <li><span class="when">3.37–3.40<br>II–III Dec.</span><span>Fenestra et editor per Qt (PySide6) facta, antiquioribus per Tk factis ut subsidio et ut optione servatis; inceptum (project) uv; monitum de crustulis (cookies) pagine publice iterum visibile; Flatpak iterum.</span></li>
+  <li><span class="when">3.41<br>IV Dec.</span><span>Nomen proprium (ID) Flatpak, nunc <code>io.github.nivaca.py-words</code>, ut Flathub postulat.</span></li>
 </ul>

@@ -12,7 +12,7 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project project-featured" id="py-words">
     <p class="feature-label">Main project</p>
     <h2><a href="https://github.com/{{ site.github_username }}/py-words">py-words: a Latin dictionary with morphology</a></h2>
-    <p class="project-role">v3.40 · <span class="project-tags"><abbr title="in a window">GUI</abbr> · <abbr title="in a full-screen terminal">TUI</abbr> · <abbr title="on the command line">CLI</abbr> · Web · KRunner · Android</span> · <a href="https://github.com/{{ site.github_username }}/py-words">GitHub</a></p>
+    <p class="project-role">v3.41 · <span class="project-tags"><abbr title="in a window">GUI</abbr> · <abbr title="in a full-screen terminal">TUI</abbr> · <abbr title="on the command line">CLI</abbr> · Web · KRunner · Android</span> · <a href="https://github.com/{{ site.github_username }}/py-words">GitHub</a></p>
     <a class="project-shot" href="{{ "/coding/py-words/" | relative_url }}"><img src="{{ "/images/py-words/gui_en.webp" | relative_url }}" alt="The window of py-words in dark mode, showing the entries of perspicio" loading="lazy"></a>
     <p><b>py-words</b> is a Latin-English-Latin and Latin-Spanish-Latin dictionary written in Python. It started from William Whitaker's WORDS, but both code and data have been redesigned, and it now includes Lewis and Short's English dictionary and the Spanish ones of Echave-Sustaeta and De Miguel. It analyses inflected Latin words, and whole lines of Latin, into their forms and dictionary entries, with meanings in English or Spanish, and finds the Latin for English or Spanish words. It runs in a window, on the command line, in the terminal or in a web browser, and needs Python 3.13 or later, with PySide6 for the window. It also works in KRunner, the launcher of KDE Plasma, and as an Android app that carries the whole dictionary and needs no Internet connection.</p>
     <p><a class="button button-primary" href="{{ "/py-words/" | relative_url }}"><i class="fas fa-book-open" aria-hidden="true"></i> Try it in your browser</a>
@@ -77,6 +77,17 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
     <details>
       <summary>Read more</summary>
     <p><b>QuickView</b> is a reworked fork of <a href="https://github.com/MustaphaAlioglou/QuickView">Mustapha Alioglou's QuickView</a>, a macOS Quick Look-style previewer for KDE Plasma 6: select a file in Dolphin, press Space, and a floating preview panel appears; arrow keys walk the folder or page through a multi-file selection. It previews images, PDFs (with search and a contents sidebar), EPUB books laid out as pages, rendered Markdown, syntax-highlighted source code, HTML, audio and video, archive listings, spreadsheets as real grids, and office documents laid out as pages through LibreOffice. A resident daemon makes the panel appear in about 20 ms, and every parser runs in a bubblewrap sandbox with no network or filesystem access. The fork adds support for the Flathub LibreOffice, fixes a bug that could leave the panel hanging, splits the daemon into smaller modules and hardens the installer. It is written in Python with PySide6 and needs Python 3.15 or later and bubblewrap.</p>
+    </details>
+  </li>
+
+  <li class="project" id="py-antispam">
+    <h3><a href="https://github.com/{{ site.github_username }}/py-antispam">py-antispam</a></h3>
+    <p class="project-tagline">Unwanted mail to the trash, by rules of your own</p>
+    <p class="project-role">v0.1.0 · <span class="project-tags"><abbr title="on the command line">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-antispam">GitHub</a></p>
+    <p>Moves unwanted mail to the trash, in a Microsoft 365 (Outlook) mailbox or any IMAP one, following rules you write. It also looks in the junk folder, and every action can be undone.</p>
+    <details>
+      <summary>Read more</summary>
+    <p><b>py-antispam</b> moves unwanted mail to the trash, following rules of your own. It works on a Microsoft 365 (Outlook) mailbox, through Microsoft Graph, or on any IMAP mailbox (Gmail, Fastmail, Proton Mail Bridge, a university's own server), and it looks at the junk folder as well as the Inbox, so it also catches what the server's spam filter already put aside: in Microsoft 365, mail from blocked senders only goes to Junk Email, and inbox rules do not run there. The rules live in one text file and match the sender's address, domain or name, the subject (by a regular expression), the recipients or any header, alone or combined; other rules protect mail (<code>allow:</code>) or take it out of the junk folder (<code>keep:</code>). Each message is marked as read before it goes to the trash, every action is logged with its rule, and <code>antispam restore</code> undoes it. It can also unsubscribe from the blocked senders that offer one-click unsubscribe, show the senders you never read and how often each rule acts, and send a weekly summary to the desktop; a systemd timer runs it every day. It is written in Python with nothing but the standard library, needs Linux and Python 3.14 or later, and comes as a Fedora RPM or from the source.</p>
     </details>
   </li>
 </ul>
