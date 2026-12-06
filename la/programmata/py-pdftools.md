@@ -15,7 +15,7 @@ py-pdftools documenta PDF tractat. Ea annotat et expungit, titulos paginarum, ca
 </div>
 
 <dl class="facts">
-  <dt>Editio</dt><dd>1.49.0 (die IV mensis Decembris anni MMXXVI)</dd>
+  <dt>Editio</dt><dd>1.51.0 (die V mensis Decembris anni MMXXVI)</dd>
   <dt>Programmata</dt><dd>fenestra (<code>py-pdftools-gui</code>) et linea mandatorum (<code>py-pdftools</code>)</dd>
   <dt>Interfacies</dt><dd>Anglica et Hispanica</dd>
   <dt>Scriptum</dt><dd>lingua Python, cum PyMuPDF, pikepdf, reportlab et PySide6 (Qt)</dd>
@@ -45,7 +45,7 @@ Series bullarum in summa fenestra (vel Ctrl+1 usque ad Ctrl+6) eligit quid fenes
 
 - **Legere** (Read): pagine et imaguncule earum, cum instrumentis ad querendum, ad paginas percurrendas et ad amplificandum.
 - **OCR**: tesseract textum paginarum in imagines translatarum legit, qui in documento scribitur, invisibilis, sub imaginibus paginarum, ut inveniri, exscribi et notari possit. Voces de quibus tesseract dubitavit iuxta imagines suas ostenduntur, ut prius corrigantur. Pagine transverse aut inverse translate erigi possunt, et notitie linguarum accuratiores quibus tesseract utitur per ipsum programma e rete trahuntur.
-- **Expungere**: quadra super ea que tollenda sunt, vel manu ducta, vel super textum posita, vel per inquisitionem inventa, cum notis expunctionis. Ut signa expunctionis ipsius PDF servantur, et nichil tollitur donec exemplar expunctum scribatur: documentum novum, numquam id quod apertum est, in quo probatur num sub aliquo quadro textus adhuc legi possit. Mandatum Quere textum tectum (Find covered text) textum querit qui solum expunctus videtur, sed in fasciculo sub quadro nigro vel imagine adhuc latet.
+- **Expungere**: quadra super ea que tollenda sunt, vel manu ducta, vel super textum posita, vel per inquisitionem inventa, cum notis expunctionis. Ut signa expunctionis ipsius PDF servantur, et nichil tollitur donec mandatum Apply redactions ea que sub eis sunt in ipso documento aperto tollat, una interrogatione facta; deinde probatur num sub aliquo quadro textus adhuc legi possit, et mandatum Undo omnia restituit priusquam documentum servetur. Mandatum Quere textum tectum (Find covered text) textum querit qui solum expunctus videtur, sed in fasciculo sub quadro nigro vel imagine adhuc latet.
 - **Annotare**: illuminationes, note, quadra textus, figure, delineationes, nexus et sigilla (sive usitata, sive propria ex imagine vel pagina facta), ut annotationes PDF usitate scripta, cum tabula laterali que eas enumerat, querit, cribrat et ordinat.
 - **Foliare**: tituli paginarum (numeri Romani, numeri foliorum, prefixa), capita et calces cum numeris Bates, signa aquatica, aspectus documenti cum aperitur, et ordo paginarum, que omnia statim ac fiunt ostenduntur.
 - **Imponere**: libelli, plures pagine in una facie, dispositiones repetite, margines excedentes et note sectionis, series et directoria vigilata, que omnia, antequam serventur vel adhibeantur, inspici possunt.
@@ -156,4 +156,5 @@ py-pdftools recens est: prima eius editio die XIX mensis Novembris anni MMXXVI p
   <li><span class="when">1.43.0–1.45.0<br>II Dec.</span><span>File &gt; Open online PDF, et extensio Firefox «Open in py-pdftools», que omnia PDF in programmate aperire potest; Help &gt; Find a command in omnibus modis quaerit; monitum cum documentum se PDF/A, PDF/X, PDF/UA vel PDF/E sequi profitetur; Rename… etiam in tabella tabule documenti.</span></li>
   <li><span class="when">1.46.0, 1.47.0<br>II–III Dec.</span><span>Situs qui semper Firefox relinquuntur, in optionibus extensionis; Flatpak cum quaque editione.</span></li>
   <li><span class="when">1.48.0<br>IV Dec.</span><span>Textus singulis litteris electus et notatus; columna Alt et tractu notata; Highlight (illuminatio) cum commentario suo uno gradu; nota in alium textum translata; nova statuta prefinita (defaults: programma in occulto currens, ultima sessio rursus aperta, schedule).</span></li>
+  <li><span class="when">1.49.0–1.51.0<br>IV–V Dec.</span><span>Documenta prelo destinata (PDF/X) annotationes seorsum servantia, et interrogatio antequam pagine eorum mutentur; Apply redactions, mandatum quod textum sub signis in ipso documento aperto tollit, cum Undo; numeratio retrograda antequam extensio Firefox PDF aperiat; PDF ex instrumento quod paginas in imagines transfert (scanner) factum, sublatum.</span></li>
 </ul>

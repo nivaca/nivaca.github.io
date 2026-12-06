@@ -23,7 +23,7 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project project-featured" id="py-pdftools">
     <p class="feature-label">Main project</p>
     <h2><a href="https://github.com/{{ site.github_username }}/py-pdftools">py-pdftools: annotate, redact, label, impose and OCR PDF documents in one program</a></h2>
-    <p class="project-role">v1.49.0 · <span class="project-tags"><abbr title="in a window">GUI</abbr> · <abbr title="on the command line">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-pdftools">GitHub</a></p>
+    <p class="project-role">v1.51.0 · <span class="project-tags"><abbr title="in a window">GUI</abbr> · <abbr title="on the command line">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-pdftools">GitHub</a></p>
     <a class="project-shot" href="{{ "/coding/py-pdftools/" | relative_url }}"><img src="{{ "/images/py-pdftools/annotate_en.webp" | relative_url }}" alt="py-pdftools in the mode Annotate" loading="lazy"></a>
     <p><b>py-pdftools</b> edits PDF documents: it annotates and redacts them, changes their page labels, headers, footers, watermarks and the order of their pages, imposes them for printing, reads the text of their scanned pages with tesseract, and changes their text and pictures themselves. It brings together, in one window and one command line, seven programs I wrote before it (py-annotate, py-redact, py-foliation, py-imposition, py-pdfocr, pdf-word-finder and pdf2iso), and adds forms, digital signatures, passwords, bookmarks, and the combining, splitting and exporting of documents. From version 1.43.0 it also opens PDFs from the web, and a Firefox extension, “Open in py-pdftools”, sends it a PDF link or the PDF shown in a tab. It is in English and Spanish, and is written in Python with PyMuPDF, pikepdf, reportlab and PySide6; it comes as an AppImage or a Flatpak for Linux, as Fedora and Debian packages, with an installer for Linux, or from the source with Python 3.14 or later.</p>
     <p><a class="button button-primary" href="{{ "/coding/py-pdftools/" | relative_url }}"><i class="fas fa-info-circle" aria-hidden="true"></i> More about it</a></p>
@@ -72,11 +72,11 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project" id="quickview">
     <h3><a href="https://github.com/{{ site.github_username }}/QuickView">QuickView</a></h3>
     <p class="project-tagline">Quick Look-style file previews for KDE Plasma</p>
-    <p class="project-role">v1.1.1 · <span class="project-tags">KDE Plasma</span> · <a href="https://github.com/{{ site.github_username }}/QuickView">GitHub</a></p>
+    <p class="project-role">v1.2.0 · <span class="project-tags">KDE Plasma</span> · <a href="https://github.com/{{ site.github_username }}/QuickView">GitHub</a></p>
     <p>Press Space on a file in Dolphin and a preview appears: images, PDFs, EPUB books, Markdown, code, audio, video, spreadsheets and office documents. A reworked fork of Mustapha Alioglou's program.</p>
     <details>
       <summary>Read more</summary>
-    <p><b>QuickView</b> is a reworked fork of <a href="https://github.com/MustaphaAlioglou/QuickView">Mustapha Alioglou's QuickView</a>, a macOS Quick Look-style previewer for KDE Plasma 6: select a file in Dolphin, press Space, and a floating preview panel appears; arrow keys walk the folder or page through a multi-file selection. It previews images, PDFs (with search and a contents sidebar), EPUB books laid out as pages, rendered Markdown, syntax-highlighted source code, HTML, audio and video, archive listings, spreadsheets as real grids, and office documents laid out as pages through LibreOffice. A resident daemon makes the panel appear in about 20 ms, and every parser runs in a bubblewrap sandbox with no network or filesystem access. The fork adds support for the Flathub LibreOffice, fixes a bug that could leave the panel hanging, splits the daemon into smaller modules and hardens the installer. It is written in Python with PySide6 and needs Python 3.15 or later and bubblewrap.</p>
+    <p><b>QuickView</b> is a reworked fork of <a href="https://github.com/MustaphaAlioglou/QuickView">Mustapha Alioglou's QuickView</a>, a macOS Quick Look-style previewer for KDE Plasma 6: select a file in Dolphin, press Space, and a floating preview panel appears; arrow keys walk the folder or page through a multi-file selection. It previews images, PDFs (with search and a contents sidebar), EPUB books laid out as pages, rendered Markdown, syntax-highlighted source code, HTML, audio and video, archive listings, spreadsheets as real grids, and office documents laid out as pages through LibreOffice. PDFs, and Word or ODF text documents, show their comments. A resident daemon makes the panel appear in about 20 ms, and every parser runs in a bubblewrap sandbox with no network or filesystem access. The fork adds support for the Flathub LibreOffice, fixes a bug that could leave the panel hanging, splits the daemon into smaller modules and hardens the installer. It is written in Python with PySide6 and needs Python 3.15 or later and bubblewrap.</p>
     </details>
   </li>
 
@@ -94,11 +94,22 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project" id="py-antispam">
     <h3><a href="https://github.com/{{ site.github_username }}/py-antispam">py-antispam</a></h3>
     <p class="project-tagline">Unwanted mail to the trash, by rules of your own</p>
-    <p class="project-role">v0.2.2 · <span class="project-tags"><abbr title="on the command line">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-antispam">GitHub</a></p>
+    <p class="project-role">v0.2.3 · <span class="project-tags"><abbr title="on the command line">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-antispam">GitHub</a></p>
     <p>Moves unwanted mail to the trash, in a Microsoft 365 (Outlook) mailbox or any IMAP one, following rules you write. It also looks in the junk folder, and every action can be undone.</p>
     <details>
       <summary>Read more</summary>
     <p><b>py-antispam</b> moves unwanted mail to the trash, following rules of your own. It works on a Microsoft 365 (Outlook) mailbox, through Microsoft Graph, or on any IMAP mailbox (Gmail, Fastmail, Proton Mail Bridge, a university's own server), and it looks at the junk folder as well as the Inbox, so it also catches what the server's spam filter already put aside: in Microsoft 365, mail from blocked senders only goes to Junk Email, and inbox rules do not run there. Several mailboxes can be handled at once, each its own account, with the same rules. The rules live in one text file and match the sender's address, domain or name, the subject (by a regular expression), the recipients or any header, alone or combined; other rules protect mail (<code>allow:</code>) or take it out of the junk folder (<code>keep:</code>). Each message is marked as read before it goes to the trash, every action is logged with its rule, and <code>antispam restore</code> undoes it. It can also unsubscribe from the blocked senders that offer one-click unsubscribe, show the senders you never read and how often each rule acts, and send a weekly summary to the desktop; a systemd timer runs it every day. It is written in Python with nothing but the standard library, needs Linux and Python 3.14 or later, and comes as a Fedora RPM or from the source.</p>
+    </details>
+  </li>
+
+  <li class="project" id="py-lockkeyboard">
+    <h3><a href="https://github.com/{{ site.github_username }}/py-lockkeyboard">py-lockkeyboard</a></h3>
+    <p class="project-tagline">Lock the keyboard for a while, to clean it</p>
+    <p class="project-role">v0.1.0 · <span class="project-tags"><abbr title="in a window">GUI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-lockkeyboard">GitHub</a></p>
+    <p>Locks every keyboard for a while, with a large countdown, so that it can be cleaned; the mouse and the touchpad keep working, on Wayland and on X11.</p>
+    <details>
+      <summary>Read more</summary>
+    <p><b>py-lockkeyboard</b> is a small window that locks the keyboard for a while, so that it can be cleaned. While the time runs (30 seconds unless one chooses other), no key reaches the desktop or any program, and the window shows a large countdown with two buttons: +30 s adds another lap of time, and Unlock now gives the keyboard back at once, as closing the window does. It takes the keyboards with the kernel's <code>EVIOCGRAB</code>, so it works the same on Wayland and on X11, and it takes only true keyboards: mice, touchpads, trackpoints, tablets and touch screens are never locked, and <code>--list</code> shows what would be. Only a small helper, with nothing but the standard library, runs with the rights of root; installed with a polkit rule, it locks without asking for a password, and it gives the keyboard back as soon as the window closes or dies, or at its own deadline, so the keyboard can't stay locked by mistake. The interface is in English and Spanish. It is written in Python with Tkinter, needs Linux and Python 3.14 or later, and comes as a Fedora package (in Copr), a wheel, or from the source.</p>
     </details>
   </li>
 </ul>
@@ -173,7 +184,7 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project" id="py-schematron-el">
     <h3><a href="https://github.com/{{ site.github_username }}/py-schematron.el">py-schematron.el</a></h3>
     <p class="project-tagline">TEI-XML validation as you type in Emacs, with Flycheck or Flymake</p>
-    <p class="project-role">v1.1.1 · <span class="project-tags">Emacs</span> · <a href="https://github.com/{{ site.github_username }}/py-schematron.el">GitHub</a></p>
+    <p class="project-role">v1.1.2 · <span class="project-tags">Emacs</span> · <a href="https://github.com/{{ site.github_username }}/py-schematron.el">GitHub</a></p>
     <p>py-schematron in Emacs, with Flycheck or Flymake: problems underlined as you type, and completion from the RelaxNG schema in nxml-mode.</p>
     <details>
       <summary>Read more</summary>

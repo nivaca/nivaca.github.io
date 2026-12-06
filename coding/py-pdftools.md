@@ -15,7 +15,7 @@ py-pdftools edits PDF documents. It annotates and redacts them, changes their pa
 </div>
 
 <dl class="facts">
-  <dt>Version</dt><dd>1.49.0 (4 December 2026)</dd>
+  <dt>Version</dt><dd>1.51.0 (5 December 2026)</dd>
   <dt>Programs</dt><dd>a window (<code>py-pdftools-gui</code>) and a command line (<code>py-pdftools</code>)</dd>
   <dt>Interface</dt><dd>English and Spanish</dd>
   <dt>Written in</dt><dd>Python, with PyMuPDF, pikepdf, reportlab and PySide6 (Qt)</dd>
@@ -45,7 +45,7 @@ A bar at the top of the window (or Ctrl+1 to Ctrl+6) chooses what the window doe
 
 - **Read**: the pages and their thumbnails, with the tools to find, move through the pages and zoom.
 - **OCR**: tesseract reads the text of the scanned pages, and it is written into the document, invisible, under the pictures of the pages, so that it can be found, copied and marked. The words tesseract was not sure of are shown beside their pictures, to be corrected first. Pages scanned sideways or upside down can be turned, and tesseract's more accurate language models are downloaded from the program.
-- **Redact**: boxes over what is to be removed, drawn by hand, put over text, or found by a search, with redaction codes. They are saved as the PDF's own redaction marks, and nothing is removed until the redacted copy is written: a new file, never the one open, which is checked for any text still readable under a box. Find covered text looks for text that only seems redacted, still in the file under a black box or a picture.
+- **Redact**: boxes over what is to be removed, drawn by hand, put over text, or found by a search, with redaction codes. They are saved as the PDF's own redaction marks, and nothing is removed until Apply redactions removes what is under them, in the document open, after one question; the result is checked for any text still readable under a box, and Undo brings everything back until the document is saved. Find covered text looks for text that only seems redacted, still in the file under a black box or a picture.
 - **Annotate**: highlights, notes, text boxes, shapes, drawings, links and stamps (the standard ones, and stamps of one's own made of a picture or a page), written as ordinary PDF annotations, with a panel that lists, searches, filters and sorts them.
 - **Foliate**: page labels (roman numbers, folios, prefixes), headers and footers with Bates numbers, watermarks, the view when the document is opened, and the order of the pages, all shown as soon as they are made.
 - **Impose**: booklets, n-up, step and repeat, bleeds and crop marks, sequences and hot folders, previewed before they are saved or applied.
@@ -156,4 +156,5 @@ py-pdftools is young: its first version came out on 19 November 2026. The main s
   <li><span class="when">1.43.0–1.45.0<br>2 Dec.</span><span>File &gt; Open online PDF, and the Firefox extension “Open in py-pdftools”, which can open every PDF in it; Help &gt; Find a command searches every mode; a notice when a document claims to follow PDF/A, PDF/X, PDF/UA or PDF/E; Rename… in the menu of a tab.</span></li>
   <li><span class="when">1.46.0, 1.47.0<br>2–3 Dec.</span><span>Sites always left to Firefox, in the options of the extension; a Flatpak with each release.</span></li>
   <li><span class="when">1.48.0<br>4 Dec.</span><span>Text selected and marked letter by letter; a column marked with Alt and a drag; a highlight and its note in one step; a mark moved onto other text; new defaults (running in the background, the last session opened again, tabs).</span></li>
+  <li><span class="when">1.49.0–1.51.0<br>4–5 Dec.</span><span>Files for print (PDF/X) keep their annotations apart, and changes to their pages ask first; Apply redactions removes the text under the marks in the document open, with Undo; a countdown before the Firefox extension opens a PDF; scanning removed.</span></li>
 </ul>

@@ -15,7 +15,7 @@ py-pdftools edita documentos PDF. Los anota y los censura, cambia sus etiquetas 
 </div>
 
 <dl class="facts">
-  <dt>Versión</dt><dd>1.49.0 (4 de diciembre de 2026)</dd>
+  <dt>Versión</dt><dd>1.51.0 (5 de diciembre de 2026)</dd>
   <dt>Programas</dt><dd>una ventana (<code>py-pdftools-gui</code>) y una línea de comandos (<code>py-pdftools</code>)</dd>
   <dt>Interfaz</dt><dd>inglés y español</dd>
   <dt>Escrito en</dt><dd>Python, con PyMuPDF, pikepdf, reportlab y PySide6 (Qt)</dd>
@@ -45,7 +45,7 @@ Una barra en la parte de arriba de la ventana (o Ctrl+1 a Ctrl+6) elige qué hac
 
 - **Leer**: las páginas y sus miniaturas, con las herramientas para buscar, recorrer las páginas y cambiar el tamaño.
 - **OCR**: tesseract lee el texto de las páginas escaneadas, y ese texto se escribe en el documento, invisible, bajo las imágenes de las páginas, para que se pueda buscar, copiar y marcar. Las palabras de las que tesseract no estuvo seguro se muestran junto a sus imágenes, para corregirlas antes. Las páginas escaneadas de lado o al revés pueden girarse, y los modelos más precisos de tesseract se descargan desde el propio programa.
-- **Censurar**: recuadros sobre lo que debe quitarse, dibujados a mano, puestos sobre un texto o hallados con una búsqueda, con códigos de censura. Se guardan como las marcas de censura del propio PDF, y nada se quita hasta que se escribe la copia censurada: un archivo nuevo, nunca el que está abierto, en el que se comprueba que bajo ningún recuadro quede texto legible. Buscar texto cubierto encuentra el texto que solo parece censurado y sigue en el archivo bajo un recuadro negro o una imagen.
+- **Censurar**: recuadros sobre lo que debe quitarse, dibujados a mano, puestos sobre un texto o hallados con una búsqueda, con códigos de censura. Se guardan como las marcas de censura del propio PDF, y nada se quita hasta que Aplicar censuras borra lo que hay bajo ellas, en el documento abierto, tras una sola pregunta; en el resultado se comprueba que bajo ningún recuadro quede texto legible, y Deshacer lo devuelve todo mientras no se guarde el documento. Buscar texto cubierto encuentra el texto que solo parece censurado y sigue en el archivo bajo un recuadro negro o una imagen.
 - **Anotar**: resaltados, notas, cuadros de texto, formas, dibujos, enlaces y sellos (los estándar, y sellos propios hechos de una imagen o de una página), escritos como anotaciones PDF corrientes, con un panel que las lista, las busca, las filtra y las ordena.
 - **Foliar**: etiquetas de página (números romanos, folios, prefijos), encabezados y pies de página con números Bates, marcas de agua, la vista al abrir el documento y el orden de las páginas, y todo se ve en cuanto se hace.
 - **Imponer**: folletos, n-up, paso y repetición, sangrados y marcas de corte, secuencias y carpetas vigiladas, con una vista previa antes de guardarlos o aplicarlos.
@@ -156,4 +156,5 @@ py-pdftools es joven: su primera versión salió el 19 de noviembre de 2026. Sig
   <li><span class="when">1.43.0–1.45.0<br>2 dic.</span><span>Archivo &gt; Abrir un PDF en línea, y la extensión de Firefox «Abrir en py-pdftools», que puede abrir en el programa todos los PDF; Ayuda &gt; Buscar una orden, en todos los modos; un aviso cuando un documento declara seguir PDF/A, PDF/X, PDF/UA o PDF/E; Renombrar… en el menú de una pestaña.</span></li>
   <li><span class="when">1.46.0, 1.47.0<br>2–3 dic.</span><span>Sitios que siempre quedan para Firefox, en las opciones de la extensión; un Flatpak con cada versión.</span></li>
   <li><span class="when">1.48.0<br>4 dic.</span><span>Texto seleccionado y marcado letra por letra; una columna marcada con Alt y un arrastre; un resaltado y su nota en un solo paso; una marca pasada a otro texto; nuevos valores por omisión (el programa en segundo plano, la última sesión abierta de nuevo, pestañas).</span></li>
+  <li><span class="when">1.49.0–1.51.0<br>4–5 dic.</span><span>Archivos para imprenta (PDF/X) con sus anotaciones aparte, y una pregunta antes de cambiar sus páginas; Aplicar censuras, que quita en el documento abierto el texto bajo las marcas, con Deshacer; una cuenta regresiva antes de que la extensión de Firefox abra un PDF; el escaneo, retirado.</span></li>
 </ul>
