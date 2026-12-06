@@ -105,7 +105,7 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project" id="py-lockkeyboard">
     <h3><a href="https://github.com/{{ site.github_username }}/py-lockkeyboard">py-lockkeyboard</a></h3>
     <p class="project-tagline">Lock the keyboard for a while, to clean it</p>
-    <p class="project-role">v0.1.0 · <span class="project-tags"><abbr title="in a window">GUI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-lockkeyboard">GitHub</a></p>
+    <p class="project-role">v0.2.1 · <span class="project-tags"><abbr title="in a window">GUI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-lockkeyboard">GitHub</a></p>
     <p>Locks every keyboard for a while, with a large countdown, so that it can be cleaned; the mouse and the touchpad keep working, on Wayland and on X11.</p>
     <details>
       <summary>Read more</summary>

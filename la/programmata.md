@@ -105,7 +105,7 @@ Programmata scribo maxime lingua [Python](https://www.python.org/): instrumenta 
   <li class="project" id="py-lockkeyboard">
     <h3><a href="https://github.com/{{ site.github_username }}/py-lockkeyboard">py-lockkeyboard</a></h3>
     <p class="project-tagline">Claviaturam ad tempus claudere, ut purgetur</p>
-    <p class="project-role">v0.1.0 · <span class="project-tags"><abbr title="in fenestra">GUI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-lockkeyboard">GitHub</a></p>
+    <p class="project-role">v0.2.1 · <span class="project-tags"><abbr title="in fenestra">GUI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-lockkeyboard">GitHub</a></p>
     <p>Omnes claviaturas ad tempus claudit, cum magna numeratione retrograda, ut purgari possint; mus et tabula tactilis (touchpad) operari pergunt, in Wayland et in X11.</p>
     <details>
       <summary>Plura lege</summary>

@@ -105,7 +105,7 @@ Escribo programas sobre todo en [Python](https://www.python.org/): herramientas 
   <li class="project" id="py-lockkeyboard">
     <h3><a href="https://github.com/{{ site.github_username }}/py-lockkeyboard">py-lockkeyboard</a></h3>
     <p class="project-tagline">Bloquear el teclado un rato, para limpiarlo</p>
-    <p class="project-role">v0.1.0 · <span class="project-tags"><abbr title="en una ventana">GUI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-lockkeyboard">GitHub</a></p>
+    <p class="project-role">v0.2.1 · <span class="project-tags"><abbr title="en una ventana">GUI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-lockkeyboard">GitHub</a></p>
     <p>Bloquea todos los teclados un rato, con una cuenta regresiva grande, para poder limpiarlos; el ratón y el touchpad siguen andando, en Wayland y en X11.</p>
     <details>
       <summary>Leer más</summary>
