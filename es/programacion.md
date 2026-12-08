@@ -112,6 +112,17 @@ Escribo programas sobre todo en [Python](https://www.python.org/): herramientas 
     <p><b>py-lockkeyboard</b> es una ventana pequeña que bloquea el teclado un rato, para poder limpiarlo. Mientras corre el tiempo (30 segundos, si no se elige otra cosa), ninguna tecla llega al escritorio ni a ningún programa, y la ventana muestra una cuenta regresiva grande con dos botones: +30 s suma otra vuelta de tiempo, y Desbloquear ya devuelve el teclado enseguida, igual que cerrar la ventana. Toma los teclados con <code>EVIOCGRAB</code>, del núcleo, así que funciona igual en Wayland y en X11, y solo toma teclados de verdad: ratones, touchpads, trackpoints, tabletas y pantallas táctiles nunca se bloquean, y <code>--list</code> muestra qué se bloquearía. Solo un pequeño ayudante, que no usa más que la biblioteca estándar, corre con los permisos de root; instalado con una regla de polkit, bloquea sin pedir contraseña, y devuelve el teclado en cuanto la ventana se cierra o muere, o al vencerse su propio plazo, de modo que el teclado no puede quedar bloqueado por error. La interfaz está en inglés y en español. Está escrito en Python con Tkinter, necesita Linux y Python 3.14 o posterior, y se instala como paquete de Fedora (en Copr), como wheel o desde el código fuente.</p>
     </details>
   </li>
+
+  <li class="project" id="krunner-org-roam">
+    <h3><a href="https://github.com/{{ site.github_username }}/krunner-org-roam">krunner-org-roam</a></h3>
+    <p class="project-tagline">Sus notas de org-roam, buscadas desde KRunner</p>
+    <p class="project-role">v1.0 · <span class="project-tags">KRunner</span> · <a href="https://github.com/{{ site.github_username }}/krunner-org-roam">GitHub</a></p>
+    <p>Busca desde KRunner, en KDE Plasma 6, los encabezados de sus notas de org-roam y los abre en Emacs en ese encabezado; también puede empezar una nota nueva.</p>
+    <details>
+      <summary>Leer más</summary>
+    <p><b>krunner-org-roam</b> pone en KRunner, en KDE Plasma 6, los encabezados de sus notas de <a href="https://www.orgroam.com/">org-roam</a>: se escribe <code>org</code> y algunas palabras, y aparecen los encabezados que las contienen, con el título de su nota y sus etiquetas; <code>org rosa #latin</code> deja solo lo que tiene la etiqueta latin. La búsqueda pasa por alto las mayúsculas, las tildes y los apóstrofos, halla una palabra también en los encabezados de arriba o en el título de la nota, busca además en los alias y pone primero lo que coincide exactamente y las notas que usted abre más a menudo. Enter abre la nota en Emacs en ese encabezado, desplegado, en el Emacs que ya está abierto o en uno nuevo; otras acciones copian un enlace de Org al encabezado, y el último resultado crea una nota nueva con ese título mediante la captura de org-roam. Toma la lista de notas de la base de datos de org-roam (o todos los archivos <code>.org</code> de la carpeta) y los encabezados de los archivos mismos, y solo vuelve a leer un archivo cuando ha cambiado; una pequeña aplicación de configuración, en Tk, tiene una búsqueda de prueba y el historial. Está escrito en Python, habla con KRunner por D-Bus, necesita Python 3.14 o posterior y se instala como paquete de Fedora (en Copr) o desde el código fuente.</p>
+    </details>
+  </li>
 </ul>
 
 <h2 class="project-group">Música</h2>

@@ -112,6 +112,17 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
     <p><b>py-lockkeyboard</b> is a small window that locks the keyboard for a while, so that it can be cleaned. While the time runs (30 seconds unless one chooses other), no key reaches the desktop or any program, and the window shows a large countdown with two buttons: +30 s adds another lap of time, and Unlock now gives the keyboard back at once, as closing the window does. It takes the keyboards with the kernel's <code>EVIOCGRAB</code>, so it works the same on Wayland and on X11, and it takes only true keyboards: mice, touchpads, trackpoints, tablets and touch screens are never locked, and <code>--list</code> shows what would be. Only a small helper, with nothing but the standard library, runs with the rights of root; installed with a polkit rule, it locks without asking for a password, and it gives the keyboard back as soon as the window closes or dies, or at its own deadline, so the keyboard can't stay locked by mistake. The interface is in English and Spanish. It is written in Python with Tkinter, needs Linux and Python 3.14 or later, and comes as a Fedora package (in Copr), a wheel, or from the source.</p>
     </details>
   </li>
+
+  <li class="project" id="krunner-org-roam">
+    <h3><a href="https://github.com/{{ site.github_username }}/krunner-org-roam">krunner-org-roam</a></h3>
+    <p class="project-tagline">Your org-roam notes, searched from KRunner</p>
+    <p class="project-role">v1.0 · <span class="project-tags">KRunner</span> · <a href="https://github.com/{{ site.github_username }}/krunner-org-roam">GitHub</a></p>
+    <p>Finds the headlines of your org-roam notes from KRunner, in KDE Plasma 6, and opens them in Emacs at that headline; it can also start a new note.</p>
+    <details>
+      <summary>Read more</summary>
+    <p><b>krunner-org-roam</b> puts the headlines of one's <a href="https://www.orgroam.com/">org-roam</a> notes in KRunner, in KDE Plasma 6: type <code>org</code> and some words, and the headlines that have them appear, with the titles of their notes and their tags; <code>org rosa #latin</code> keeps only what is tagged latin. The search ignores case, accents and apostrophes, finds a word also in the headlines above or in the note's title, searches the aliases too, and puts first the exact matches and the notes opened most often. Enter opens the note in Emacs at that headline, unfolded, in the Emacs already running or in a new one; other actions copy an Org link to the headline, and the last result makes a new note with that title through org-roam's capture. It reads the list of notes from org-roam's database (or every <code>.org</code> file of the folder) and the headlines from the files themselves, and reads a file again only when it has changed; a small settings app, in Tk, has a trial search and the history. It is written in Python, talks to KRunner over D-Bus, needs Python 3.14 or later, and comes as a Fedora package (in Copr) or from the source.</p>
+    </details>
+  </li>
 </ul>
 
 <h2 class="project-group">Music</h2>

@@ -112,6 +112,17 @@ I write engynes mooſt in [Python](https://www.python.org/): toles for þe lyne 
     <p><b>py-lockkeyboard</b> is a ſmal wyndowe þat lokkeþ þe keyborde a while, ſo þat it may ben clenſed. While þe tyme renneþ (30 ſecoundes, but if men cheſe oþer), no keye comeþ to þe deſke ne to any engyn, and þe wyndowe ſheweþ a grete rekenynge of þe ſecoundes þat remaynen, wiþ two botouns: +30 s addeþ anoþer ſpace of tyme, and Unlock now ȝeueþ þe keyborde aȝeyn anon, as þe cloſynge of þe wyndowe ȝeueþ it. It takeþ þe keybordes wiþ þe <code>EVIOCGRAB</code> of þe kernel, ſo þat it werkeþ in þe ſame wiſe on Wayland and on X11, and it takeþ oonly verray keybordes: mys, touchpads, trackpoints, tables for to drawen vpon and ſcreenes þat felen þe touche ben neuere lokked, and <code>--list</code> ſheweþ what ſholde ben. Oonly a ſmal helpere, wiþ nat but þe librarie þat comeþ wiþ Python, renneþ wiþ þe riȝtes of root; ſet vp wiþ a reule of polkit, it lokkeþ wiþouten axynge a ſecree word, and it ȝeueþ þe keyborde aȝeyn as ſoone as þe wyndowe cloſeþ or dyeþ, or at his owene terme, ſo þat þe keyborde may nat dwellen lokked by errour. Þe interface ſpekeþ Engliſſh and Spaigniſſh. It is writen in Python wiþ Tkinter, nedeþ Linux and Python 3.14 or later, and comeþ as a pakke for Fedora (in Copr), a wheel, or from þe ſources.</p>
     </details>
   </li>
+
+  <li class="project" id="krunner-org-roam">
+    <h3><a href="https://github.com/{{ site.github_username }}/krunner-org-roam">krunner-org-roam</a></h3>
+    <p class="project-tagline">Youre notes of org-roam, ſouȝt from KRunner</p>
+    <p class="project-role">v1.0 · <span class="project-tags">KRunner</span> · <a href="https://github.com/{{ site.github_username }}/krunner-org-roam">GitHub</a></p>
+    <p>Sekeþ from KRunner, in KDE Plasma 6, þe rubriches of youre notes of org-roam, and openeþ hem in Emacs at þat rubriche; it may alſo bigynne a newe note.</p>
+    <details>
+      <summary>Rede more</summary>
+    <p><b>krunner-org-roam</b> putteþ þe rubriches of youre notes of <a href="https://www.orgroam.com/">org-roam</a> in KRunner, in KDE Plasma 6: write <code>org</code> and ſom wordes, and þe rubriches þat han hem apperen, wiþ þe titles of hir notes and hir tagges; <code>org rosa #latin</code> kepeþ oonly þat which is tagged latin. Þe ſekynge takeþ noon hede of capital lettres, accentes and apoſtrophes, fyndeþ a word eek in þe rubriches aboue or in þe title of þe note, ſekeþ alſo þe ſecounde names (aliases), and putteþ firſt þo þat acorden fully and þe notes þat ȝe openen mooſt ofte. Þe keye Enter openeþ þe note in Emacs at þat rubriche, vnfolden, in þe Emacs þat renneþ al redy or in a newe; oþere dedes copien a lynk of Org to þe rubriche, and þe laſte fyndynge makeþ a newe note wiþ þat title by þe capture of org-roam. It takeþ þe liſte of þe notes from þe database of org-roam (or euery file <code>.org</code> of þe folder) and þe rubriches from þe files hemſelf, and redeþ a file aȝeyn oonly whan it is chaunged; a ſmal wyndowe of ſettynges, in Tk, haþ a ſekynge for to aſſayen and þe hiſtorie. It is writen in Python, ſpekeþ wiþ KRunner by D-Bus, nedeþ Python 3.14 or later, and comeþ as a pakke for Fedora (in Copr) or from þe ſources.</p>
+    </details>
+  </li>
 </ul>
 
 <h2 class="project-group">Muſyk</h2>

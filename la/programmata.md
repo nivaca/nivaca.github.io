@@ -112,6 +112,17 @@ Programmata ſcribo maxime lingua [Python](https://www.python.org/): inſtrument
     <p><b>py-lockkeyboard</b> parua feneſtra eſt que clauiaturam ad tempus claudit, vt purgari poſſit. Dum tempus currit (triginta ſecunde, niſi aliud tempus eligitur), nulla clauis ad menſam vel ad vllum programma peruenit, et feneſtra magnam numerationem retrogradam oſtendit cum duabus bullis: +30 s aliud ſpatium temporis addit, et Unlock now clauiaturam ſtatim reddit, non aliter quam ſi feneſtra claudatur. Clauiaturas per <code>EVIOCGRAB</code> nuclei (kernel) capit, ita vt in Wayland et in X11 eodem modo operetur, et veras tantum clauiaturas capit: mures, tabule tactiles (touchpads), trackpoints, tabule ſcriptorie (tablets) et quadra tactilia (touch screens) numquam clauduntur, et <code>--list</code> oſtendit que clauderentur. Solus adiutor paruus (helper), ſola bibliotheca communi adhibita, cum iuribus radicis (root) currit; cum regula polkit inſtitutus, nullo verbo arcano petito claudit, et clauiaturam reddit ſimul ac feneſtra clauditur vel perit, vel termino ſuo adueniente, ita vt clauiatura numquam per errorem clauſa maneat. Interfacies Anglice et Hiſpanice loquitur. Lingua Python cum Tkinter ſcriptum eſt, Linux et Python 3.14 aut recentiorem requirit, et vt faſciculus Fedore (in Copr), vt wheel vel ex fontibus inſtituitur.</p>
     </details>
   </li>
+
+  <li class="project" id="krunner-org-roam">
+    <h3><a href="https://github.com/{{ site.github_username }}/krunner-org-roam">krunner-org-roam</a></h3>
+    <p class="project-tagline">Notule org-roam per KRunner queſite</p>
+    <p class="project-role">v1.0 · <span class="project-tags">KRunner</span> · <a href="https://github.com/{{ site.github_username }}/krunner-org-roam">GitHub</a></p>
+    <p>Rubricas notularum tuarum org-roam per KRunner, in KDE Plasma 6, querit et in Emacs ad ipſam rubricam aperit; nouam quoque notulam incipere poteſt.</p>
+    <details>
+      <summary>Plura lege</summary>
+    <p><b>krunner-org-roam</b> rubricas notularum tuarum <a href="https://www.orgroam.com/">org-roam</a> in KRunner, in KDE Plasma 6, ponit: ſcribe <code>org</code> et aliquot verba, et rubrice que ea continent apparent, cum titulis notularum ad quas pertinent et cum ſignis (tags); <code>org rosa #latin</code> ea ſola ſeruat que ſigno latin notantur. Inquiſitio litteras maiuſculas, accentus et apoſtrophos negligit, verbum etiam in rubricis ſuperioribus vel in titulo notule inuenit, nomina altera (aliases) quoque perſcrutatur, et primo loco ponit que plane congruunt et notulas quas ſepius aperis. Clauis Enter notulam in Emacs ad eam rubricam aperit, explicatam, in Emacs iam currente vel in nouo; alie actiones nexum Org ad rubricam exſcribunt, et vltimum inuentum nouam notulam eo titulo per captionem (capture) org-roam facit. Indicem notularum ex tabulario (database) org-roam ſumit (vel omnia documenta <code>.org</code> capſe), rubricas ex ipſis documentis, nec documentum iterum legit niſi mutatum ſit; parua feneſtra optionum, in Tk, inquiſitionem ad experiendum et hiſtoriam habet. Lingua Python ſcriptum eſt, cum KRunner per D-Bus colloquitur, Python 3.14 aut recentiorem requirit, et vt faſciculus Fedore (in Copr) vel ex fontibus inſtituitur.</p>
+    </details>
+  </li>
 </ul>
 
 <h2 class="project-group">Muſica</h2>
