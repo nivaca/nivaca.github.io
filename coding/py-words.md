@@ -82,7 +82,7 @@ All of them share the same dictionary, the same settings and the same history of
 
 ### In KRunner (KDE Plasma)
 
-[krunner-py-words](https://github.com/{{ site.github_username }}/krunner-py-words) (version 1.1.3) puts the dictionary in KRunner, the launcher of KDE Plasma 6. Type `pw` and a Latin word, or a whole line, and the entries appear as you type, each with its dictionary form, its meaning and its forms; `pw ~e friend` goes from English or Spanish to Latin. Enter opens the search in the window of py-words, and other actions copy the results or open the search online. The runner stays in memory with the dictionary loaded, so each query is quick. It follows the settings of py-words, and has a small settings window of its own (`pw ?`) for the prefix, the languages and the number of results. On Fedora, its package on [Copr](https://copr.fedorainfracloud.org/coprs/nivaca/krunner-py-words/) brings py-words with it.
+[krunner-py-words](https://github.com/{{ site.github_username }}/krunner-py-words) (version 1.1.4) puts the dictionary in KRunner, the launcher of KDE Plasma 6. Type `pw` and a Latin word, or a whole line, and the entries appear as you type, each with its dictionary form, its meaning and its forms; `pw ~e friend` goes from English or Spanish to Latin. Enter opens the search in the window of py-words, and other actions copy the results or open the search online. The runner stays in memory with the dictionary loaded, so each query is quick. It follows the settings of py-words, and has a small settings window of its own (`pw ?`) for the prefix, the languages and the number of results. On Fedora, its package on [Copr](https://copr.fedorainfracloud.org/coprs/nivaca/krunner-py-words/) brings py-words with it.
 
 ### On Android
 
