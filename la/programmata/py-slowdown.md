@@ -10,7 +10,7 @@ description: py-slowdown, programma a Nicolao Vaughan confectum quod celeritatem
 py-slowdown ſonos tardius vel celerius reddit, altitudine ſoni non mutata. Ad muſicam factum eſt: ad carmen meditandum et auribus diſcendum, eodem loco iterum atque iterum audito ea celeritate quam quis ſequi poſſit. Documentum vt figura vndarum oſtenditur, inſtrumenta ſolita illud percurrunt, et ſignacula loca ſeruant ad que redire libet. Sonus pellicule YouTube ex nexu eius aperitur, vel ex Firefox mittitur. Que preter ſonum reddendum facit, vt numeratio preuia, tempus muſicum vel altitudo ſoni per ſemitonia mutata, muſicis deſtinantur; non eſt inſtrumentum ad ſermonem exſcribendum. In Linux, Windows et macOS operatur, et Slowdown, forma eius pro Android, eadem fere in telephono facit.
 
 <div class="buttons">
-  <a class="button button-primary" href="https://github.com/{{ site.github_username }}/py-slowdown/releases"><i class="fas fa-download" aria-hidden="true"></i> Faſciculi</a>
+  <a class="button button-primary" href="https://github.com/{{ site.github_username }}/py-slowdown/releases"><i class="fas fa-download" aria-hidden="true"></i> Libri</a>
   <a class="button" href="https://github.com/{{ site.github_username }}/slowdown-android/releases"><i class="fab fa-android" aria-hidden="true"></i> Programma pro Android</a>
 </div>
 

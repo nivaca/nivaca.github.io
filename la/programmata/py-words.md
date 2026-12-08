@@ -12,7 +12,7 @@ py-words voces Latinas flexas, et integras lineas Latinas, in formas ſuas et in
 <div class="buttons">
   <a class="button button-primary" href="{{ "/py-words/" | relative_url }}"><i class="fas fa-book-open" aria-hidden="true"></i> py-words in rete aperi</a>
   <a class="button" href="https://nivaca.pythonanywhere.com/"><i class="fas fa-server" aria-hidden="true"></i> Speculum</a>
-  <a class="button" href="https://github.com/{{ site.github_username }}/py-words/releases"><i class="fas fa-download" aria-hidden="true"></i> Faſciculi</a>
+  <a class="button" href="https://github.com/{{ site.github_username }}/py-words/releases"><i class="fas fa-download" aria-hidden="true"></i> Libri</a>
 </div>
 
 <dl class="facts">

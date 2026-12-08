@@ -10,7 +10,7 @@ description: py-pdftools, programma a Nicolao Vaughan ſcriptum ad documenta PDF
 py-pdftools documenta PDF tractat. Ea annotat et expungit, titulos paginarum, capita et calces, ſigna aquatica et ordinem paginarum mutat, ad impreſſionem imponit, textum paginarum in imagines tranſlatarum legit, et ipſum textum imagineſque earum mutat. Feneſtram et lineam mandatorum habet, que ambe Anglice et Hiſpanice loquuntur, et in Linux, Windows et macOS currit.
 
 <div class="buttons">
-  <a class="button button-primary" href="https://github.com/{{ site.github_username }}/py-pdftools/releases"><i class="fas fa-download" aria-hidden="true"></i> Faſciculi</a>
+  <a class="button button-primary" href="https://github.com/{{ site.github_username }}/py-pdftools/releases"><i class="fas fa-download" aria-hidden="true"></i> Libri</a>
   <a class="button" href="https://github.com/{{ site.github_username }}/py-pdftools/blob/main/docs/MANUAL_en.pdf"><i class="fas fa-file-pdf" aria-hidden="true"></i> Manuale</a>
 </div>
 
