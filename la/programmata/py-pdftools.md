@@ -115,7 +115,7 @@ Omnes editiones in [GitHub](https://github.com/{{ site.github_username }}/py-pdf
 | Fedora 45 et poſteriores | `sudo dnf copr enable nivaca/py-pdftools`, deinde `sudo dnf install py-pdftools` |
 | Debian 12, Ubuntu 22.04 et poſteriores | faſciculus `.deb` alicuius editionis, vel meum repoſitorium APT obſignatum, [github.com/nivaca/apt](https://github.com/{{ site.github_username }}/apt) |
 | Quodlibet ſyſtema Linux | AppImage, quod proprium Python, Qt et bibliothecas ſecum fert |
-| Quodlibet ſyſtema Linux | Flatpak, vnus faſciculus ſuper runtime Freedesktop, quod Flatpak ex Flathub petit: `flatpak install --user py-pdftools-VERSIO-x86_64.flatpak`, deinde `flatpak run io.github.nivaca.py-pdftools` (ex capſa ſua LaTeX, Tesseract, Ghostscript aliaque programmata extra eam inſtituta non attingit) |
+| Quodlibet ſyſtema Linux | Flatpak, vnus faſciculus ſuper runtime Freedesktop, quod Flatpak ex Flathub petit: `flatpak install --user py-pdftools-VERSION-x86_64.flatpak`, deinde `flatpak run io.github.nivaca.py-pdftools` (ex capſa ſua LaTeX, Tesseract, Ghostscript aliaque programmata extra eam inſtituta non attingit) |
 | Linux, macOS, Windows | ſcripta inſtituendi in fontibus (`install/install.sh`, `install\install.bat`), cum Python 3.14 aut recentiore |
 | Ex fontibus | `uv run py-pdftools-gui`, cum [uv](https://docs.astral.sh/uv/) |
 

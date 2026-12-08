@@ -118,7 +118,7 @@ Cada versión está firmada y se publica en [GitHub](https://github.com/{{ site.
 |---|---|
 | Windows, macOS | un instalador que se construye en ese sistema a partir del código fuente, con `tools/bundle-installer.py` (el README explica cómo) |
 | Linux | un instalador (`.run`) o una AppImage, ambos con su propio Python |
-| Cualquier Linux | el Flatpak, un solo archivo sobre el runtime de KDE, que Flatpak trae de Flathub: `flatpak install --user py-words-v.VERSIÓN.flatpak` y luego `flatpak run io.github.nivaca.py-words` (con `cli`, `tui` o `web` para los otros programas) |
+| Cualquier Linux | el Flatpak, un solo archivo sobre el runtime de KDE, que Flatpak trae de Flathub: `flatpak install --user py-words-v.VERSION.flatpak` y luego `flatpak run io.github.nivaca.py-words` (con `cli`, `tui` o `web` para los otros programas) |
 | Fedora | `sudo dnf copr enable nivaca/py-words` y luego `sudo dnf install py-words` |
 | Debian, Ubuntu | un paquete `.deb` firmado |
 | Android | la aplicación, desde sus versiones publicadas, Obtainium o F-Droid (véase arriba) |

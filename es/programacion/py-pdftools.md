@@ -90,7 +90,7 @@ Desde la versión 1.43.0, Archivo &gt; Abrir un PDF en línea baja un PDF desde 
 
 ## La línea de comandos
 
-Los comandos van por grupos, y `py-pdftools COMANDO -h` explica cada uno:
+Los comandos van por grupos, y `py-pdftools COMMAND -h` explica cada uno:
 
 <pre><code>py-pdftools labels set book.pdf 1:r 9:D -i      # i, ii ... from page 1; 1, 2 ... from page 9
 py-pdftools header-footer book.pdf --footer-center 'Page $pagelabel' -i
@@ -115,7 +115,7 @@ Cada versión se publica en [GitHub](https://github.com/{{ site.github_username 
 | Fedora 45 y posteriores | `sudo dnf copr enable nivaca/py-pdftools` y luego `sudo dnf install py-pdftools` |
 | Debian 12, Ubuntu 22.04 y posteriores | el `.deb` de una versión, o mi repositorio APT firmado, [github.com/nivaca/apt](https://github.com/{{ site.github_username }}/apt) |
 | Cualquier Linux | la AppImage, que trae su propio Python, Qt y bibliotecas |
-| Cualquier Linux | el Flatpak, un solo archivo sobre el runtime de Freedesktop, que Flatpak trae de Flathub: `flatpak install --user py-pdftools-VERSIÓN-x86_64.flatpak` y luego `flatpak run io.github.nivaca.py-pdftools` (desde su caja no llega a LaTeX, Tesseract, Ghostscript ni a otros programas instalados fuera de ella) |
+| Cualquier Linux | el Flatpak, un solo archivo sobre el runtime de Freedesktop, que Flatpak trae de Flathub: `flatpak install --user py-pdftools-VERSION-x86_64.flatpak` y luego `flatpak run io.github.nivaca.py-pdftools` (desde su caja no llega a LaTeX, Tesseract, Ghostscript ni a otros programas instalados fuera de ella) |
 | Linux, macOS, Windows | los scripts de instalación del código fuente (`install/install.sh`, `install\install.bat`), con Python 3.14 o posterior |
 | Desde el código fuente | `uv run py-pdftools-gui`, con [uv](https://docs.astral.sh/uv/) |
 

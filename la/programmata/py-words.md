@@ -118,7 +118,7 @@ Omnes editiones obſignate ſunt, et in [GitHub](https://github.com/{{ site.gith
 |---|---|
 | Windows, macOS | inſtitutor in ipſo ſyſtemate ex fontibus factus, per `tools/bundle-installer.py` (README docet quomodo) |
 | Linux | inſtitutor (`.run`), vel AppImage, ambo cum proprio Python |
-| Quodlibet ſyſtema Linux | Flatpak, vnus faſciculus ſuper runtime KDE, quod Flatpak ex Flathub petit: `flatpak install --user py-words-v.VERSIO.flatpak`, deinde `flatpak run io.github.nivaca.py-words` (addito `cli`, `tui` vel `web` pro ceteris programmatibus) |
+| Quodlibet ſyſtema Linux | Flatpak, vnus faſciculus ſuper runtime KDE, quod Flatpak ex Flathub petit: `flatpak install --user py-words-v.VERSION.flatpak`, deinde `flatpak run io.github.nivaca.py-words` (addito `cli`, `tui` vel `web` pro ceteris programmatibus) |
 | Fedora | `sudo dnf copr enable nivaca/py-words`, deinde `sudo dnf install py-words` |
 | Debian, Ubuntu | faſciculus `.deb` obſignatus |
 | Android | programma, ex editionibus eius, per Obtainium vel ex F-Droid (vide ſupra) |
