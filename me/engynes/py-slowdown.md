@@ -10,7 +10,7 @@ description: py-slowdown, a pleyere maad by Nicolás Vaughan þat chaungeþ þe 
 py-slowdown pleyeþ ſoun more ſlowely or more ſwiftly, wiþouten chaungynge of þe heiȝte of þe ſoun. It is maad for muſyk: for to ſtudien a pece and lernen it by ere, herynge a paſſage aȝeyn and aȝeyn at a ſpede þat oon may folwen. Þe file is ſhewed as a figure of þe wawes, þe vſuel botouns of a pleyere moeuen þurgh it, and merkes kepen þe places þat oon wol come aȝeyn to. Þe ſoun of a video of YouTube may be opened from his lynk, or ſent from Firefox. Þat which it makeþ biſides pleyynge, as þe countynge bifore, þe temps or þe heiȝte in ſemitones, is ment for mynſtrales; it is no tole for to writen doun ſpeche. It renneþ on Linux, Windows and macOS, and Slowdown, his verſioun for Android, dooþ mooſt of þe ſame on a telephoun.
 
 <div class="buttons">
-  <a class="button button-primary" href="https://github.com/{{ site.github_username }}/py-slowdown/releases"><i class="fas fa-download" aria-hidden="true"></i> Drawen doun</a>
+  <a class="button button-primary" href="https://github.com/{{ site.github_username }}/py-slowdown/releases"><i class="fas fa-download" aria-hidden="true"></i> Bokes</a>
   <a class="button" href="https://github.com/{{ site.github_username }}/slowdown-android/releases"><i class="fab fa-android" aria-hidden="true"></i> Engyn for Android</a>
 </div>
 

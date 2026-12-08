@@ -10,7 +10,7 @@ description: py-pdftools, an engyn by Nicolás Vaughan for to gloſe, cancelle, 
 py-pdftools amendeþ PDF writtes. It gloſeþ and cancelleþ hem, chaungeþ þe labels of hir pages, hir heed-lynes, foot-lynes and water-merkes and þe ordre of hir pages, impoſeþ hem for to be emprented, redeþ þe text of hir ſcanned pages, and chaungeþ eek hir text and hir pictures hemſelf. It haþ a wyndowe and a lyne of comaundementz, boþe in Engliſſh and in Spaigniſſh, and it renneþ on Linux, Windows and macOS.
 
 <div class="buttons">
-  <a class="button button-primary" href="https://github.com/{{ site.github_username }}/py-pdftools/releases"><i class="fas fa-download" aria-hidden="true"></i> Drawen doun</a>
+  <a class="button button-primary" href="https://github.com/{{ site.github_username }}/py-pdftools/releases"><i class="fas fa-download" aria-hidden="true"></i> Bokes</a>
   <a class="button" href="https://github.com/{{ site.github_username }}/py-pdftools/blob/main/docs/MANUAL_en.pdf"><i class="fas fa-file-pdf" aria-hidden="true"></i> Book of þe vſere</a>
 </div>
 

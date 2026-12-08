@@ -12,7 +12,7 @@ py-words analyſeþ declyned Latyn wordes, and hoole lynes of Latyn, into hir fo
 <div class="buttons">
   <a class="button button-primary" href="{{ "/py-words/" | relative_url }}"><i class="fas fa-book-open" aria-hidden="true"></i> Open py-words on þe net</a>
   <a class="button" href="https://nivaca.pythonanywhere.com/"><i class="fas fa-server" aria-hidden="true"></i> Mirour</a>
-  <a class="button" href="https://github.com/{{ site.github_username }}/py-words/releases"><i class="fas fa-download" aria-hidden="true"></i> Drawen doun</a>
+  <a class="button" href="https://github.com/{{ site.github_username }}/py-words/releases"><i class="fas fa-download" aria-hidden="true"></i> Bokes</a>
 </div>
 
 <dl class="facts">
