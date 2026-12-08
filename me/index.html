@@ -1,0 +1,60 @@
+---
+layout: default
+ref: home
+permalink: /me/
+title: Medieual philoſophie, Latyn textes and þe digital humanitees
+description: >-
+  Nicolás Vaughan, profeſſour aſſociat in þe Vniuerſitee of los Andes
+  (Bogotá, Colombia), ſtudieþ medieual philoſophie and lettres, Latyn
+  and Middel Engliſſh textes, and digital ediciouns.
+---
+<section class="intro">
+  <img class="intro-photo" src="{{ "/images/nivaca.jpg" | relative_url }}" alt="Portreiture of Nicolás Vaughan" width="200" height="266">
+
+  <div>
+    <h1 class="intro-name">{{ site.title }}</h1>
+    <p class="intro-role">Profeſſour aſſociat and heed,
+      <br>
+      <a href="{{ site.department.url }}">Departement of Lettres</a>,
+      <br><a href="{{ site.university.url }}">Vniuerſitee of los Andes</a>,
+      <br>Bogotá, Colombia</p>
+
+    <p>My chief ſtudies ben þere as medieual philoſophie, lettres and þe digital humanitees meten togidre, and mooſt of alle aboute textes writen in Latyn and in Middel Engliſſh. I enquere how þe ſentences of philoſophie ben expreſſed, ſent forþ fro age to age, and chaunged by þe formes of lettres, and eek in what condiciouns of clergie and of hiſtorie medieual textes were maad and receyued. My werk on digital ediciouns of þe olde auctours and of medieual werkes knytteþ alle þiſe þinges in oon, for it ioyneþ þe olde craft of philologie and of þe ſtudie of textes wiþ digital meþodes and toles. By þis wey, þat paſſeþ þe boundes of any oon ſcience, I ſeke to knowe how a digital edicioun may helpen vs to vnderſtonde olde textes þe bettre, ſhewen þe bondes bitwixe þe tradiciouns of philoſophie and of lettres, and maken þiſe werkes more open to alle þat wolen ſeken and ſtudien in hem.</p>
+
+    {% include profile-links.html %}
+  </div>
+</section>
+
+<section class="feature" aria-labelledby="feature-py-words">
+  <p class="feature-label">Aſſaye it in youre browſer</p>
+  <h2 id="feature-py-words">py-words: a dictionarie of Latyn and Engliſſh and of Latyn and Spaigniſſh, boþe weyes, wiþ morphologie</h2>
+  <p>Seke what Latyn word ȝe wole, declyned or coniugat, or an hool lyne of Latyn, and ȝe ſhul haue his formes and þe entrees of þe dictionarie, wiþ hir ſignifiaunces in Engliſſh or in Spaigniſſh; or fynde þe Latyn for a word of Engliſſh or of Spaigniſſh. It took his bigynnyng of þe engyn <i>WORDS</i> of William Whitaker, but it haþ ben al newe writen in Python, and it renneþ in youre browſer, wiþ no þing to ſetten vp. It conteneþ entrees out of þe dictionaries of Lewis & Short, of De Miguel and of Echave-Sustaeta.</p>
+  <div class="buttons">
+    <a class="button button-primary" href="{{ "/py-words/" | relative_url }}"><i class="fas fa-book-open" aria-hidden="true"></i> Opene py-words</a>
+    <a class="button" href="https://nivaca.pythonanywhere.com/"><i class="fas fa-server" aria-hidden="true"></i> Mirour</a>
+    <a class="button" href="{{ "/me/engynes/py-words/" | relative_url }}">More þerof</a>
+  </div>
+</section>
+
+<div class="section-heading">
+  <h2>Neweſte writynges</h2>
+  <a href="{{ "/me/writynges/" | relative_url }}">Alle þe writynges →</a>
+</div>
+
+{% assign recent = "" | split: "" %}
+{% for group in site.data.publications %}
+{% unless group.recent == false %}
+{% assign recent = recent | concat: group.items %}
+{% endunless %}
+{% endfor %}
+{% assign recent = recent | sort: "year" | reverse %}
+<ol class="publications">
+  {% for pub in recent limit: 4 %}
+  {% include publication.html pub=pub %}
+  {% endfor %}
+</ol>
+
+<figure class="manuscript">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/a/a0/Meta-moerbeke_jpeg031-part.jpg" width="298" height="171" alt="Þe enourned bigynnyng of a page of a Latyn manuſcript of þe fourtenþe centurie" loading="lazy">
+  <figcaption>Þe bigynnyng of þe ſeuenþe book of þe <i>Metaphiſike</i> of Aristotle, in þe Latyn tranſlacioun of William of Moerbeke; manuſcript of þe fourtenþe centurie. <a href="https://commons.wikimedia.org/wiki/File:Meta-moerbeke_jpeg031-part.jpg">Wikimedia Commons</a>.</figcaption>
+</figure>

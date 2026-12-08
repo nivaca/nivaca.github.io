@@ -2,14 +2,14 @@
 """Actualiza los números de versión de la página de programación.
 
 Lee la última versión publicada de cada programa (las versiones de GitHub,
-y el Visual Studio Marketplace para la extensión Schematron Validator) y la escribe en los tres idiomas del sitio:
+y el Visual Studio Marketplace para la extensión Schematron Validator) y la escribe en los cuatro idiomas del sitio:
 
 - la línea de cada entrada (`<p class="project-role">vX.Y · …`) en
-  coding.md, es/programacion.md y la/programmata.md;
+  coding.md, es/programacion.md, la/programmata.md y me/engynes.md;
 - el recuadro de datos de las páginas de detalle (coding/*.md y sus pares
-  en es/ y la/), con la fecha de la versión;
-- las menciones «(version X)», «(versión X)», «(editio X)» que siguen a un
-  enlace a un repositorio en esas páginas.
+  en es/, la/ y me/), con la fecha de la versión;
+- las menciones «(version X)», «(versión X)», «(editio X)», «(verſioun X)»
+  que siguen a un enlace a un repositorio en esas páginas.
 
 No escribe prosa: si a la historia de una página de detalle le falta la
 versión nueva, o si la descripción de una entrada puede haber quedado
@@ -33,7 +33,7 @@ if sys.version_info < (3, 14):
 
 HELP = """\
 Update the version numbers of the Coding page and its detail pages, in
-English, Spanish and Latin, from the latest releases on GitHub (and the
+English, Spanish, Latin and Middle English, from the latest releases on GitHub (and the
 Visual Studio Marketplace for Schematron Validator).
 Nothing is committed: check the result with `git diff`.
 
@@ -43,8 +43,9 @@ in tools/update_versions.json) and do nothing else."""
 ROOT = Path(__file__).resolve().parent.parent
 # Repos added to or removed from the check by hand (--add-repo, --remove-repo).
 REPO_LIST = ROOT / "tools" / "update_versions.json"
-LIST_PAGES = ["coding.md", "es/programacion.md", "la/programmata.md"]
-DETAIL_DIRS = {"en": "coding", "es": "es/programacion", "la": "la/programmata"}
+LIST_PAGES = ["coding.md", "es/programacion.md", "la/programmata.md", "me/engynes.md"]
+DETAIL_DIRS = {"en": "coding", "es": "es/programacion", "la": "la/programmata",
+               "me": "me/engynes"}
 
 MARKETPLACE_ITEM = "NicolasVaughan.validate-schematron"
 MARKETPLACE_QUERY = "https://marketplace.visualstudio.com/_apis/public/gallery/extensionquery"
@@ -57,9 +58,9 @@ USER_AGENT = "site-version-updater"
 REPO_LINK = r"https://github\.com/\{\{ site\.github_username \}\}/([A-Za-z0-9._-]+?)"
 # La línea empieza por la versión («v1.2 · …»); antes llevaba el año delante.
 ROLE_LINE = re.compile(r'(<p class="project-role">(?:[^<]*?· )?v)([0-9][0-9.]*)( ·.*?</p>)')
-FACTS = re.compile(r"(<dt>(?:Version|Versión|Editio)</dt><dd>)(.*?)(</dd>)")
+FACTS = re.compile(r"(<dt>(?:Version|Versión|Editio|Verſioun)</dt><dd>)(.*?)(</dd>)")
 FACT_PART = re.compile(r"^(?P<label>.*?)(?P<ver>\d+(?:\.\d+)+)(?P<rest>\s*\((?P<date>[^)]*)\))$")
-PROSE = re.compile(r"(\[(?P<name>[^\]]+)\]\(" + REPO_LINK + r"\)\s*\((?:version|versión|editio) )"
+PROSE = re.compile(r"(\[(?P<name>[^\]]+)\]\(" + REPO_LINK + r"\)\s*\((?:version|versión|editio|verſioun) )"
                    r"(?P<ver>\d+(?:\.\d+)+)(\))")
 LINK_TEXT = re.compile(r"\[([^\]]+)\]\(" + REPO_LINK + r"[/)]")
 WHEN = re.compile(r'<span class="when">(.*?)(?:<br>.*?)?</span>')
@@ -70,6 +71,9 @@ MONTHS_ES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio",
              "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
 MONTHS_LA = ["Ianuarii", "Februarii", "Martii", "Aprilis", "Maii", "Iunii", "Iulii",
              "Augusti", "Septembris", "Octobris", "Novembris", "Decembris"]
+# Los meses en el inglés de Chaucer (u y v según su lugar, como en los códices).
+MONTHS_ME = ["Ianuarie", "Feuerer", "March", "Aprill", "May", "Iuyn", "Iuyl",
+             "Auguſt", "Septembre", "Octobre", "Nouembre", "Decembre"]
 
 
 def vtuple(v: str) -> tuple[int, ...]:
@@ -82,11 +86,14 @@ def clean_tag(tag: str) -> str | None:
     return m.group(0) if m else None
 
 
-def roman(n: int) -> str:
+def roman(n: int, additive: bool = False) -> str:
+    # Con additive, la forma medieval sin restas: 4 = IIII, 9 = VIIII.
+    pairs = [(1000, "M"), (500, "D"), (100, "C"), (50, "L"), (10, "X"), (5, "V"), (1, "I")]
+    if not additive:
+        pairs += [(900, "CM"), (400, "CD"), (90, "XC"), (40, "XL"), (9, "IX"), (4, "IV")]
+        pairs.sort(reverse=True)
     out = ""
-    for value, sym in [(1000, "M"), (900, "CM"), (500, "D"), (400, "CD"), (100, "C"),
-                       (90, "XC"), (50, "L"), (40, "XL"), (10, "X"), (9, "IX"),
-                       (5, "V"), (4, "IV"), (1, "I")]:
+    for value, sym in pairs:
         while n >= value:
             out += sym
             n -= value
@@ -100,6 +107,9 @@ def format_date(d: date, lang: str) -> str:
             return f"{d.day} de {MONTHS_ES[d.month - 1]} de {d.year}"
         case "la":
             return f"die {roman(d.day)} mensis {MONTHS_LA[d.month - 1]} anni {roman(d.year)}"
+        case "me":
+            # Numerals in the manner of the Astrolabe: lower case, between points.
+            return f"þe .{roman(d.day, True).lower()}. day of {MONTHS_ME[d.month - 1]}, .{roman(d.year, True).lower()}."
         case _:
             return f"{d.day} {MONTHS_EN[d.month - 1]} {d.year}"
 

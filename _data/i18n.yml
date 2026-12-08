@@ -1,7 +1,7 @@
 # Interface strings for each language of the site. Templates read them as
 # t.<key> (see _includes/lang-vars.html, which also lists the languages).
 # Page content lives in the pages themselves: English at the root,
-# Spanish under /es/, Medieval Latin under /la/.
+# Spanish under /es/, Medieval Latin under /la/, Middle English under /me/.
 
 en:
   language_name: English
@@ -63,3 +63,27 @@ la:
     Articles and lessons: Articuli et lectiones
     Reviews: Recensiones
     Talks: Collationes
+
+# Middle English, in Chaucer's London dialect and spelling, with thorn
+# (þ), yogh (ȝ) and long s (ſ). The code shown in the menu is ME; the page's lang
+# attribute is the ISO 639-2 code, enm.
+me:
+  language_name: Middel Engliſſh
+  html_lang: enm
+  home: /me/
+  skip_link: Go to þat which is writen
+  theme_toggle: Chaunge bitwixe þe liȝte colour and þe derke
+  language_menu: Langage
+  nav_label: Principal rolle
+  jobtitle: Profeſſour aſſociat
+  department: Departement of Lettres
+  email: Lettre
+  in: In
+  link: Lynk
+  sections:
+    Books: Bokes
+    Editions and translations: Edicions and tranſlaciouns
+    Book chapters: Chapitres of bokes
+    Articles and lessons: Articles and leſſouns
+    Reviews: Reviews
+    Talks: Collaciouns

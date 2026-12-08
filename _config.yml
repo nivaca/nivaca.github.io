@@ -39,7 +39,8 @@ defaults:
     values:
       image: /images/nivaca.jpg
       lang: en
-  # The Spanish version lives under /es/, the Latin one under /la/. Pages
+  # The Spanish version lives under /es/, the Latin one under /la/, the
+  # Middle English one (Chaucer's London English) under /me/. Pages
   # pair across languages through a shared `ref` (see _includes/lang-vars.html).
   - scope:
       path: "es"
@@ -49,6 +50,10 @@ defaults:
       path: "la"
     values:
       lang: la
+  - scope:
+      path: "me"
+    values:
+      lang: enm
 
 # Build settings
 markdown: kramdown

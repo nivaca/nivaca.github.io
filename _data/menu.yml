@@ -47,3 +47,19 @@ la:
 
   - title: "De me"
     href: "/la/de-me/"
+
+me:
+  - title: "Writynges"
+    href: "/me/writynges/"
+
+  - title: "Empriſes"
+    href: "/me/emprises/"
+
+  - title: "Engynes"
+    href: "/me/engynes/"
+
+  - title: "CV"
+    href: "/me/cv/"
+
+  - title: "Of me"
+    href: "/me/of-me/"

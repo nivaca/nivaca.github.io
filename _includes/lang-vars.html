@@ -1,9 +1,9 @@
 {%- comment -%}
   Sets the language variables used by the layout and includes:
 
-  - site_langs: the site's languages, in menu order (en, es, la);
+  - site_langs: the site's languages, in menu order (en, es, la, me);
   - lang: this page's language, taken from the address (/es/… is
-    Spanish, /la/… Latin, the rest English); this does not depend on the
+    Spanish, /la/… Latin, /me/… Middle English, the rest English); this does not depend on the
     defaults in _config.yml, which `jekyll serve` does not reload;
   - t: this language's interface strings (_data/i18n.yml);
   - alt_urls / alt_found: for each language in site_langs, the address of
@@ -11,10 +11,10 @@
     "y" if it exists; when it does not, alt_urls falls back to that
     language's home page.
 {%- endcomment -%}
-{%- assign site_langs = "en,es,la" | split: "," -%}
+{%- assign site_langs = "en,es,la,me" | split: "," -%}
 {%- assign url_prefix = page.url | slice: 0, 4 -%}
 {%- assign lang = "en" -%}
-{%- if url_prefix == "/es/" -%}{%- assign lang = "es" -%}{%- elsif url_prefix == "/la/" -%}{%- assign lang = "la" -%}{%- endif -%}
+{%- if url_prefix == "/es/" -%}{%- assign lang = "es" -%}{%- elsif url_prefix == "/la/" -%}{%- assign lang = "la" -%}{%- elsif url_prefix == "/me/" -%}{%- assign lang = "me" -%}{%- endif -%}
 {%- assign t = site.data.i18n[lang] -%}
 {%- assign alt_urls = "" | split: "" -%}
 {%- assign alt_found = "" | split: "" -%}
@@ -25,7 +25,7 @@
   {%- for candidate in candidates -%}
     {%- assign c_prefix = candidate.url | slice: 0, 4 -%}
     {%- assign c_lang = "en" -%}
-    {%- if c_prefix == "/es/" -%}{%- assign c_lang = "es" -%}{%- elsif c_prefix == "/la/" -%}{%- assign c_lang = "la" -%}{%- endif -%}
+    {%- if c_prefix == "/es/" -%}{%- assign c_lang = "es" -%}{%- elsif c_prefix == "/la/" -%}{%- assign c_lang = "la" -%}{%- elsif c_prefix == "/me/" -%}{%- assign c_lang = "me" -%}{%- endif -%}
     {%- if c_lang == l -%}{%- assign l_url = candidate.url -%}{%- assign l_found = "y" -%}{%- endif -%}
   {%- endfor -%}
   {%- assign alt_urls = alt_urls | push: l_url -%}

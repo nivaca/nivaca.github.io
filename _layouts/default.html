@@ -1,6 +1,6 @@
 {% include lang-vars.html -%}
 <!DOCTYPE html>
-<html lang="{{ lang }}">
+<html lang="{{ t.html_lang | default: lang }}">
   {% include head.html %}
 
   <body>

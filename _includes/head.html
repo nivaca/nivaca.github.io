@@ -6,7 +6,7 @@
   {% seo %}
   {%- if page.ref %}
   {%- for l in site_langs %}{% if alt_found[forloop.index0] == "y" %}
-  <link rel="alternate" hreflang="{{ l }}" href="{{ alt_urls[forloop.index0] | absolute_url }}">
+  <link rel="alternate" hreflang="{{ site.data.i18n[l].html_lang | default: l }}" href="{{ alt_urls[forloop.index0] | absolute_url }}">
   {%- endif %}{% endfor %}
   <link rel="alternate" hreflang="x-default" href="{{ alt_urls[0] | absolute_url }}">
   {%- endif %}
