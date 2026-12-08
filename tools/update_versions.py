@@ -69,8 +69,9 @@ MONTHS_EN = ["January", "February", "March", "April", "May", "June", "July",
              "August", "September", "October", "November", "December"]
 MONTHS_ES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio",
              "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
+# Con las letras medievales de las páginas latinas (ſ, u y v según su lugar).
 MONTHS_LA = ["Ianuarii", "Februarii", "Martii", "Aprilis", "Maii", "Iunii", "Iulii",
-             "Augusti", "Septembris", "Octobris", "Novembris", "Decembris"]
+             "Auguſti", "Septembris", "Octobris", "Nouembris", "Decembris"]
 # Los meses en el inglés de Chaucer (u y v según su lugar, como en los códices).
 MONTHS_ME = ["Ianuarie", "Feuerer", "March", "Aprill", "May", "Iuyn", "Iuyl",
              "Auguſt", "Septembre", "Octobre", "Nouembre", "Decembre"]
@@ -106,7 +107,7 @@ def format_date(d: date, lang: str) -> str:
         case "es":
             return f"{d.day} de {MONTHS_ES[d.month - 1]} de {d.year}"
         case "la":
-            return f"die {roman(d.day)} mensis {MONTHS_LA[d.month - 1]} anni {roman(d.year)}"
+            return f"die {roman(d.day)} menſis {MONTHS_LA[d.month - 1]} anni {roman(d.year)}"
         case "me":
             # Numerals in the manner of the Astrolabe: lower case, between points.
             return f"þe .{roman(d.day, True).lower()}. day of {MONTHS_ME[d.month - 1]}, .{roman(d.year, True).lower()}."

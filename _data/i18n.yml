@@ -43,25 +43,26 @@ es:
     Reviews: Reseñas
     Talks: Ponencias
 
-# Medieval Latin, in medieval spelling (e for ae and oe).
+# Medieval Latin, in medieval spelling (e for ae and oe) and letters (long
+# s, ſ, at the start and inside a word; u and v by their place).
 la:
   language_name: Latine
   home: /la/
-  skip_link: Ad ea que scripta sunt transi
-  theme_toggle: Inter colorem clarum et obscurum muta
+  skip_link: Ad ea que ſcripta ſunt tranſi
+  theme_toggle: Inter colorem clarum et obſcurum muta
   language_menu: Lingua
   nav_label: Index principalis
-  jobtitle: Professor associatus
+  jobtitle: Profeſſor aſſociatus
   department: Departamentum Litterarum
-  email: Epistola
+  email: Epiſtola
   in: In
   link: Nexus
   sections:
     Books: Libri
-    Editions and translations: Editiones et translationes
+    Editions and translations: Editiones et tranſlationes
     Book chapters: Capitula librorum
     Articles and lessons: Articuli et lectiones
-    Reviews: Recensiones
+    Reviews: Recenſiones
     Talks: Collationes
 
 # Middle English, in Chaucer's London dialect and spelling, with thorn

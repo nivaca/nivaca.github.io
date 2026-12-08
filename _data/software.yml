@@ -2,7 +2,7 @@
   title: "nivaca-leuven"
   details: an Emacs colour theme based on Fabrice Niessen's Leuven, but a bit darker
   details_es: un tema de colores para Emacs basado en Leuven, de Fabrice Niessen, pero algo más oscuro
-  details_la: thema colorum pro Emacs, ex Leuven Fabricii Niessen sumptum, sed paulo obscurius
+  details_la: thema colorum pro Emacs, ex Leuven Fabricii Niessen ſumptum, ſed paulo obſcurius
   details_me: a þeme of colours for Emacs, maad after Leuven of Fabrice Niessen, but ſomdel derker
   url: https://github.com/nivaca/nivaca-leuven
 
@@ -10,7 +10,7 @@
   title: "nv-theme-color-adjustments"
   details: an Emacs package that lightens or darkens the current theme at runtime, without touching the theme file or Custom settings
   details_es: un paquete de Emacs que aclara u oscurece el tema activo sobre la marcha, sin tocar el archivo del tema ni la configuración de Custom
-  details_la: fasciculus Emacs qui thema presens, dum programma currit, clarius vel obscurius reddit, nec documentum thematis nec optiones Custom tangens
+  details_la: faſciculus Emacs qui thema preſens, dum programma currit, clarius vel obſcurius reddit, nec documentum thematis nec optiones Custom tangens
   details_me: a pakke of Emacs þat makeþ þe þeme in vſe liȝter or derker whil it renneþ, wiþoute touchynge þe file of þe þeme or þe ſettynges of Custom
   url: https://github.com/nivaca/nv-theme-color-adjustments
 
@@ -18,7 +18,7 @@
   title: "Prot's Emacs themes for Oxygen XML"
   details: a Python script that converts Protesilaos Stavrou's Emacs themes (the Modus, Ef and Doric families) into colour themes for Oxygen XML Editor
   details_es: un script de Python que convierte los temas de Emacs de Protesilaos Stavrou (las familias Modus, Ef y Doric) en temas de colores para Oxygen XML Editor
-  details_la: scriptum lingua Python quod themata Emacs Protesilai Stavrou (familias Modus, Ef et Doric) in themata colorum pro Oxygen XML Editor convertit
+  details_la: ſcriptum lingua Python quod themata Emacs Proteſilai Stavrou (familias Modus, Ef et Doric) in themata colorum pro Oxygen XML Editor conuertit
   details_me: a ſcript in Python þat turneþ þe þemes of Emacs of Protesilaos Stavrou (þe families Modus, Ef and Doric) into þemes of colours for Oxygen XML Editor
   url: https://github.com/nivaca/prot-emacs-themes-to-oxygen-xml
 
@@ -34,7 +34,7 @@
   title: "Oxygen XML colour themes"
   details: colour themes for Oxygen XML Editor, including versions of the Modus, Ef, Doric and Dracula themes
   details_es: temas de colores para Oxygen XML Editor, entre ellos versiones de los temas Modus, Ef, Doric y Dracula
-  details_la: themata colorum pro Oxygen XML Editor, inter que sunt versiones thematum Modus, Ef, Doric et Dracula
+  details_la: themata colorum pro Oxygen XML Editor, inter que ſunt verſiones thematum Modus, Ef, Doric et Dracula
   details_me: þemes of colours for Oxygen XML Editor, among whiche ben verſiouns of þe þemes Modus, Ef, Doric and Dracula
   url: https://github.com/nivaca/oxygenxml_color_themes
 
@@ -42,7 +42,7 @@
   title: "hamleodd"
   details: a TEI ODD for bilingual (English and Spanish) dramatic texts, which requires every speech to carry its language, an identifier and a link to the corresponding speech in the other language, and checks the links with Schematron rules
   details_es: un ODD de TEI para textos dramáticos bilingües (en inglés y en español), que exige que cada parlamento lleve su idioma, un identificador y un enlace al parlamento correspondiente en el otro idioma, y comprueba esos enlaces con reglas Schematron
-  details_la: ODD TEI pro textibus dramaticis bilinguibus (Anglicis et Hispanicis), quod requirit ut singule orationes linguae sue indicium, signum proprium et nexum ad orationem sibi respondentem in altera lingua habeant, et nexus illos per regulas Schematron probat
+  details_la: ODD TEI pro textibus dramaticis bilinguibus (Anglicis et Hiſpanicis), quod requirit vt ſingule orationes linguae ſue indicium, ſignum proprium et nexum ad orationem ſibi reſpondentem in altera lingua habeant, et nexus illos per regulas Schematron probat
   details_me: an ODD of TEI for textes of pleyes in two tonges (Engliſſh and Spaigniſſh), þat axeþ þat euery ſpeche bere his langage, a ſigne of his owene and a lynk to þe ſpeche þat anſwereþ to it in þat oþer tonge, and preueþ þilke lynkes by reules of Schematron
   url: https://github.com/nivaca/hamleodd
 
@@ -50,7 +50,7 @@
   title: "Ulauncher Baloo Search"
   details: a Ulauncher extension that finds files and folders with KDE's Baloo search (baloosearch6)
   details_es: una extensión de Ulauncher que busca archivos y carpetas con Baloo, el buscador de KDE (baloosearch6)
-  details_la: extensio pro Ulauncher que documenta et directoria per Baloo, instrumentum inquirendi KDE (baloosearch6), invenit
+  details_la: extenſio pro Ulauncher que documenta et directoria per Baloo, inſtrumentum inquirendi KDE (baloosearch6), inuenit
   details_me: an extenſioun for Ulauncher þat fyndeþ files and folders by Baloo, þe ſekere of KDE (baloosearch6)
   url: https://github.com/nivaca/ulauncher-baloosearch
   note: "Adapted from [ulauncher-fzf](https://github.com/hillaryychan/ulauncher-fzf)."
@@ -62,7 +62,7 @@
   title: "witrels"
   details: software to establish witness relations in TEI-XML documents created according to the SCTA standard
   details_es: un programa que establece las relaciones entre testimonios en documentos TEI-XML hechos según el estándar de SCTA
-  details_la: programma quod relationes inter testes in documentis TEI-XML secundum normam SCTA confectis statuit
+  details_la: programma quod relationes inter teſtes in documentis TEI-XML ſecundum normam SCTA confectis ſtatuit
   details_me: an engyn þat ſetteþ þe relaciouns bitwixe þe witneſſes in TEI-XML writtes maad after þe reule of SCTA
   url: https://github.com/nivaca/witrels
 
@@ -74,7 +74,7 @@
   title: "phyaml"
   details: a YAML validator for Programming Historian lessons
   details_es: un validador de YAML para las lecciones de Programming Historian
-  details_la: instrumentum ad YAML lectionum Programming Historian probandum
+  details_la: inſtrumentum ad YAML lectionum Programming Historian probandum
   details_me: a tole for to preue þe YAML of þe leſſouns of Programming Historian
   url: https://github.com/rivaquiroga/phyaml
 
@@ -82,7 +82,7 @@
   title: "phimages"
   details: a script to rename lesson images for Programming Historian
   details_es: un script que renombra las imágenes de las lecciones de Programming Historian
-  details_la: scriptum quod nomina imaginum lectionum Programming Historian mutat
+  details_la: ſcriptum quod nomina imaginum lectionum Programming Historian mutat
   details_me: a ſcript þat chaungeþ þe names of þe ymages of þe leſſouns of Programming Historian
   url: https://github.com/nivaca/phimages
 
@@ -90,7 +90,7 @@
   title: "cleantex"
   details: a script to remove unwanted whitespace from LaTeX files produced from TEI
   details_es: un script que quita los espacios sobrantes de los archivos LaTeX generados a partir de TEI
-  details_la: scriptum quod spatia superflua ex documentis LaTeX ex TEI genitis tollit
+  details_la: ſcriptum quod ſpatia ſuperflua ex documentis LaTeX ex TEI genitis tollit
   details_me: a ſcript þat takeþ awey ſuperfluous ſpaces fro LaTeX files maad out of TEI
   url: https://github.com/nivaca/cleantex
 
@@ -102,18 +102,18 @@
   title: "LombardPress Schema 1.0.0"
   details: TEI customisation (ODD) for critical and diplomatic transcriptions of scholastic texts
   details_es: personalización de TEI (ODD) para transcripciones críticas y diplomáticas de textos escolásticos
-  details_la: accommodatio TEI (ODD) ad transcriptiones criticas et diplomaticas textuum scholasticorum
+  details_la: accommodatio TEI (ODD) ad tranſcriptiones criticas et diplomaticas textuum ſcholaſticorum
   details_me: an accommodacioun of TEI (ODD) for critical and diplomatik tranſcripciouns of þe textes of þe ſcole-men
   url: https://github.com/lombardpress/lombardpress-schema
   note: "With [critical](https://github.com/lombardpress/lombardpress-schema/blob/master/docs/critical.md) and [diplomatic](https://github.com/lombardpress/lombardpress-schema/blob/master/docs/diplomatic.md) transcription guidelines."
   note_es: "Con normas de transcripción [crítica](https://github.com/lombardpress/lombardpress-schema/blob/master/docs/critical.md) y [diplomática](https://github.com/lombardpress/lombardpress-schema/blob/master/docs/diplomatic.md)."
-  note_la: "Cum regulis transcriptionis [critice](https://github.com/lombardpress/lombardpress-schema/blob/master/docs/critical.md) et [diplomatice](https://github.com/lombardpress/lombardpress-schema/blob/master/docs/diplomatic.md)."
+  note_la: "Cum regulis tranſcriptionis [critice](https://github.com/lombardpress/lombardpress-schema/blob/master/docs/critical.md) et [diplomatice](https://github.com/lombardpress/lombardpress-schema/blob/master/docs/diplomatic.md)."
   note_me: "Wiþ reules of [critical](https://github.com/lombardpress/lombardpress-schema/blob/master/docs/critical.md) and [diplomatik](https://github.com/lombardpress/lombardpress-schema/blob/master/docs/diplomatic.md) tranſcripcioun."
 
 - year: 2016
   title: "pythonxml"
   details: a script for collating differences in TEI files
   details_es: un script que coteja las diferencias entre archivos TEI
-  details_la: scriptum quod differentias inter documenta TEI collationat
+  details_la: ſcriptum quod differentias inter documenta TEI collationat
   details_me: a ſcript þat compareþ þe differences bitwixe TEI files
   url: https://github.com/nivaca/pythonxml

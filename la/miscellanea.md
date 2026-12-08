@@ -1,7 +1,7 @@
 ---
 layout: page
 ref: miscellany
-title: Miscellanea
+title: Miſcellanea
 permalink: /la/miscellanea/
 ---
 

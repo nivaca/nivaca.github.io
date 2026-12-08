@@ -3,7 +3,7 @@ layout: page
 ref: publications
 title: Scripta
 permalink: /la/scripta/
-description: Libri, capitula, articuli et recensiones Nicolai Vaughan.
+description: Libri, capitula, articuli et recenſiones Nicolai Vaughan.
 ---
 
 {% for group in site.data.publications %}
