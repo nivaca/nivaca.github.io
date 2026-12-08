@@ -3,7 +3,7 @@ layout: page
 ref: publications
 title: Writynges
 permalink: /me/writynges/
-description: Bokes, chapitres, articles and reviews of Nicolás Vaughan.
+description: Bokes, chapitres, articles and reuiewes of Nicolás Vaughan.
 ---
 
 {% for group in site.data.publications %}
