@@ -86,7 +86,7 @@ Omnia eodem lexico, eiſdem optionibus et eadem hiſtoria inquiſitionum vtuntur
 
 ### In Android
 
-[py-words pro Android](https://github.com/{{ site.github_username }}/py-words-android) (editio 2.17) ipſum py-words in ſe continet, cum datis eius et Python 3.13 quo currit, ita vt in telephono ſine rete operetur. Per tabellam fons a telephono ad ſitum in rete transfertur, et rurſus ad telephonum; vterque eandem paginam oſtendit, et mutato fonte inquiſitio in quadro manet. Prima vice lexicon in telephono paucis momentis oneratur, poſtea celerius. Vox vel linea Latina ex quolibet programmate queri poteſt, eam eligendo et *Look up in py-words* premendo, vel textum cum programmate communicando. Programma lingua Kotlin ſcriptum eſt, cum Chaquopy, per quod Python currit, et Android 10 aut recentiorem in machina ARM 64 bitorum requirit. Inſtitui poteſt ex [editionibus eius in GitHub](https://github.com/{{ site.github_username }}/py-words-android/releases), per [Obtainium](https://github.com/ImranR98/Obtainium), vel ex meo repoſitorio F-Droid, [nivaca.codeberg.page/fdroid](https://nivaca.codeberg.page/fdroid/); omnes tres vie eodem faſciculo APK obſignato vtuntur, ita vt quelibet renouet quod per ceteras inſtitutum eſt.
+[py-words pro Android](https://github.com/{{ site.github_username }}/py-words-android) (editio 2.17) ipſum py-words in ſe continet, cum datis eius et Python 3.13 quo currit, ita vt in telephono ſine rete operetur. Per tabellam fons a telephono ad ſitum in rete transfertur, et rurſus ad telephonum; vterque eandem paginam oſtendit, et mutato fonte inquiſitio in quadro manet. Prima vice lexicon in telephono paucis momentis oneratur, poſtea celerius. Vox vel linea Latina ex quolibet programmate queri poteſt, eam eligendo et *Look up in py-words* premendo, vel textum cum programmate communicando. Programma lingua Kotlin ſcriptum eſt, cum Chaquopy, per quod Python currit, et Android 10 aut recentiorem in inſtrumento ARM 64 bitorum requirit. Inſtitui poteſt ex [editionibus eius in GitHub](https://github.com/{{ site.github_username }}/py-words-android/releases), per [Obtainium](https://github.com/ImranR98/Obtainium), vel ex meo repoſitorio F-Droid, [nivaca.codeberg.page/fdroid](https://nivaca.codeberg.page/fdroid/); omnes tres vie eodem faſciculo APK obſignato vtuntur, ita vt quelibet renouet quod per ceteras inſtitutum eſt.
 
 <figure class="screenshot phone">
   <img src="{{ "/images/py-words/android.webp" | relative_url }}" alt="py-words pro Android, cum analyſi vocis arma et articulo DMLBS ex Logeion" loading="lazy">
@@ -101,7 +101,7 @@ Programmata Anglice, Hiſpanice vel Latine medii eui loquuntur: tabelle, nuntii,
 
 Lexicon eſt faſciculus XML 93.373 articulorum, cuius flexiones, forme irregulares, affixa et vocales longe in faſciculis propriis ſeruantur. Ex his operibus venit:
 
-- *WORDS*, auctore Guillelmo Whitaker (1936–2010): analyses, flexiones et articuli originales.
+- *WORDS*, auctore Guillelmo Whitaker (1936–2010): analyſes, flexiones et articuli originales.
 - R. E. Latham, *Revised Medieval Latin Word-List from British and Irish Sources* (1965): ſenſus medii eui, voces noue et orthographie varie.
 - J. Echave-Sustaeta, *Lengua latina. Vocabulario básico*: articuli correcti et additi, Anglice et Hiſpanice.
 - C. T. Lewis et C. Short, *A Latin Dictionary* (1879), ex Perseus Digital Library: 6.653 voces rare, 1.783 nomina propria, et definitiones Anglice 30.601 articulorum.
@@ -118,7 +118,7 @@ Omnes editiones obſignate ſunt, et in [GitHub](https://github.com/{{ site.gith
 |---|---|
 | Windows, macOS | inſtitutor in ipſo ſyſtemate ex fontibus factus, per `tools/bundle-installer.py` (README docet quomodo) |
 | Linux | inſtitutor (`.run`), vel AppImage, ambo cum proprio Python |
-| Quodlibet ſyſtema Linux | Flatpak, vnus faſciculus ſuper runtime KDE, quod Flatpak ex Flathub petit: `flatpak install --user py-words-v.VERSIO.flatpak`, deinde `flatpak run io.github.nivaca.py-words` (addito `cli`, `tui` vel `web` pro ceteris programmatis) |
+| Quodlibet ſyſtema Linux | Flatpak, vnus faſciculus ſuper runtime KDE, quod Flatpak ex Flathub petit: `flatpak install --user py-words-v.VERSIO.flatpak`, deinde `flatpak run io.github.nivaca.py-words` (addito `cli`, `tui` vel `web` pro ceteris programmatibus) |
 | Fedora | `sudo dnf copr enable nivaca/py-words`, deinde `sudo dnf install py-words` |
 | Debian, Ubuntu | faſciculus `.deb` obſignatus |
 | Android | programma, ex editionibus eius, per Obtainium vel ex F-Droid (vide ſupra) |
@@ -142,16 +142,16 @@ Precipui gradus, a prima editione vſque ad preſentem. [Index mutationum](https
   <li><span class="when">1.7, 1.8</span><span>Verſio terminalis totum quadrum occupans (<code>words_tui.py</code>) et pagina interretialis (<code>words_web.py</code>).</span></li>
   <li><span class="when">2.0, 2.1</span><span>Significationes in aliis linguis quam Anglica, et totum lexicon et interfacies Hiſpanice.</span></li>
   <li><span class="when">2.2–2.12</span><span>Modus obſcurus; lexicon in rete; inquiſitio approximata pro erroribus ſcribendi; ductus auxilii in quolibet programmate; feneſtra clarior.</span></li>
-  <li><span class="when">2.13–2.15<br>Oct. MMXXVI</span><span>Repoſitorium incipit. Lexicon cum Echave-Sustaeta et cum indice verborum medii eui Latham collatum: 44.380 articuli.</span></li>
-  <li><span class="when">3.0<br>XXIII Oct.</span><span>Vocales longe, ex Collatino; plures orthographie medii eui; licentia fit GNU GPL, verſio 3 aut poſterior.</span></li>
+  <li><span class="when">2.13–2.15<br>Oct. MMXXVI</span><span>Initium repoſitorii. Lexicon cum Echave-Sustaeta et cum indice verborum medii eui Latham collatum: 44.380 articuli.</span></li>
+  <li><span class="when">3.0<br>XXIII Oct.</span><span>Vocales longe, ex Collatino; plures orthographie medii eui; licentia nunc GNU GPL, verſio 3 aut poſterior.</span></li>
   <li><span class="when">3.2<br>XXV Oct.</span><span>Lewis et Short et De Miguel additi: 93.370 articuli, ſignificationibus Hiſpanicis ex De Miguel et Echave-Sustaeta denuo ſcriptis.</span></li>
-  <li><span class="when">3.5–3.10<br>Nov.</span><span>AppImage pro Linux; pagina interretialis in ſeruitro publico, optionibus cuiuſque viſitatoris in cruſtulis ſeruatis; faſciculus RPM obſignatus pro Fedora.</span></li>
+  <li><span class="when">3.5–3.10<br>Nou.</span><span>AppImage pro Linux; pagina interretialis in ſeruitro publico, optionibus cuiuſque viſitatoris in cruſtulis ſeruatis; faſciculus RPM obſignatus pro Fedora.</span></li>
   <li><span class="when">3.17–3.23</span><span>Logeion vt alter fons, in omni programmate.</span></li>
   <li><span class="when">3.26–3.29</span><span>Manuale Anglice, Hiſpanice et Latine medii eui; faſciculus <code>.deb</code>; lingua interfaciei in feneſtra principali; inſtitutores pro Windows, macOS et Linux.</span></li>
-  <li><span class="when">3.30, 3.31<br>XXII–XXIV Nov.</span><span>Omnes cuiuſque editionis faſciculi obſignati, cum ſummis probatoriis ſuis; vie ad programma pro Android habendum.</span></li>
-  <li><span class="when">3.32, 3.33<br>XXVI–XXVII Nov.</span><span>Aditus ad Logeion ex inſtitutore pro Windows reſtitutus; in pagina interretiali publica conſenſus de cruſtulis Vniuerſitatis de los Andes.</span></li>
-  <li><span class="when">3.34, 3.35<br>XXVIII Nov.</span><span>Lectiones vſitatiſſime primo loco, ex numeris LASLA, vt eis Collatinus vtitur; ſingula verba linee in contextu ſuo lecta; vocabularium textus; accentus, ſi placet. 93.373 articuli.</span></li>
-  <li><span class="when">3.36<br>II Dec.</span><span>Editiones in GitHub tantum, iam ſine inſtitutoribus pro Windows et macOS (ex fontibus fiunt).</span></li>
+  <li><span class="when">3.30, 3.31<br>XXII–XXIV Nou.</span><span>Omnes cuiuſque editionis faſciculi obſignati, cum ſummis probatoriis ſuis; vie ad programma pro Android habendum.</span></li>
+  <li><span class="when">3.32, 3.33<br>XXVI–XXVII Nou.</span><span>Aditus ad Logeion ex inſtitutore pro Windows reſtitutus; in pagina interretiali publica conſenſus de cruſtulis Vniuerſitatis de los Andes.</span></li>
+  <li><span class="when">3.34, 3.35<br>XXVIII Nou.</span><span>Lectiones vſitatiſſime primo loco, ex numeris LASLA, vt eis Collatinus vtitur; ſingula verba linee in contextu ſuo lecta; vocabularium textus; accentus, ſi placet. 93.373 articuli.</span></li>
+  <li><span class="when">3.36<br>II Dec.</span><span>Editiones in GitHub tantum, iam ſine inſtitutoribus pro Windows et macOS (ex fontibus conſtruendis).</span></li>
   <li><span class="when">3.37–3.40<br>II–III Dec.</span><span>Feneſtra et editor per Qt (PySide6) facta, antiquioribus per Tk factis vt ſubſidio et vt optione ſeruatis; inceptum (project) uv; monitum de cruſtulis (cookies) pagine publice iterum viſibile; Flatpak iterum.</span></li>
   <li><span class="when">3.41<br>IV Dec.</span><span>Nomen proprium (ID) Flatpak, nunc <code>io.github.nivaca.py-words</code>, vt Flathub poſtulat.</span></li>
 </ul>

@@ -75,7 +75,7 @@ A barre at þe top of þe wyndowe (or Ctrl+1 to Ctrl+6) cheſeþ what þe wyndow
 py-pdftools dooþ eek muche þat noon of þe elder engynes dide:
 
 - it filleþ formes, wiþ hir nombres and hir dates preued and hir ſommes rekened wiþouten JavaScript, and ſendeþ out and bryngeþ in hir valewes (JSON, CSV, XFDF, FDF);
-- it ſigneþ writtes wiþ a digital ID, ſeyn or nat, and preueþ hir ſignatures: wheiþer ech be hool and valide, who ſigned, and what was chaunged after it;
+- it ſigneþ writtes wiþ a digital ID, ſeyn or nat, and preueþ hir ſignatures: wheþer ech be hool and valide, who ſigned, and what was chaunged after it;
 - it kepeþ writtes wiþ ſecree wordes, cloſed in ſecree cifre by AES-256;
 - it amendeþ merkes and lynkes, and rekeneþ, openeþ and addeþ files atteched;
 - it ioyneþ files, or ſomme of hir pages, makeþ PDFs of pictures, departeþ writtes (after euery ſo manye pages, at hir merkes, or by hir gretneſſe), and ſetteþ pages in ordre in a lattis of large litel pictures;
@@ -103,7 +103,7 @@ py-pdftools combine a.pdf b.pdf:2-5 -o all.pdf
 py-pdftools export text book.pdf
 </code></pre>
 
-`py-pdftools pdf2iso` is þe owene lyne of comaundementz of pdf2iso, and `py-pdftools completion bash|fish|zsh` emprenteþ a ſcript of completioun for þe shell.
+`py-pdftools pdf2iso` is þe owene lyne of comaundementz of pdf2iso, and `py-pdftools completion bash|fish|zsh` emprenteþ a ſcript of completioun for þe ſhelle.
 
 ## How to ſetten it vp
 

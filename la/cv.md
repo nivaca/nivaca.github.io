@@ -15,9 +15,9 @@ Curriculum vite mee integrum in forma PDF Anglice et Hiſpanice legi poteſt.
 
 ## Breuiter
 
-- **Professor aſſociatus**, Departamentum Litterarum, Vniuerſitas de los Andes (ab anno 2019); eiuſdem Departamenti prefectus.
-- Professor aſſiſtens, Departamentum Philosophie, Vniuerſitas de los Andes (2016–2018).
-- Professor aſſociatus, Departamentum Humanitatum, Vniuerſitas Jorge Tadeo Lozano (2013–2016).
+- **Profeſſor aſſociatus**, Departamentum Litterarum, Vniuerſitas de los Andes (ab anno 2019); eiuſdem Departamenti prefectus.
+- Profeſſor aſſiſtens, Departamentum Philoſophie, Vniuerſitas de los Andes (2016–2018).
+- Profeſſor aſſociatus, Departamentum Humanitatum, Vniuerſitas Jorge Tadeo Lozano (2013–2016).
 - **Doctor philoſophie (DPhil)**, Collegium Balliolenſe, Vniuerſitas Oxonienſis (2014), diſſertatione de ſemantica Guillelmi de Ockham conſcripta.
 - Baccalaureus (2004) et ſtudia ſuperiora (2009) in philoſophia, Vniuerſitas Nationalis Columbie.
-- Socius Societatis Internationalis pro Studio Philosophie Medii Eui (SIEPM).
+- Socius Societatis Internationalis pro Studio Philoſophie Medii Eui (SIEPM).

@@ -18,7 +18,7 @@ py-words analyſeþ declyned Latyn wordes, and hoole lynes of Latyn, into hir fo
 <dl class="facts">
   <dt>Verſioun</dt><dd>3.41 (þe .iiii. day of Decembre, .mmxxvi.)</dd>
   <dt>Engynes</dt><dd>a wyndowe, þe lyne of comaundementz, þe terminal þat filleþ al þe ſcreene, a page of þe web; alſo in KRunner and on Android</dd>
-  <dt>Dictionarie</dt><dd>93,373 entrees, wiþ ſignifiaunces in (poſt-)modern Engliſſh and in Spaigniſſh</dd>
+  <dt>Dictionarie</dt><dd>93,373 entrees, wiþ ſignifiaunces in modern Engliſſh and in Spaigniſſh</dd>
   <dt>Interface</dt><dd>Engliſſh, Spaigniſſh and Latyn of þe Middel Age</dd>
   <dt>Nedeþ</dt><dd>Python 3.13 or later; PySide6 for þe wyndowe (wiþouten it, þe elder wyndowe maad wiþ Tk openeþ); noþyng elles for þe lyne of comaundementz, þe terminal and þe page of þe web (þe ſetteres vp, þe AppImage, þe Flatpak and þe pakkes bryngen what hem nedeþ)</dd>
   <dt>Licence</dt><dd>GNU General Public License, verſioun 3 or later</dd>
@@ -38,7 +38,7 @@ Wryte *laudatus*, and py-words ſeiþ what it may be:
 
 Ech entree ſheweþ hiſe principal parties and his gramere, þe notes of his age, of his frequence and of his ſource wiþinne brakettes, þe ſignifiaunce, and euery forme þat þe word may be, writen as ſtemme and endynge wiþ þe longe vowels marked (*amīc-ōrum*, *am-ābat*). Þe analyſes vſen þe abreuiaciouns of þe Leipzig Glossing Rules (`GEN.PL`, `2SG.PRF.ACT.IND`), and in þe wyndowe and on þe page of þe web ech note and ech abreuiacioun expowneþ itſelf vnder þe mous. Prefixes, ſuffixes and enclitikes ben ſhewed on a lyne by hemſelf, and ſo ben þe ſleiȝtes þat ben nedeful to fynden a word: ſpellynges of þe Middel Age (*michi*, *ecclesie*, *hystorie*), perfites ſyncopate, two wordes writen as oon. A word wiþ a myſwritynge is nat loſt: þe ſekynge by lykneſſe aſſayeþ þe ſpellynges þat ben oo lettre awey (*amcius* fyndeþ *amicus*).
 
-Þe ſekynge gooþ eek þat oþer wey, fro a word of (poſt-)modern Engliſſh or of Spaigniſſh to þe Latyn. And þe wyndowe, þe terminal, þe lyne of comaundementz and þe page of þe web may ſhewe, in ſtede of þe entrees of py-words itſelf, þo of [Logeion](https://logeion.uchicago.edu), þe Latyn dictionaries of þe Vniuerſitee of Chicago (Lewis and Short, Gaffiot, Georges, Du Cange, þe DMLBS and oþere). Logeion analyſeþ nat declyned formes, and þerfore py-words analyſeþ þe word firſt and axeþ Logeion for hiſe lemmes.
+Þe ſekynge gooþ eek þat oþer wey, fro a word of modern Engliſſh or of Spaigniſſh to þe Latyn. And þe wyndowe, þe terminal, þe lyne of comaundementz and þe page of þe web may ſhewe, in ſtede of þe entrees of py-words itſelf, þo of [Logeion](https://logeion.uchicago.edu), þe Latyn dictionaries of þe Vniuerſitee of Chicago (Lewis and Short, Gaffiot, Georges, Du Cange, þe DMLBS and oþere). Logeion analyſeþ nat declyned formes, and þerfore py-words analyſeþ þe word firſt and axeþ Logeion for hiſe lemmes.
 
 ## Þe engynes
 
@@ -46,7 +46,7 @@ Alle þei han in commune þe ſame dictionarie, þe ſame ſettynges and þe ſa
 
 ### Þe wyndowe
 
-`words_gui.py` is þe vſuel wey to vſen it: a box for to ſeken, þe direccioun (fro Latyn into (poſt-)modern Engliſſh or Spaigniſſh, or aȝeyn), þe langage of þe ſignifiaunces, and þe fyndynges, where a clik on þe firſte word of an entree, or a double clik on any word, ſekeþ it. It haþ a derk mode, a gyde of help, ſettynges, and þe two editours of þe dictionarie. Siþ verſioun 3.37 þe wyndowe is maad wiþ Qt, by PySide6; where PySide6 lakkeþ, þe elder wyndowe, maad wiþ Tk, openeþ in his ſtede, and þe ſettynges may cheſe eyþer.
+`words_gui.py` is þe vſuel wey to vſen it: a box for to ſeken, þe direccioun (fro Latyn into modern Engliſſh or Spaigniſſh, or aȝeyn), þe langage of þe ſignifiaunces, and þe fyndynges, where a clik on þe firſte word of an entree, or a double clik on any word, ſekeþ it. It haþ a derk mode, a gyde of help, ſettynges, and þe two editours of þe dictionarie. Siþ verſioun 3.37 þe wyndowe is maad wiþ Qt, by PySide6; where PySide6 lakkeþ, þe elder wyndowe, maad wiþ Tk, openeþ in his ſtede, and þe ſettynges may cheſe eyþer.
 
 <figure class="screenshot">
   <img src="{{ "/images/py-words/gui_en.webp" | relative_url }}" alt="Þe wyndowe of py-words in derk mode, ſhewynge þe entrees of perspicio" loading="lazy">
@@ -82,7 +82,7 @@ Alle þei han in commune þe ſame dictionarie, þe ſame ſettynges and þe ſa
 
 ### In KRunner (KDE Plasma)
 
-[krunner-py-words](https://github.com/{{ site.github_username }}/krunner-py-words) (verſioun 1.1.3) putteþ þe dictionarie in KRunner, þat ſtarteþ engynes in KDE Plasma 6. Wryte `pw` and a Latyn word, or an hool lyne, and þe entrees apperen as ȝe wryten, ech wiþ his forme of þe dictionarie, his ſignifiaunce and hiſe formes; `pw ~e friend` gooþ fro (poſt-)modern Engliſſh or Spaigniſſh into Latyn. Þe keye Enter openeþ þe ſekynge in þe wyndowe of py-words, and oþere acciouns copien þe fyndynges or openen þe ſekynge on þe net. It dwelleþ in memorie wiþ þe dictionarie ycharged, ſo þat ech queſtioun is ſwift. It foloweþ þe ſettynges of py-words, and haþ a ſmal wyndowe of ſettynges of his owene (`pw ?`) for þe prefix, þe langages and þe nombre of fyndynges. On Fedora, his pakke on [Copr](https://copr.fedorainfracloud.org/coprs/nivaca/krunner-py-words/) bryngeþ py-words wiþ it.
+[krunner-py-words](https://github.com/{{ site.github_username }}/krunner-py-words) (verſioun 1.1.3) putteþ þe dictionarie in KRunner, þe launcher of KDE Plasma 6. Wryte `pw` and a Latyn word, or an hool lyne, and þe entrees apperen as ȝe wryten, ech wiþ his forme of þe dictionarie, his ſignifiaunce and hiſe formes; `pw ~e friend` gooþ fro modern Engliſſh or Spaigniſſh into Latyn. Þe keye Enter openeþ þe ſekynge in þe wyndowe of py-words, and oþere acciouns copien þe fyndynges or openen þe ſekynge on þe net. It dwelleþ in memorie wiþ þe dictionarie ycharged, ſo þat ech queſtioun is ſwift. It foloweþ þe ſettynges of py-words, and haþ a ſmal wyndowe of ſettynges of his owene (`pw ?`) for þe prefix, þe langages and þe nombre of fyndynges. On Fedora, his pakke on [Copr](https://copr.fedorainfracloud.org/coprs/nivaca/krunner-py-words/) bryngeþ py-words wiþ it.
 
 ### On Android
 
@@ -95,7 +95,7 @@ Alle þei han in commune þe ſame dictionarie, þe ſame ſettynges and þe ſa
 
 ## Langages
 
-Þe engynes ſpeken Engliſſh, Spaigniſſh or Latyn of þe Middel Age: hir rolles, meſſages, help and ſettynges, þe editours and þe gloſes of þe file of ſettynges. Þe langage is choſen wiþ a botoun þat ſheweþ his code (EN, ES, LA), and þe choys is kept for euery engyn. Þe ſignifiaunces ben in (poſt-)modern Engliſſh or in Spaigniſſh; wiþ þe Latyn interface þei dwellen in oon of þeſe two. Þe Spaigniſſh ſignifiaunces comen fro þe Latyn-Spaigniſſh dictionaries of De Miguel and Echave-Sustaeta whereſo þei han þe word, and þe remenaunt were tranſlated fro þe Engliſſh. Oþere langages may be added, oo file of XML for ech.
+Þe engynes ſpeken Engliſſh, Spaigniſſh or Latyn of þe Middel Age: hir rolles, meſſages, help and ſettynges, þe editours and þe gloſes of þe file of ſettynges. Þe langage is choſen wiþ a botoun þat ſheweþ his code (EN, ES, LA), and þe choys is kept for euery engyn. Þe ſignifiaunces ben in modern Engliſſh or in Spaigniſſh; wiþ þe Latyn interface þei dwellen in oon of þeſe two. Þe Spaigniſſh ſignifiaunces comen fro þe Latyn-Spaigniſſh dictionaries of De Miguel and Echave-Sustaeta whereſo þei han þe word, and þe remenaunt were tranſlated fro þe modern Engliſſh. Oþere langages may be added, oo file of XML for ech.
 
 ## Þe dictionarie
 
@@ -140,7 +140,7 @@ Euery edicioun is ſeeled, and is on [GitHub](https://github.com/{{ site.github_
   <li><span class="when">1.0</span><span>Þe firſte commune verſioun: <i>WORDS</i> in Python, fro his verſioun in Ada, wiþ his data in XML.</span></li>
   <li><span class="when">1.4–1.6</span><span>Þe analyſes writen wiþ þe abreuiaciouns of þe Leipzig Glossing Rules; a dialoge of ſettynges; þe ſekynges remembred fro oo ſeſſioun to anoþer.</span></li>
   <li><span class="when">1.7, 1.8</span><span>Þe verſioun for þe terminal þat filleþ al þe ſcreene (<code>words_tui.py</code>) and þe page of þe web (<code>words_web.py</code>).</span></li>
-  <li><span class="when">2.0, 2.1</span><span>Signifiaunces in oþere langages þan (poſt-)modern Engliſſh, and al þe dictionarie and þe interface in Spaigniſſh.</span></li>
+  <li><span class="when">2.0, 2.1</span><span>Signifiaunces in oþere langages þan modern Engliſſh, and al þe dictionarie and þe interface in Spaigniſſh.</span></li>
   <li><span class="when">2.2–2.12</span><span>Derk mode; þe dictionarie on þe net; a ſekynge by lykneſſe for myſwritynges; a gyde of help in ech engyn; a clerer wyndowe.</span></li>
   <li><span class="when">2.13–2.15<br>Oct. .mmxxvi.</span><span>Þe repoſitorie bigynneþ. Þe dictionarie compared wiþ Echave-Sustaeta and wiþ Lathams liſte of wordes of þe Middel Age: 44,380 entrees.</span></li>
   <li><span class="when">3.0<br>.xxiii. Oct.</span><span>Þe longe vowels, fro Collatinus; mo ſpellynges of þe Middel Age; þe licence bicomeþ þe GNU GPL, verſioun 3 or later.</span></li>

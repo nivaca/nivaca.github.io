@@ -42,7 +42,7 @@
   title: "hamleodd"
   details: a TEI ODD for bilingual (English and Spanish) dramatic texts, which requires every speech to carry its language, an identifier and a link to the corresponding speech in the other language, and checks the links with Schematron rules
   details_es: un ODD de TEI para textos dramáticos bilingües (en inglés y en español), que exige que cada parlamento lleve su idioma, un identificador y un enlace al parlamento correspondiente en el otro idioma, y comprueba esos enlaces con reglas Schematron
-  details_la: ODD TEI pro textibus dramaticis bilinguibus (Anglicis et Hiſpanicis), quod requirit vt ſingule orationes linguae ſue indicium, ſignum proprium et nexum ad orationem ſibi reſpondentem in altera lingua habeant, et nexus illos per regulas Schematron probat
+  details_la: ODD TEI pro textibus dramaticis bilinguibus (Anglicis et Hiſpanicis), quod requirit vt ſingule orationes lingue ſue indicium, ſignum proprium et nexum ad orationem ſibi reſpondentem in altera lingua habeant, et nexus illos per regulas Schematron probat
   details_me: an ODD of TEI for textes of pleyes in two tonges (Engliſſh and Spaigniſſh), þat axeþ þat euery ſpeche bere his langage, a ſigne of his owene and a lynk to þe ſpeche þat anſwereþ to it in þat oþer tonge, and preueþ þilke lynkes by reules of Schematron
   url: https://github.com/nivaca/hamleodd
 

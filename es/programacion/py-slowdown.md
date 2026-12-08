@@ -20,12 +20,12 @@ py-slowdown reproduce audio más lento o más rápido sin cambiarle la altura. E
   <dt>Motor</dt><dd>la biblioteca Rubber Band, con su motor R3, el de mayor calidad</dd>
   <dt>Interfaz</dt><dd>inglés y español</dd>
   <dt>Requisitos</dt><dd>nada más, con los instaladores y los paquetes (traen su propio Python, Qt, FFmpeg y Rubber Band); yt-dlp, solo para abrir videos de YouTube; desde el código fuente, Python 3.14 o posterior y la biblioteca Rubber Band; en el teléfono, Android 12 o posterior en un dispositivo ARM de 64 bits</dd>
-  <dt>Licencia</dt><dd>GNU General Public License, versión 3 o posterior</dd>
+  <dt>Licencia</dt><dd>Licencia Pública General de GNU, versión 3 o posterior</dd>
   <dt>Código</dt><dd>py-slowdown en <a href="https://github.com/{{ site.github_username }}/py-slowdown">GitHub</a>; Slowdown para Android en <a href="https://github.com/{{ site.github_username }}/slowdown-android">GitHub</a></dd>
 </dl>
 
 <figure class="screenshot">
-  <img src="{{ "/images/py-slowdown/main_es.webp" | relative_url }}" alt="La ventana de py-slowdown, con una grabación al 75 % y dos marcadores" loading="lazy">
+  <img src="{{ "/images/py-slowdown/main_es.webp" | relative_url }}" alt="La ventana de py-slowdown, con una grabación al 75 % y dos marcadores, Segunda estrofa y Solo de guitarra" loading="lazy">
   <figcaption>Una grabación al 75 %, con dos marcadores.</figcaption>
 </figure>
 
@@ -65,7 +65,7 @@ Cada versión está firmada y se publica en [GitHub](https://github.com/{{ site.
 | Windows, macOS | un instalador que se construye en ese sistema a partir del código fuente, con `tools/bundle-installer.py` (el README explica cómo) |
 | Fedora | `sudo dnf copr enable nivaca/py-slowdown` y luego `sudo dnf install py-slowdown` |
 | Debian 12, Ubuntu 22.04 y posteriores | el `.deb` de una versión, o mi repositorio APT firmado, [github.com/nivaca/apt](https://github.com/{{ site.github_username }}/apt) |
-| Cualquier Linux | un instalador (`.run`), o un AppImage, que no necesita instalarse |
+| Cualquier Linux | un instalador (`.run`), o una AppImage, que no necesita instalarse |
 | Firefox | la extensión de una versión publicada (`py-slowdown-firefox-VERSIÓN.xpi`), abierta en Firefox, con el puente (véase arriba) |
 | Android 12 o posterior | la aplicación, desde sus versiones publicadas, Obtainium o F-Droid (véase arriba) |
 | Desde el código fuente | Python 3.14 o posterior y la biblioteca Rubber Band: `uv run py-slowdown`, o `install/install.sh` en Linux y macOS |
@@ -83,18 +83,18 @@ Un instalador hecho así no está firmado por Microsoft ni por Apple, así que l
 Los pasos principales, desde la primera versión hasta la actual. El [registro de cambios](https://github.com/{{ site.github_username }}/py-slowdown/blob/main/CHANGELOG_es.md) tiene todas las versiones.
 
 <ul class="history">
-  <li><span class="when">0.1.0<br>24 nov. 2026</span><span>La primera versión: la forma de onda, los mandos de siempre, la velocidad de 0,25× a 3× con Rubber Band, marcadores, la interfaz en inglés y en español; un RPM firmado, un AppImage y un paquete de Debian.</span></li>
+  <li><span class="when">0.1.0<br>24 nov. 2026</span><span>La primera versión: la forma de onda, los mandos de siempre, la velocidad de 0,25× a 3× con Rubber Band, marcadores, la interfaz en inglés y en español; un RPM firmado, una AppImage y un paquete de Debian.</span></li>
   <li><span class="when">0.2.0</span><span>Instaladores para Windows, macOS y cualquier Linux; la repetición de una selección sin cortes; la cuenta previa.</span></li>
-  <li><span class="when">1.0.0</span><span>La primera versión estable: la altura en semitonos; el tempo marcado con el pulso; el primer pulso de la grabación; reabrir el último archivo.</span></li>
-  <li><span class="when">1.1.0</span><span>La exportación del audio; oír una parte de la mezcla; conservar los formantes; los bucles; atajos de teclado propios; cada archivo como se tocó; archivos leídos varias veces más rápido.</span></li>
+  <li><span class="when">1.0.0</span><span>La primera versión estable: la altura en semitonos; el tempo marcado con el pulso; el primer pulso de la grabación; la reapertura del último archivo.</span></li>
+  <li><span class="when">1.1.0</span><span>La exportación del audio; la escucha de una parte de la mezcla; los formantes, conservados; los bucles; atajos de teclado propios; cada archivo como se tocó; archivos leídos varias veces más rápido.</span></li>
   <li><span class="when">1.2.0</span><span>La configuración de cada grabación en un archivo propio, junto a ella; velocidades propias; la elección de la calidad de reproducción; los menús Oír y Cuenta previa.</span></li>
   <li><span class="when">1.3.0, 1.3.1</span><span>Una pausa vuelve adonde empezó a sonar; la altura en semitonos y cents, con dos perillas; el primer pulso como marcador; los archivos <code>.slx</code>, que abre el programa.</span></li>
   <li><span class="when">Android 1.0<br>25 nov.</span><span>Slowdown para Android, la ventana de py-slowdown 1.3 para el teléfono, con el mismo motor y los mismos archivos <code>.slx</code>.</span></li>
   <li><span class="when">1.4.0</span><span>Perillas para la velocidad y el volumen; un ecualizador de cinco bandas, en un panel lateral, Sonido; los bucles sobre la forma de onda; un reloj de compases y pulsos; un modo compacto; una pantalla de inicio; íconos propios del programa.</span></li>
   <li><span class="when">Android 1.1, 1.2</span><span>El idioma, elegido aparte del que tenga el teléfono; los archivos <code>.slx</code>, exportados y cargados, también en una carpeta elegida; la reproducción con la pantalla apagada; la cuenta previa, las maneras de oír y la exportación del audio, como en py-slowdown.</span></li>
   <li><span class="when">1.5.0–1.6.1<br>25–26 nov.</span><span>Seleccionar el archivo entero (Ctrl+A); los archivos de Transcribe! (<code>.xsc</code>), que se abren con sus secciones, sus bucles y su tempo, y un script que convierte muchos a la vez; el tempo, a la vista mientras se marca.</span></li>
-  <li><span class="when">1.7.0–1.9.0<br>26 nov.</span><span>Reproducir desde la última pausa; un <code>.slx</code> cuya grabación está en dos lugares pregunta cuál abrir; Importar .xsc, fuera del menú (los archivos de Transcribe! se siguen abriendo con Archivo &gt; Abrir); arrastrar sobre la forma de onda selecciona; un menú Notas, con la nota de un pasaje y un tono de referencia.</span></li>
-  <li><span class="when">Android 1.3–1.5<br>26 nov.</span><span>Lo que ganó py-slowdown de la 1.4 a la 1.7, donde un teléfono puede tenerlo: el ecualizador, los bucles sobre la forma de onda, una pantalla de inicio, el reloj de compases y pulsos, un menú en cada perilla; una pausa vuelve a donde empezó a sonar; los archivos de Transcribe!, leídos, y luego ya no.</span></li>
+  <li><span class="when">1.7.0–1.9.0<br>26 nov.</span><span>Tocar desde la última pausa; un <code>.slx</code> cuya grabación está en dos lugares pregunta cuál abrir; Importar .xsc, fuera del menú (los archivos de Transcribe! se siguen abriendo con Archivo &gt; Abrir); un arrastre sobre la forma de onda selecciona; un menú Notas, con la nota de un pasaje y un tono de referencia.</span></li>
+  <li><span class="when">Android 1.3–1.5<br>26 nov.</span><span>Lo que ganó py-slowdown de la 1.4 a la 1.7, donde un teléfono puede tenerlo: el ecualizador, los bucles sobre la forma de onda, una pantalla de inicio, el reloj de compases y pulsos, un menú en cada perilla; una pausa vuelve adonde empezó a sonar; los archivos de Transcribe!, leídos, y luego ya no.</span></li>
   <li><span class="when">2.0.0<br>27 nov.</span><span>La altura de un pasaje, seguida nota por nota y dibujada como una curva sobre la forma de onda, con el detector de altura de py-tuner; la nota hallada, medida hasta centésimas de cent; el espectro de la selección.</span></li>
   <li><span class="when">2.1.0, 2.1.1<br>29 nov.</span><span>Controles más grandes, para una pantalla vista desde el atril o una pantalla táctil; un velocímetro en el botón de las velocidades.</span></li>
   <li><span class="when">Android 1.6–1.8<br>29 nov.</span><span>La pestaña Notas de py-slowdown 1.9 y 2.0, con un tono de referencia que sigue sonando con la pantalla bloqueada; controles más grandes; el velocímetro.</span></li>
