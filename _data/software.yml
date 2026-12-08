@@ -91,7 +91,7 @@
   details: a script to remove unwanted whitespace from LaTeX files produced from TEI
   details_es: un script que quita los espacios sobrantes de los archivos LaTeX generados a partir de TEI
   details_la: ſcriptum quod ſpatia ſuperflua ex documentis LaTeX ex TEI genitis tollit
-  details_me: a ſcript þat takeþ awey ſuperfluous ſpaces fro LaTeX files maad out of TEI
+  details_me: a ſcript þat takeþ awey ſuperfluous ſpaces from LaTeX files maad out of TEI
   url: https://github.com/nivaca/cleantex
 
 - authors: Nicolás Vaughan, Jeffrey C. Witt and Michael Stenskjær Christensen

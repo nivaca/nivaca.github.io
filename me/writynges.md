@@ -16,4 +16,4 @@ description: Bokes, chapitres, articles and reviews of Nicolás Vaughan.
 </ol>
 {% endfor %}
 
-Se eek my pages on [Google Scholar](https://scholar.google.com/citations?user={{ site.google_scholar_id }}), [ORCID](https://orcid.org/{{ site.orcid_id }}) and [Academia]({{ site.academia_url }}).
+See eek my pages on [Google Scholar](https://scholar.google.com/citations?user={{ site.google_scholar_id }}), [ORCID](https://orcid.org/{{ site.orcid_id }}) and [Academia]({{ site.academia_url }}).

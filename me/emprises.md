@@ -10,7 +10,7 @@ description: Digital ediciouns and empriſes of þe digital humanitees of Nicol�
   <li class="project">
     <h2><a href="https://scta.lombardpress.org/text?resourceid=http%3A%2F%2Fscta.info%2Fresource%2Fwodehamordinatio">Þe <i>Ordinatio</i> of Adam Wodeham: a critical edicioun on þe net</a></h2>
     <p class="project-role">Editour adioynt and conſeillour of þe craft</p>
-    <p>A critical edicioun, digital fro his birþe, of þe <i>Ordinatio</i> of Adam Wodeham, frere menour of þe fourtenþe centurie, vnder þe gouernaunce of <a href="https://jeffreycwitt.com/">Jeffrey C. Witt</a>.</p>
+    <p>A critical edicioun, digital from his birþe, of þe <i>Ordinatio</i> of Adam Wodeham, frere menour of þe fourtenþe centurie, vnder þe gouernaunce of <a href="https://jeffreycwitt.com/">Jeffrey C. Witt</a>.</p>
   </li>
 
   <li class="project">
@@ -22,7 +22,7 @@ description: Digital ediciouns and empriſes of þe digital humanitees of Nicol�
   <li class="project">
     <h2><a href="https://programminghistorian.org/es/"><i>Programming Historian en español</i></a></h2>
     <p class="project-role">Editour and auctour</p>
-    <p>Leſſouns of digital meþodes for þe humanitees, open to alle men, and loked ouer by oþer clerkes of þe ſame craft. Myn introduccioun, in two parties, to þe encodynge of textes in <a href="https://tei-c.org/">TEI</a> haþ ben tranſlated into Engliſſh, Frenſſh and Portyngaleys (ſe <a href="{{ "/me/writynges/" | relative_url }}">Writynges</a>).</p>
+    <p>Leſſouns of digital meþodes for þe humanitees, open to alle men, and loked ouer by oþer clerkes of þe ſame craft. Myn introduccioun, in two parties, to þe encodynge of textes in <a href="https://tei-c.org/">TEI</a> haþ ben tranſlated into Engliſſh, Frenſſh and Portyngaleys (ſee <a href="{{ "/me/writynges/" | relative_url }}">Writynges</a>).</p>
   </li>
 
   <li class="project">
@@ -32,4 +32,4 @@ description: Digital ediciouns and empriſes of þe digital humanitees of Nicol�
   </li>
 </ul>
 
-Of my werk in engynes and in þe makynge of hem, among whiche is <a href="{{ "/py-words/" | relative_url }}">py-words</a>, ſe <a href="{{ "/me/engynes/" | relative_url }}">Engynes</a>.
+Of my werk in engynes and in þe makynge of hem, among whiche is <a href="{{ "/py-words/" | relative_url }}">py-words</a>, ſee <a href="{{ "/me/engynes/" | relative_url }}">Engynes</a>.
