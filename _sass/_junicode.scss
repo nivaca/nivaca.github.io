@@ -1,0 +1,29 @@
+// Junicode 2 en todo el sitio: una fuente para medievalistas, con todo
+// el repertorio de MUFI (þ, ȝ, ſ y las abreviaturas) y sus ligaduras.
+// Los archivos se sirven desde el sitio, en fonts/junicode/ (licencia OFL).
+
+// Variable fonts: weight 300–700, width 75–125%.
+@font-face {
+    font-family: "Junicode";
+    src: url("../fonts/junicode/JunicodeVF-Roman.woff2") format("woff2");
+    font-weight: 300 700;
+    font-stretch: 75% 125%;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Junicode";
+    src: url("../fonts/junicode/JunicodeVF-Italic.woff2") format("woff2");
+    font-weight: 300 700;
+    font-stretch: 75% 125%;
+    font-style: italic;
+    font-display: swap;
+}
+
+// Ligaduras comunes y contextuales. Las discrecionales y las históricas
+// de Junicode escriben abreviaturas de copista (fº por «for», tildes):
+// auténticas, pero difíciles de leer.
+body {
+    font-variant-ligatures: common-ligatures contextual;
+}
