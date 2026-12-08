@@ -7,7 +7,7 @@ permalink: /coding/py-slowdown/
 description: py-slowdown, a player by Nicolás Vaughan that changes the speed of music without changing its pitch, on Linux, Windows, macOS and Android; how to install it, and its versions.
 ---
 
-py-slowdown plays audio slower or faster without changing its pitch. It is made for music: for practising a piece and learning it by ear, hearing a passage again and again at a speed one can follow. The file is shown as a waveform, the usual player controls move through it, and bookmarks keep the places one wants to come back to. What it does besides playing, such as the count-in, the tempo or the pitch in semitones, is meant for musicians; it is not a tool for transcribing speech. It runs on Linux, Windows and macOS, and Slowdown, its Android version, does most of the same on a phone.
+py-slowdown plays audio slower or faster without changing its pitch. It is made for music: for practising a piece and learning it by ear, hearing a passage again and again at a speed one can follow. The file is shown as a waveform, the usual player controls move through it, and bookmarks keep the places one wants to come back to. The audio of a YouTube video can be opened from its link, or sent from Firefox. What it does besides playing, such as the count-in, the tempo or the pitch in semitones, is meant for musicians; it is not a tool for transcribing speech. It runs on Linux, Windows and macOS, and Slowdown, its Android version, does most of the same on a phone.
 
 <div class="buttons">
   <a class="button button-primary" href="https://github.com/{{ site.github_username }}/py-slowdown/releases"><i class="fas fa-download" aria-hidden="true"></i> Downloads</a>
@@ -15,11 +15,11 @@ py-slowdown plays audio slower or faster without changing its pitch. It is made 
 </div>
 
 <dl class="facts">
-  <dt>Version</dt><dd>2.1.2 (1 December 2026); Slowdown for Android 1.9 (1 December 2026)</dd>
+  <dt>Version</dt><dd>2.3.0 (7 December 2026); Slowdown for Android 2.2 (8 December 2026)</dd>
   <dt>Programs</dt><dd>a window for Linux, Windows and macOS; an app for Android</dd>
   <dt>Engine</dt><dd>the Rubber Band Library, with its R3 engine, the one of highest quality</dd>
   <dt>Interface</dt><dd>English and Spanish</dd>
-  <dt>Needs</dt><dd>nothing else, with the installers and packages (they bring their own Python, Qt, FFmpeg and Rubber Band); from the source, Python 3.14 or later and the Rubber Band Library; on a phone, Android 12 or later on a 64-bit ARM device</dd>
+  <dt>Needs</dt><dd>nothing else, with the installers and packages (they bring their own Python, Qt, FFmpeg and Rubber Band); yt-dlp, only to open YouTube videos; from the source, Python 3.14 or later and the Rubber Band Library; on a phone, Android 12 or later on a 64-bit ARM device</dd>
   <dt>Licence</dt><dd>GNU General Public License, version 3 or later</dd>
   <dt>Code</dt><dd>py-slowdown on <a href="https://github.com/{{ site.github_username }}/py-slowdown">GitHub</a>; Slowdown for Android on <a href="https://github.com/{{ site.github_username }}/slowdown-android">GitHub</a></dd>
 </dl>
@@ -32,6 +32,10 @@ py-slowdown plays audio slower or faster without changing its pitch. It is made 
 ## What it does
 
 It opens audio files and the sound of video files: MP3, M4A, MP4, FLAC, WAV, AIFF, Ogg, Opus, WMA and whatever else FFmpeg reads. The file appears as a waveform with a time ruler, where a click moves the position and the wheel scrolls and zooms; a long file can be played while it is still being read, and the second time its whole waveform is there at once.
+
+File &gt; Open from YouTube takes the link of a video on YouTube or YouTube Music, downloads its audio with [yt-dlp](https://github.com/yt-dlp/yt-dlp), a separate program that the packages recommend, and opens it; Ctrl+V with a link copied, or a link dropped on the window, does the same. The audio is kept as YouTube sends it, Opus or AAC, in a folder of one's choice, and a video downloaded once opens from there at once. Settings &gt; YouTube… can lend yt-dlp the account of a browser signed in to YouTube, Firefox or Google Chrome, without asking for a password: videos that need an account then open too, and with Premium the audio is better.
+
+A Firefox extension, “Open in py-slowdown”, adds *Open in py-slowdown* to the menu of a link to a YouTube video and to that of the page of a video, and a button that opens the video shown in the tab. The link goes to the window already open, or to a new one; `py-slowdown LINK` does the same from the command line. The extension comes with each release from 2.3.0 on, signed by Mozilla, and needs a small bridge, which the RPM and the .deb install for everyone and `py-slowdown firefox-bridge install` installs for one user. It works with Firefox from the distribution's packages or from Mozilla, not with the Snap or the Flatpak, which cannot start programs outside their box.
 
 The speed goes from 0.25× to 3× and can be changed while it plays, on a knob or from a list of speeds of one's own (50%, 75%, 100%…). The stretching is done by the [Rubber Band Library](https://breakfastquay.com/rubberband/), with its R3 engine, called through a small binding of py-slowdown's own; at 1× the file is played as it is, sample for sample, without going through Rubber Band. A lighter quality, which needs half the processor, or the older R2 engine, with crisper attacks, can be chosen instead. The pitch moves up or down on two knobs, in semitones (−12 to +12) and in cents (−50 to +50, to tune a recording to an instrument), without changing the speed, and a voice or an instrument can keep its formants, and so its timbre.
 
@@ -48,9 +52,9 @@ For each file it remembers its bookmarks, its loops, the point where it was left
 
 ## On Android
 
-[Slowdown for Android](https://github.com/{{ site.github_username }}/slowdown-android) (version 1.9) is the same program for a phone. It has the same engine, reads and writes the same `.slx` files, and its window is laid out and coloured like that of py-slowdown: the waveform, the player's buttons, the knobs of the speed, the volume and the pitch, and the panel of the bookmarks and the loops. A tap on the waveform moves the position, dragging scrolls, and pinching zooms around the fingers. It changes the speed and the pitch as the desktop program does, repeats a selection or the whole file without a gap, keeps loops and bookmarks with names, and remembers how each file was played. MP3, FLAC, WAV and AIFF are decoded by the app itself, a five-minute song in half a second; other formats by the codecs of Android, more slowly. A keyboard or a foot pedal works with the keys of py-slowdown, and the play button of headphones plays and pauses. Its tab Notes finds the note, follows the pitch and sounds the reference tone, as the desktop program does.
+[Slowdown for Android](https://github.com/{{ site.github_username }}/slowdown-android) (version 2.2) is the same program for a phone. It has the same engine, reads and writes the same `.slx` files, and its window is laid out and coloured like that of py-slowdown: the waveform, the player's buttons, the knobs of the speed, the volume and the pitch, and the panel of the bookmarks and the loops. A tap on the waveform moves the position, dragging scrolls, and pinching zooms around the fingers. It changes the speed and the pitch as the desktop program does, repeats a selection or the whole file without a gap, keeps loops and bookmarks with names, and remembers how each file was played. MP3, FLAC, WAV and AIFF are decoded by the app itself, a five-minute song in half a second, and so are AAC and Opus, the audio YouTube sends; other formats by the codecs of Android, more slowly. A keyboard or a foot pedal works with the keys of py-slowdown, and the play button of headphones plays and pauses. Its tab Notes finds the note, follows the pitch and sounds the reference tone, as the desktop program does.
 
-Since version 1.2 it also has the count-in, the ways of hearing and the export of the audio (as WAV or M4A), plays on with the screen off, and its `.slx` files can be exported and loaded, or kept in a folder of one's choice, beside the recordings. It is written in Kotlin, with the sound engine in C++, and needs Android 12 or later on a 64-bit ARM device. It can be installed from its [releases on GitHub](https://github.com/{{ site.github_username }}/slowdown-android/releases), with [Obtainium](https://github.com/ImranR98/Obtainium), or from my own F-Droid repository, [nivaca.codeberg.page/fdroid](https://nivaca.codeberg.page/fdroid/); all three use the same signed APK, so any one of them updates the others.
+Since version 1.2 it also has the count-in, the ways of hearing and the export of the audio (as WAV or M4A), plays on with the screen off, and its `.slx` files can be exported and loaded, or kept in a folder of one's choice, beside the recordings. Since 2.0 it opens YouTube videos too: share a video from the YouTube app or the browser and choose Slowdown, or use Menu &gt; Open from YouTube with a link copied. yt-dlp comes inside the app, and Menu &gt; Update yt-dlp brings its newest release, as YouTube changes often; it is the only thing the app asks the Internet permission for, and it uses no account, as the desktop program can. Menu &gt; Open a recent recording lists the last ones opened. It is written in Kotlin, with the sound engine in C++, and needs Android 12 or later on a 64-bit ARM device. It can be installed from its [releases on GitHub](https://github.com/{{ site.github_username }}/slowdown-android/releases), with [Obtainium](https://github.com/ImranR98/Obtainium), or from my own F-Droid repository, [nivaca.codeberg.page/fdroid](https://nivaca.codeberg.page/fdroid/); all three use the same signed APK, so any one of them updates the others.
 
 ## Installing it
 
@@ -62,6 +66,7 @@ Every release is signed, and is on [GitHub](https://github.com/{{ site.github_us
 | Fedora | `sudo dnf copr enable nivaca/py-slowdown`, then `sudo dnf install py-slowdown` |
 | Debian 12, Ubuntu 22.04 and later | the `.deb` of a release, or my signed APT repository, [github.com/nivaca/apt](https://github.com/{{ site.github_username }}/apt) |
 | Any Linux | an installer (`.run`), or an AppImage, which needs no installing |
+| Firefox | the extension of a release (`py-slowdown-firefox-VERSION.xpi`), opened in Firefox, with the bridge (see above) |
 | Android 12 or later | the app, from its releases, Obtainium or F-Droid (see above) |
 | From the source | Python 3.14 or later and the Rubber Band Library: `uv run py-slowdown`, or `install/install.sh` on Linux and macOS |
 
@@ -94,4 +99,6 @@ The main steps, from the first version to the present one. The [changelog](https
   <li><span class="when">2.1.0, 2.1.1<br>29 Nov.</span><span>Larger controls, for a screen seen from the music stand or a touch screen; a speedometer on the button of the speeds.</span></li>
   <li><span class="when">Android 1.6–1.8<br>29 Nov.</span><span>The tab Notes of py-slowdown 1.9 and 2.0, with a reference tone that goes on with the screen locked; larger controls; the speedometer.</span></li>
   <li><span class="when">2.1.2; Android 1.9<br>1 Dec.</span><span>Releases of the program and of the Android app on GitHub only.</span></li>
+  <li><span class="when">2.2.0, 2.3.0<br>7 Dec.</span><span>File &gt; Open from YouTube, the audio of a video from its link, with yt-dlp, also with the account of Firefox or Google Chrome; the Firefox extension “Open in py-slowdown”, signed by Mozilla; a link sent to the window already open.</span></li>
+  <li><span class="when">Android 2.0–2.2<br>7–8 Dec.</span><span>Open from YouTube, also from Share in the YouTube app, with yt-dlp inside the app; AAC and Opus decoded by the app itself, and downloads five times faster; Open a recent recording.</span></li>
 </ul>

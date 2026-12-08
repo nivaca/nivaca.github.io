@@ -23,7 +23,7 @@ Programmata scribo maxime lingua [Python](https://www.python.org/): instrumenta 
   <li class="project project-featured" id="py-pdftools">
     <p class="feature-label">Opus precipuum</p>
     <h2><a href="https://github.com/{{ site.github_username }}/py-pdftools">py-pdftools: documenta PDF uno programmate annotare, expungere, foliare, imponere et per OCR legere</a></h2>
-    <p class="project-role">v1.51.0 · <span class="project-tags"><abbr title="in fenestra">GUI</abbr> · <abbr title="in linea mandatorum">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-pdftools">GitHub</a></p>
+    <p class="project-role">v1.51.0 · <span class="project-tags"><abbr title="in fenestra">GUI</abbr> · <abbr title="in linea mandatorum">CLI</abbr> · Firefox</span> · <a href="https://github.com/{{ site.github_username }}/py-pdftools">GitHub</a></p>
     <a class="project-shot" href="{{ "/la/programmata/py-pdftools/" | relative_url }}"><img src="{{ "/images/py-pdftools/annotate_en.webp" | relative_url }}" alt="py-pdftools in modo Annotare" loading="lazy"></a>
     <p><b>py-pdftools</b> documenta PDF tractat: ea annotat et expungit, titulos, capita et calces paginarum, signa aquatica et ordinem earum mutat, ad impressionem imponit, textum paginarum in imagines translatarum per tesseract legit, et ipsum textum imaginesque earum mutat. Septem programmata que ante ipsum scripsi (py-annotate, py-redact, py-foliation, py-imposition, py-pdfocr, pdf-word-finder et pdf2iso) in una fenestra et una linea mandatorum coniungit, et eis addit formulas, subscriptiones digitales, verba arcana, signacula, et documenta coniungere, dividere et exportare. Ab editione 1.43.0 etiam documenta PDF ex rete aperit, et extensio Firefox, «Open in py-pdftools», ei nexum ad PDF vel PDF in tabula ostensum mittit. Anglice et Hispanice loquitur, et lingua Python cum PyMuPDF, pikepdf, reportlab et PySide6 scriptum est; vel ut AppImage aut Flatpak pro Linux, vel ut fasciculus Fedore aut Debian, vel per programma instituendi pro Linux, vel ex fontibus cum Python 3.14 aut recentiore instituitur.</p>
     <p><a class="button button-primary" href="{{ "/la/programmata/py-pdftools/" | relative_url }}"><i class="fas fa-info-circle" aria-hidden="true"></i> Plura de eo</a></p>
@@ -120,15 +120,15 @@ Programmata scribo maxime lingua [Python](https://www.python.org/): instrumenta 
   <li class="project" id="py-slowdown">
     <h3><a href="https://github.com/{{ site.github_username }}/py-slowdown">py-slowdown</a></h3>
     <p class="project-tagline">Musicam tardius vel celerius reddere, altitudine soni non mutata</p>
-    <p class="project-role">v2.1.2 · <span class="project-tags"><abbr title="in fenestra">GUI</abbr> · Android</span> · <a href="https://github.com/{{ site.github_username }}/py-slowdown">GitHub</a></p>
-    <p>Musicam tardius vel celerius reddit, altitudine soni non mutata, ut opus exerceatur et auribus discatur. Partes iterat, notam loci invenit, ante sonum numerat, et formam pro Android habet que eadem documenta aperit.</p>
+    <p class="project-role">v2.3.0 · <span class="project-tags"><abbr title="in fenestra">GUI</abbr> · Android · Firefox</span> · <a href="https://github.com/{{ site.github_username }}/py-slowdown">GitHub</a></p>
+    <p>Musicam tardius vel celerius reddit, altitudine soni non mutata, ut opus exerceatur et auribus discatur. Partes iterat, notam loci invenit, ante sonum numerat, sonum pellicularum YouTube aperit (etiam ex Firefox, per extensionem propriam), et formam pro Android habet que eadem documenta aperit.</p>
     <p><a class="button button-primary" href="{{ "/la/programmata/py-slowdown/" | relative_url }}"><i class="fas fa-info-circle" aria-hidden="true"></i> Plura de eo</a></p>
   </li>
 
   <li class="project" id="py-tuner">
     <h3><a href="https://github.com/{{ site.github_username }}/py-tuner">py-tuner</a></h3>
     <p class="project-tagline">Instrumentum accuratum ad chordas temperandas, cum acu et stroboscopio</p>
-    <p class="project-role">v0.6.2 · <span class="project-tags"><abbr title="in fenestra">GUI</abbr> · <abbr title="in terminali totum quadrum occupans">TUI</abbr> · <abbr title="in linea mandatorum">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-tuner">GitHub</a></p>
+    <p class="project-role">v0.7.0 · <span class="project-tags"><abbr title="in fenestra">GUI</abbr> · <abbr title="in terminali totum quadrum occupans">TUI</abbr> · <abbr title="in linea mandatorum">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-tuner">GitHub</a></p>
     <p>Instrumentum ad citharam, citharam gravem, contrabassum et violinam temperandam, vel chromaticum, cum acu et stroboscopio. Sonum fundamentalem ex omnibus sonis harmonicis invenit, ita ut etiam chordam gravem per parvum microphonum auditam recte legat.</p>
     <details>
       <summary>Plura lege</summary>

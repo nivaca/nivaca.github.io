@@ -23,7 +23,7 @@ Escribo programas sobre todo en [Python](https://www.python.org/): herramientas 
   <li class="project project-featured" id="py-pdftools">
     <p class="feature-label">Proyecto principal</p>
     <h2><a href="https://github.com/{{ site.github_username }}/py-pdftools">py-pdftools: anotar, censurar, foliar e imponer documentos PDF, y leerlos con OCR, en un solo programa</a></h2>
-    <p class="project-role">v1.51.0 · <span class="project-tags"><abbr title="en una ventana">GUI</abbr> · <abbr title="en la línea de comandos">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-pdftools">GitHub</a></p>
+    <p class="project-role">v1.51.0 · <span class="project-tags"><abbr title="en una ventana">GUI</abbr> · <abbr title="en la línea de comandos">CLI</abbr> · Firefox</span> · <a href="https://github.com/{{ site.github_username }}/py-pdftools">GitHub</a></p>
     <a class="project-shot" href="{{ "/es/programacion/py-pdftools/" | relative_url }}"><img src="{{ "/images/py-pdftools/annotate_es.webp" | relative_url }}" alt="py-pdftools en el modo Anotar" loading="lazy"></a>
     <p><b>py-pdftools</b> edita documentos PDF: los anota y los censura; cambia sus etiquetas de página, encabezados, pies de página, marcas de agua y el orden de sus páginas; los impone para imprimirlos, lee con tesseract el texto de sus páginas escaneadas y cambia el texto y las imágenes de las páginas mismas. Reúne en una sola ventana y una sola línea de comandos siete programas que escribí antes que él (py-annotate, py-redact, py-foliation, py-imposition, py-pdfocr, pdf-word-finder y pdf2iso), y les añade formularios, firmas digitales, contraseñas, marcadores, y la combinación, división y exportación de documentos. Desde la versión 1.43.0 abre también PDF de la web, y una extensión de Firefox, «Abrir en py-pdftools», le manda un enlace a un PDF o el PDF que muestra una pestaña. Está en inglés y en español, y está escrito en Python con PyMuPDF, pikepdf, reportlab y PySide6; se instala como AppImage o Flatpak para Linux, como paquete de Fedora o de Debian, con un instalador para Linux o desde el código fuente con Python 3.14 o posterior.</p>
     <p><a class="button button-primary" href="{{ "/es/programacion/py-pdftools/" | relative_url }}"><i class="fas fa-info-circle" aria-hidden="true"></i> Más información</a></p>
@@ -120,15 +120,15 @@ Escribo programas sobre todo en [Python](https://www.python.org/): herramientas 
   <li class="project" id="py-slowdown">
     <h3><a href="https://github.com/{{ site.github_username }}/py-slowdown">py-slowdown</a></h3>
     <p class="project-tagline">Reproducir música más lenta o más rápida sin cambiarle la altura</p>
-    <p class="project-role">v2.1.2 · <span class="project-tags"><abbr title="en una ventana">GUI</abbr> · Android</span> · <a href="https://github.com/{{ site.github_username }}/py-slowdown">GitHub</a></p>
-    <p>Toca música más lenta o más rápida sin cambiarle la altura, para estudiar una pieza y aprenderla de oído. Tiene bucles, halla la nota de un pasaje y hace la cuenta previa, y su versión para Android abre los mismos archivos.</p>
+    <p class="project-role">v2.3.0 · <span class="project-tags"><abbr title="en una ventana">GUI</abbr> · Android · Firefox</span> · <a href="https://github.com/{{ site.github_username }}/py-slowdown">GitHub</a></p>
+    <p>Toca música más lenta o más rápida sin cambiarle la altura, para estudiar una pieza y aprenderla de oído. Tiene bucles, halla la nota de un pasaje, hace la cuenta previa y abre el audio de los videos de YouTube (también desde Firefox, con una extensión propia); su versión para Android abre los mismos archivos.</p>
     <p><a class="button button-primary" href="{{ "/es/programacion/py-slowdown/" | relative_url }}"><i class="fas fa-info-circle" aria-hidden="true"></i> Más información</a></p>
   </li>
 
   <li class="project" id="py-tuner">
     <h3><a href="https://github.com/{{ site.github_username }}/py-tuner">py-tuner</a></h3>
     <p class="project-tagline">Un afinador preciso para instrumentos de cuerda, con aguja y estroboscopio</p>
-    <p class="project-role">v0.6.2 · <span class="project-tags"><abbr title="en una ventana">GUI</abbr> · <abbr title="en la terminal, a pantalla completa">TUI</abbr> · <abbr title="en la línea de comandos">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-tuner">GitHub</a></p>
+    <p class="project-role">v0.7.0 · <span class="project-tags"><abbr title="en una ventana">GUI</abbr> · <abbr title="en la terminal, a pantalla completa">TUI</abbr> · <abbr title="en la línea de comandos">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-tuner">GitHub</a></p>
     <p>Un afinador para guitarra, bajo, contrabajo y violín, o cromático, con aguja y estroboscopio. Halla la fundamental a partir de todos los armónicos, así que lee bien incluso una cuerda grave captada por un micrófono pequeño.</p>
     <details>
       <summary>Leer más</summary>
