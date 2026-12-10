@@ -5,7 +5,9 @@ Lee la última versión publicada de cada programa (las versiones de GitHub,
 y el Visual Studio Marketplace para la extensión Schematron Validator) y la escribe en los cuatro idiomas del sitio:
 
 - la línea de cada entrada (`<p class="project-role">vX.Y · …`) en
-  coding.md, es/programacion.md, la/programmata.md y me/engynes.md;
+  coding.md, es/programacion.md, la/programmata.md y me/engynes.md, y en
+  la página de música y audio (coding-audio.md, es/audio.md, la/musica.md,
+  me/glee.md);
 - el recuadro de datos de las páginas de detalle (coding/*.md y sus pares
   en es/, la/ y me/), con la fecha de la versión;
 - las menciones «(version X)», «(versión X)», «(editio X)», «(verſioun X)»
@@ -43,7 +45,11 @@ in tools/update_versions.json) and do nothing else."""
 ROOT = Path(__file__).resolve().parent.parent
 # Repos added to or removed from the check by hand (--add-repo, --remove-repo).
 REPO_LIST = ROOT / "tools" / "update_versions.json"
-LIST_PAGES = ["coding.md", "es/programacion.md", "la/programmata.md", "me/engynes.md"]
+# Las páginas con listas de programas: la de programación y la de música y
+# audio, en los cuatro idiomas. Las inglesas dan los nombres de los programas.
+LIST_PAGES = ["coding.md", "es/programacion.md", "la/programmata.md", "me/engynes.md",
+              "coding-audio.md", "es/audio.md", "la/musica.md", "me/glee.md"]
+EN_LIST_PAGES = ["coding.md", "coding-audio.md"]
 DETAIL_DIRS = {"en": "coding", "es": "es/programacion", "la": "la/programmata",
                "me": "me/engynes"}
 
@@ -359,11 +365,14 @@ def main() -> int:
     original = dict(files)
 
     # Todos los repositorios que nombran las páginas, con su nombre visible.
-    names = entry_names(files["coding.md"])
+    names = {}
+    for rel in EN_LIST_PAGES:
+        names.update(entry_names(files[rel]))
     marketplace_repo = None
-    for line in ROLE_LINE.finditer(files["coding.md"]):
-        if "marketplace.visualstudio.com" in line.group(0):
-            marketplace_repo = role_repo(line.group(0))
+    for rel in EN_LIST_PAGES:
+        for line in ROLE_LINE.finditer(files[rel]):
+            if "marketplace.visualstudio.com" in line.group(0):
+                marketplace_repo = role_repo(line.group(0))
     for ref, langs in details.items():
         text = files[str(langs["en"].relative_to(ROOT))] if "en" in langs else ""
         names.setdefault(ref, ref)
@@ -472,10 +481,11 @@ def main() -> int:
     for w in warnings:
         print("warning: " + w)
     # Las descripciones de las entradas tampoco se tocan: se recuerda revisarlas.
-    listed = {role_repo(m.group(0)) for m in ROLE_LINE.finditer(original["coding.md"])}
+    listed = {role_repo(m.group(0)) for rel in EN_LIST_PAGES
+              for m in ROLE_LINE.finditer(original[rel])}
     for r, c in changes.items():
         if r in listed:
-            print(f"check:   {c.name}: does its description on the Coding page still fit {c.new}?")
+            print(f"check:   {c.name}: does its description on the Coding or audio page still fit {c.new}?")
 
     changed = [rel for rel in files if files[rel] != original[rel]]
     if not changed:
