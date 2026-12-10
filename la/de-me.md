@@ -16,7 +16,7 @@ Coeditor quoque ſum [Programming Historian en español](https://programminghist
 
 Paginam meam in Academia [hic](https://uniandes.academia.edu/NicolasVaughan) inuenies.
 
-Lingue [Python](https://www.python.org/), qua opuſcula (programs) ſcribuntur, valde faueo, necnon [LaTeX](https://www.latex-project.org/), arti volumina componendi et lingue notandi.
-Opuſcula mea, ſcripta et inſtrumenta quibus vtor in pagina [Programmata](/la/programmata/) inueniuntur.
+Lingue [Python](https://www.python.org/), qua programmata ſcribuntur, valde faueo, necnon [LaTeX](https://www.latex-project.org/), arti volumina componendi et lingue notandi.
+Programmata mea, ſcripta et inſtrumenta quibus vtor in pagina [Programmata](/la/programmata/) inueniuntur.
 
-Vt vides, opuſcula apertis fontibus et ſcripta omnibus libere patentia defendo.
+Vt vides, programmata apertis fontibus et ſcripta omnibus libere patentia defendo.

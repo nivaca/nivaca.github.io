@@ -32,4 +32,4 @@ description: Editiones digitales et incepta humanitatum digitalium Nicolai Vaugh
   </li>
 </ul>
 
-De opere meo in opuſculis (programs) ſcribendis, inter que eſt <a href="{{ "/py-words/" | relative_url }}">py-words</a>, vide <a href="{{ "/la/programmata/" | relative_url }}">Programmata</a>.
+De opere meo in programmatis ſcribendis, inter que eſt <a href="{{ "/py-words/" | relative_url }}">py-words</a>, vide <a href="{{ "/la/programmata/" | relative_url }}">Programmata</a>.

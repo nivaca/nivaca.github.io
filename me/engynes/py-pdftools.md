@@ -7,7 +7,7 @@ permalink: /me/engynes/py-pdftools/
 description: py-pdftools, a craft by Nicolás Vaughan for to biwrite, hyde, leef-telle, leye and rede by OCR PDF writtes, wiþ his wiſes, his heſte-lyne, how to ſetten it vp, and his verſiouns.
 ---
 
-py-pdftools beteþ PDF writtes (documents). It biwriteþ (annotates) hem and hydeþ (redacts) þat which ſhal nat be red, ſhifteþ þe leef-names (page labels) of hir leues (pages), hir heed-lynes, foot-lynes and water-merkes and þe rewe of hir leues, leyeþ (imposes) hem for to be ſtamped (printed), redeþ þe writynge of hir liȝt-taken (scanned) leues, and ſhifteþ eek hir writynge and hir likneſſes (pictures) hemſelf. It haþ a wyndowe and an heſte-lyne (command line), boþe in Engliſſh and in Spaigniſſh, and it renneþ on Linux, Windows and macOS.
+py-pdftools beteþ PDF writtes. It biwriteþ hem and hydeþ þat which ſhal nat be red, ſhifteþ þe leef-names of hir leues, hir heed-lynes, foot-lynes and water-merkes and þe rewe of hir leues, leyeþ hem for to be ſtamped, redeþ þe writynge of hir liȝt-taken leues, and ſhifteþ eek hir writynge and hir likneſſes hemſelf. It haþ a wyndowe and an heſte-lyne, boþe in Engliſſh and in Spaigniſſh, and it renneþ on Linux, Windows and macOS.
 
 <div class="buttons">
   <a class="button button-primary" href="https://github.com/{{ site.github_username }}/py-pdftools/releases"><i class="fas fa-download" aria-hidden="true"></i> Bokes</a>
@@ -19,14 +19,14 @@ py-pdftools beteþ PDF writtes (documents). It biwriteþ (annotates) hem and hyd
   <dt>Craftes</dt><dd>a wyndowe (<code>py-pdftools-gui</code>) and an heſte-lyne (<code>py-pdftools</code>)</dd>
   <dt>Face</dt><dd>Engliſſh and Spaigniſſh</dd>
   <dt>Writen in</dt><dd>Python, wiþ PyMuPDF, pikepdf, reportlab and PySide6 (Qt)</dd>
-  <dt>Nedeþ</dt><dd>Python 3.14 or later (þe AppImage, þe Flatpak, þe pakkes and þe ſetteres vp ymaad for Windows and macOS bryngen wiþ hem al þat hem nedeþ); Ghostscript for PDF/A and PDF/X, tesseract for OCR, pyHanko for rekened tokenes (digital signatures)</dd>
+  <dt>Nedeþ</dt><dd>Python 3.14 or later (þe AppImage, þe Flatpak, þe pakkes and þe ſetteres vp ymaad for Windows and macOS bryngen wiþ hem al þat hem nedeþ); Ghostscript for PDF/A and PDF/X, tesseract for OCR, pyHanko for rekened tokenes</dd>
   <dt>Leue</dt><dd>GNU General Public License, verſioun 3 or later</dd>
   <dt>Welle-writ</dt><dd><a href="https://github.com/{{ site.github_username }}/py-pdftools">GitHub</a></dd>
 </dl>
 
 ## Whennes it cam
 
-py-pdftools ſprong of ſixe craftes (programs) þat I hadde writen er þis, ech for oon kynde of werk on PDF writtes. Þei hadden growen ſyde by ſyde, and muche þei hadden in commune: þe ouerſettynge (translation) of þe face (interface), þe ſettynges, þe turnynge into PDF/A and PDF/X, þe makynge of pakkes. Þe ſame writ, eek, wente ofte þurgh ſondry of hem: firſt biwriten, þanne hidde, þanne ȝeuen his leef-names, þanne leyd for to be ſtamped. And þerfore I broȝte hem togidre in Nouembre of .mmxxvi. Hir welle-writ (code) was eft-writen (copied) into py-pdftools, ſo þat it nedeþ nat þat þei be ſet vp; ech of hem dwelleþ as it was, wiþ his owene hoord (repository).
+py-pdftools ſprong of ſixe craftes þat I hadde writen er þis, ech for oon kynde of werk on PDF writtes. Þei hadden growen ſyde by ſyde, and muche þei hadden in commune: þe ouerſettynge of þe face, þe ſettynges, þe turnynge into PDF/A and PDF/X, þe makynge of pakkes. Þe ſame writ, eek, wente ofte þurgh ſondry of hem: firſt biwriten, þanne hidde, þanne ȝeuen his leef-names, þanne leyd for to be ſtamped. And þerfore I broȝte hem togidre in Nouembre of .mmxxvi. Hir welle-writ was eft-writen into py-pdftools, ſo þat it nedeþ nat þat þei be ſet vp; ech of hem dwelleþ as it was, wiþ his owene hoord.
 
 | Craft | What it bicam in py-pdftools |
 |---|---|
@@ -41,14 +41,14 @@ A ſeuenþe, [pdf2iso](https://github.com/{{ site.github_username }}/pdf2iso), c
 
 ## Þe wiſes
 
-A ſhelf at þe top of þe wyndowe (or Ctrl+1 to Ctrl+6) cheſeþ what þe wyndowe ſhal doon. Ech wiſe (mode) kepeþ his owene leyynge of ſhelues of toles (toolbars) and of bordes (panels), eek þe nexte tyme þat þe craft is opened, and þere is oon tale for hem alle: Undo gooþ bak þurgh al þat was doon to þe writ, in what wiſe ſo it be.
+A ſhelf at þe top of þe wyndowe (or Ctrl+1 to Ctrl+6) cheſeþ what þe wyndowe ſhal doon. Ech wiſe kepeþ his owene leyynge of ſhelues of toles and of bordes, eek þe nexte tyme þat þe craft is opened, and þere is oon tale for hem alle: Undo gooþ bak þurgh al þat was doon to þe writ, in what wiſe ſo it be.
 
 - **Reden** (Read): þe leues and hir litel likneſſes, wiþ þe toles for to fynde, to goon þurgh þe leues and to make hem gretter or laſſe.
-- **OCR**: tesseract redeþ þe writynge of þe liȝt-taken leues, and it is writen into þe writ, vnſeyn, vnder þe likneſſes of þe leues, ſo þat it may be founden, eft-writen and merked. Þe wordes of whiche tesseract was nat ſiker ben ſhewed biſyde hir likneſſes, for to be beted firſt. Leues liȝt-taken on ſyde or vp ſo doun may be turned, and þe ſikerer ſpeche-ſhapes (language models) of tesseract ben drawen doun from þe craft.
+- **OCR**: tesseract redeþ þe writynge of þe liȝt-taken leues, and it is writen into þe writ, vnſeyn, vnder þe likneſſes of þe leues, ſo þat it may be founden, eft-writen and merked. Þe wordes of whiche tesseract was nat ſiker ben ſhewed biſyde hir likneſſes, for to be beted firſt. Leues liȝt-taken on ſyde or vp ſo doun may be turned, and þe ſikerer ſpeche-ſhapes of tesseract ben drawen doun from þe craft.
 - **Hyden** (Redact): boxes ouer þat which ſhal be doon awey, drawen by honde, leyd ouer writynge, or founden by a ſekynge, wiþ tokenes of hydynge. Þei ben kept as þe owene hydynge-merkes of þe PDF, and no þing is doon awey til Apply redactions do awey þat which is vnder hem, in þe writ þat is open, after oo axynge; þe ende is fonded for any writynge ȝit redable vnder a box, and Undo bryngeþ al aȝeyn til þe writ be kept. Find covered text ſekeþ writynge þat ſemeþ oonly hidde, and is ȝit in þe writ vnder a blak box or a likneſſe.
-- **Biwriten** (Annotate): liȝtynges (highlights), notes, boxes of writynge, ſhapes, drawynges, lynkes and ſtampes (þe wonted ones, and a mannes owene ſtampes, ymaad of a likneſſe or of a leef), writen as wonted PDF biwritynges (annotations), wiþ a bord þat telleþ hem, ſekeþ, ſifteþ and ſetteþ hem in rewe.
+- **Biwriten** (Annotate): liȝtynges, notes, boxes of writynge, ſhapes, drawynges, lynkes and ſtampes (þe wonted ones, and a mannes owene ſtampes, ymaad of a likneſſe or of a leef), writen as wonted PDF biwritynges, wiþ a bord þat telleþ hem, ſekeþ, ſifteþ and ſetteþ hem in rewe.
 - **Leef-tellen** (Foliate): leef-names (Romayn tales, folios, fore-ſettynges), heed-lynes and foot-lynes wiþ Bates tales, water-merkes, þe ſiȝte whan þe writ is opened, and þe rewe of þe leues, alle ſhewed as ſoone as þei ben maad.
-- **Leyen** (Impose): litel bokes, many leues on oo ſyde of þe ſheete (n-up), oon leef ofte ſet aȝeyn (step and repeat), bledes and keruynge-merkes, rewes and ſhrynes þat ben waited (hot folders), yſeyn er þei be kept or doon.
+- **Leyen** (Impose): litel bokes, many leues on oo ſyde of þe ſheete, oon leef ofte ſet aȝeyn, bledes and keruynge-merkes, rewes and ſhrynes þat ben waited, yſeyn er þei be kept or doon.
 
 <figure class="screenshot">
   <img src="{{ "/images/py-pdftools/annotate_en.webp" | relative_url }}" alt="py-pdftools in þe wiſe Biwriten" loading="lazy">
@@ -74,23 +74,23 @@ A ſhelf at þe top of þe wyndowe (or Ctrl+1 to Ctrl+6) cheſeþ what þe wyndo
 
 py-pdftools dooþ eek muche þat noon of þe elder craftes dide:
 
-- it filleþ fille-leues (forms), wiþ hir tales and hir dayes fonded and hir tales rekened wiþouten JavaScript, and ſendeþ out and bryngeþ in hir wordes (JSON, CSV, XFDF, FDF);
+- it filleþ fille-leues, wiþ hir tales and hir dayes fonded and hir tales rekened wiþouten JavaScript, and ſendeþ out and bryngeþ in hir wordes (JSON, CSV, XFDF, FDF);
 - it tokneþ writtes wiþ a digital ID, ſeyn or nat, and fondeþ hir tokenes: wheþer ech be hool and trewe, who tokned, and what was ſhifted after it;
-- it ſheldeþ writtes wiþ derne wordes (passwords), loked in derne rune by AES-256;
-- it beteþ bok-merkes (bookmarks) and lynkes, and telleþ, openeþ and ekeþ writtes ybounde inne;
+- it ſheldeþ writtes wiþ derne wordes, loked in derne rune by AES-256;
+- it beteþ bok-merkes and lynkes, and telleþ, openeþ and ekeþ writtes ybounde inne;
 - it ioyneþ writtes, or ſom of hir leues, makeþ PDFs of likneſſes, cleueþ writtes (after euery ſo many leues, at hir bok-merkes, or by hir mikelneſſe), and ſetteþ leues in rewe in a net of grete litel likneſſes;
 - it ſendeþ out leues as likneſſes, þe likneſſes of þe writ, or his writynge (Markdown, HTML or pleyn writynge), and makeþ laſſe eft-writtes, or eft-writtes as an oþer verſioun of PDF;
-- it ſhifteþ þe leef itſelf: his writynge, likneſſes and drawynges may be moeued, maad gretter or laſſe, hewed newe, doon awey or ſwapped for oþere, and Edit text writeþ wordes newe in þe owene ſtaf-ſhap (font), mikelneſſe and hewe of þe writynge;
+- it ſhifteþ þe leef itſelf: his writynge, likneſſes and drawynges may be moeued, maad gretter or laſſe, hewed newe, doon awey or ſwapped for oþere, and Edit text writeþ wordes newe in þe owene ſtaf-ſhap, mikelneſſe and hewe of þe writynge;
 - it meteþ two PDFs leef by leef, and renneþ þe ſame ſteppes (OCR, an heed-lyne, a water-merk, a laſſe mikelneſſe, PDF/A) on many writtes at ones;
-- it fyndeþ þe leues where ech word of a rewe ſheweþ, by hir leef-names, as lynes redy for þe fynder-tale (index) of a book.
+- it fyndeþ þe leues where ech word of a rewe ſheweþ, by hir leef-names, as lynes redy for þe fynder-tale of a book.
 
-Þe wyndowe openeþ writtes in flappes (tabs), may ſhewe two ſyde by ſyde, and haþ a ſwift ſekynge þat fyndeþ at euery lettre þat is writen. It may abyde, rennynge bihynde, wiþ a token (icon) in þe tray, ſo þat writtes openen anon.
+Þe wyndowe openeþ writtes in flappes, may ſhewe two ſyde by ſyde, and haþ a ſwift ſekynge þat fyndeþ at euery lettre þat is writen. It may abyde, rennynge bihynde, wiþ a token in þe tray, ſo þat writtes openen anon.
 
-Siþ þe verſioun 1.43.0, File &gt; Open online PDF draweþ doun a PDF from his webbe-ſtede (web address) and openeþ it, after a ſekynge by ClamAV ȝif Settings &gt; Documents axe it. An eekynge (extension) of Firefox, “Open in py-pdftools”, ekeþ *Open link in py-pdftools* to þe cheſynge-rewe (menu) of lynkes, and a knop (button) þat openeþ þe PDF ſhewed in þe flappe. Þe eekynge ȝeueþ þe webbe-ſtede of þe PDF to py-pdftools, whos wyndowe draweþ it doun; oonly whan þe webbe-ſtede ȝeueþ nat þe PDF wiþouten þe webbe-redere (browser) (a leef where men moten entren by hir name) draweþ Firefox it doun, wiþ þe cookies of þe webbe-ſtede, and takeþ it to a litel brigge ſet vp wiþ þe craft, which openeþ it in þe wyndowe. A ſettynge of þe eekynge, *Open every PDF in py-pdftools*, openeþ þere euery PDF þat a flappe ſholde ſhewe, ſaue þo of þe webbe-ſtedes writen on his leef of cheſynges (oon by lyne, wiþ `*` for any deel of a name, as `*annas*`), whiche Firefox ſheweþ. Þe eekynge comeþ wiþ euery forþ-ſendynge (release), ytokned (signed) by Mozilla; it werkeþ wiþ Firefox from þe pakkes of þe deel (distribution) or from Mozilla, nat wiþ þe Snap ne þe Flatpak, whiche mowe nat bigynne craftes wiþoute hir box.
+Siþ þe verſioun 1.43.0, File &gt; Open online PDF draweþ doun a PDF from his webbe-ſtede and openeþ it, after a ſekynge by ClamAV ȝif Settings &gt; Documents axe it. An eekynge of Firefox, “Open in py-pdftools”, ekeþ *Open link in py-pdftools* to þe cheſynge-rewe of lynkes, and a knop þat openeþ þe PDF ſhewed in þe flappe. Þe eekynge ȝeueþ þe webbe-ſtede of þe PDF to py-pdftools, whos wyndowe draweþ it doun; oonly whan þe webbe-ſtede ȝeueþ nat þe PDF wiþouten þe webbe-redere (a leef where men moten entren by hir name) draweþ Firefox it doun, wiþ þe cookies of þe webbe-ſtede, and takeþ it to a litel brigge ſet vp wiþ þe craft, which openeþ it in þe wyndowe. A ſettynge of þe eekynge, *Open every PDF in py-pdftools*, openeþ þere euery PDF þat a flappe ſholde ſhewe, ſaue þo of þe webbe-ſtedes writen on his leef of cheſynges (oon by lyne, wiþ `*` for any deel of a name, as `*annas*`), whiche Firefox ſheweþ. Þe eekynge comeþ wiþ euery forþ-ſendynge, ytokned by Mozilla; it werkeþ wiþ Firefox from þe pakkes of þe deel or from Mozilla, nat wiþ þe Snap ne þe Flatpak, whiche mowe nat bigynne craftes wiþoute hir box.
 
 ## Þe heſte-lyne
 
-Þe heſtes (commands) comen in flokkes, and `py-pdftools COMMAND -h` vnfoldeþ ech of hem:
+Þe heſtes comen in flokkes, and `py-pdftools COMMAND -h` vnfoldeþ ech of hem:
 
 <pre><code>py-pdftools labels set book.pdf 1:r 9:D -i      # i, ii ... from page 1; 1, 2 ... from page 9
 py-pdftools header-footer book.pdf --footer-center 'Page $pagelabel' -i
@@ -103,27 +103,27 @@ py-pdftools combine a.pdf b.pdf:2-5 -o all.pdf
 py-pdftools export text book.pdf
 </code></pre>
 
-`py-pdftools pdf2iso` is þe owene heſte-lyne of pdf2iso, and `py-pdftools completion bash|fish|zsh` writeþ out a fulfillynge writ (completion script) for þe ſhelle.
+`py-pdftools pdf2iso` is þe owene heſte-lyne of pdf2iso, and `py-pdftools completion bash|fish|zsh` writeþ out a fulfillynge writ for þe ſhelle.
 
 ## How to ſetten it vp
 
-Euery forþ-ſendynge is on [GitHub](https://github.com/{{ site.github_username }}/py-pdftools/releases). Euery writ and euery tagge is ytokned wiþ þe ſame keye, and ech forþ-ſendynge haþ þe tale-tokenes (checksums) of his writtes.
+Euery forþ-ſendynge is on [GitHub](https://github.com/{{ site.github_username }}/py-pdftools/releases). Euery writ and euery tagge is ytokned wiþ þe ſame keye, and ech forþ-ſendynge haþ þe tale-tokenes of his writtes.
 
-| Ground (system) | How |
+| Ground | How |
 |---|---|
 | Windows, macOS | a ſettere vp ymaad on þat ground from þe welle-writ, wiþ `tools/bundle-installer.py` (þe README ſeiþ how) |
 | Fedora 45 and later | `sudo dnf copr enable nivaca/py-pdftools`, þanne `sudo dnf install py-pdftools` |
 | Debian 12, Ubuntu 22.04 and later | þe `.deb` of a forþ-ſendynge, or myn APT hoord, ytokned, [github.com/nivaca/apt](https://github.com/{{ site.github_username }}/apt) |
-| Any Linux | þe AppImage, which bryngeþ wiþ it his owene Python, Qt and bok-hoordes (libraries) |
-| Any Linux | þe Flatpak, oon writ on þe Freedesktop rennynge-ground (runtime), which Flatpak feccheþ from Flathub: `flatpak install --user py-pdftools-VERSION-x86_64.flatpak`, þanne `flatpak run io.github.nivaca.py-pdftools` (in his box it may nat reche LaTeX, Tesseract, Ghostscript and oþere craftes ſet vp wiþoute it) |
+| Any Linux | þe AppImage, which bryngeþ wiþ it his owene Python, Qt and bok-hoordes |
+| Any Linux | þe Flatpak, oon writ on þe Freedesktop rennynge-ground, which Flatpak feccheþ from Flathub: `flatpak install --user py-pdftools-VERSION-x86_64.flatpak`, þanne `flatpak run io.github.nivaca.py-pdftools` (in his box it may nat reche LaTeX, Tesseract, Ghostscript and oþere craftes ſet vp wiþoute it) |
 | Linux, macOS, Windows | þe writtes for to ſetten it vp in þe welle-writ (`install/install.sh`, `install\install.bat`), wiþ Python 3.14 or later |
 | From þe welle-writ | `uv run py-pdftools-gui`, wiþ [uv](https://docs.astral.sh/uv/) |
 
 ## Writtes þerof
 
-- Þe book of þe brukere (user manual), in PDF, wiþ likneſſes of þe wyndowe and of his axynge-wyndowes (dialogs): [Engliſſh](https://github.com/{{ site.github_username }}/py-pdftools/blob/main/docs/MANUAL_en.pdf), [Spaigniſſh](https://github.com/{{ site.github_username }}/py-pdftools/blob/main/docs/MANUAL_es.pdf).
+- Þe book of þe brukere, in PDF, wiþ likneſſes of þe wyndowe and of his axynge-wyndowes: [Engliſſh](https://github.com/{{ site.github_username }}/py-pdftools/blob/main/docs/MANUAL_en.pdf), [Spaigniſſh](https://github.com/{{ site.github_username }}/py-pdftools/blob/main/docs/MANUAL_es.pdf).
 - Þe README: [Engliſſh](https://github.com/{{ site.github_username }}/py-pdftools/blob/main/README.md), [Spaigniſſh](https://github.com/{{ site.github_username }}/py-pdftools/blob/main/README_es.md).
-- [How py-pdftools was maad](https://github.com/{{ site.github_username }}/py-pdftools/blob/main/docs/DESCRIPTION.md), and þe [tale of ſhiftes](https://github.com/{{ site.github_username }}/py-pdftools/blob/main/CHANGELOG.md) (changelog).
+- [How py-pdftools was maad](https://github.com/{{ site.github_username }}/py-pdftools/blob/main/docs/DESCRIPTION.md), and þe [tale of ſhiftes](https://github.com/{{ site.github_username }}/py-pdftools/blob/main/CHANGELOG.md).
 
 ## Verſiouns
 
@@ -141,12 +141,12 @@ py-pdftools is yong: his firſte verſioun cam forþ þe .xviiii. day of Nouembr
   <li><span class="when">1.14.0<br>.xxiiii. Nou.</span><span>Toknynge by rekened token, in þre pleyn ſteppes, wiþ a digital ID maad in þe axynge-wyndowe ȝif þere be noon.</span></li>
   <li><span class="when">1.15.0<br>.xxiiii. Nou.</span><span>Euery ſekynge as ſwift as þe ſekynge as ȝe writen: ech leef red ones, into oon fynder-tale of þe writ.</span></li>
   <li><span class="when">1.16.0<br>.xxv. Nou.</span><span>Setteres vp for Windows and macOS þat neden noon oþer þing; þe cheſynge-rewe Annotate in ſmale rewes; a token for biwritynges; biwritynges redable on grete liȝt-taken leues.</span></li>
-  <li><span class="when">1.17.0–1.19.0<br>.xxv. Nou.</span><span>Eft-writtes wiþ þe leues as likneſſes; Close document (Ctrl+W) cloſeþ þe writ, nat þe craft; laſſe eft-writtes þat kepen euery hewe; redynge aloud wiþ þe ſteuene of þe ground; foure mo hewynges (colour themes), and a cheſynge of tokenes.</span></li>
-  <li><span class="when">1.20.0–1.22.1<br>.xxvi.–.xxvii. Nou.</span><span>Þe biwritynges kept, ȝif a man wol, in a writ of hir owene biſyde þe PDF, which þanne dwelleþ riȝt as it was; þe notes of Skim broȝt in; biwritynges þrongen flat into þe leef, wiþ hir notes in þe rym (margin); leues eft-writen or moeued to a newe PDF; leues drawen and ſhewed aȝeyn ſwifter.</span></li>
-  <li><span class="when">1.23.0–1.25.0<br>.xxvii.–.xxviii. Nou.</span><span>Wiþ Pandoc, þe biwritynges and þe writynge of þe leues ſent out as Word, ODT, EPUB, HTML or LaTeX, and newe PDFs maad from ſwiche writtes; biwritynges ſent out for Skim; þe leues drawen by MuPDF, PDFium or Poppler; eft-writtes ſtreiȝt-leyd (linearized) for þe webbe.</span></li>
+  <li><span class="when">1.17.0–1.19.0<br>.xxv. Nou.</span><span>Eft-writtes wiþ þe leues as likneſſes; Close document (Ctrl+W) cloſeþ þe writ, nat þe craft; laſſe eft-writtes þat kepen euery hewe; redynge aloud wiþ þe ſteuene of þe ground; foure mo hewynges, and a cheſynge of tokenes.</span></li>
+  <li><span class="when">1.20.0–1.22.1<br>.xxvi.–.xxvii. Nou.</span><span>Þe biwritynges kept, ȝif a man wol, in a writ of hir owene biſyde þe PDF, which þanne dwelleþ riȝt as it was; þe notes of Skim broȝt in; biwritynges þrongen flat into þe leef, wiþ hir notes in þe rym; leues eft-writen or moeued to a newe PDF; leues drawen and ſhewed aȝeyn ſwifter.</span></li>
+  <li><span class="when">1.23.0–1.25.0<br>.xxvii.–.xxviii. Nou.</span><span>Wiþ Pandoc, þe biwritynges and þe writynge of þe leues ſent out as Word, ODT, EPUB, HTML or LaTeX, and newe PDFs maad from ſwiche writtes; biwritynges ſent out for Skim; þe leues drawen by MuPDF, PDFium or Poppler; eft-writtes ſtreiȝt-leyd for þe webbe.</span></li>
   <li><span class="when">1.26.0–1.27.1<br>.xxviii.–.xxviiii. Nou.</span><span>Newe weyes þurgh a writ by þe keyborde (a token of þe ſtede, cleuynge in halues, lynkes by hir lettres); þe writynge ychoſen ſouȝt on þe webbe; þe tole Picture of an area; leues kut in þe writ, and an oþer PDF leyd ouer or vnder hem; a ſhelf for redynge; EPUB, MOBI, FB2, CBZ and XPS opened as PDFs; a leef of helpe for euery leef of Settings.</span></li>
-  <li><span class="when">1.28.0, 1.28.1<br>.xxviiii. Nou.</span><span>Tables ſent out as Markdown or CSV; OCR wiþ a mannes owene wordes, and wiþ leues maad ſtreiȝt and clenſed firſt; wordes myſwriten vnderlyned in notes; SyncTeX wiþ LaTeX; liȝt-takynges of writynge in blak and whit, fyue or ten tymes laſſe; a fondynge of eþe redynge for alle (accessibility); þe owene writynge, likneſſes and drawynges of þe leef moeued and ſhifted; axynges aboute þe writynge ychoſen put to a ſpeche-ſhape on a mannes owene rekenere; PDFs from a liȝt-takere (scanner).</span></li>
-  <li><span class="when">1.29.0, 1.29.1<br>.xxviiii. Nou.</span><span>File &gt; Revert; þre, foure or ſixe leues ſyde by ſyde; a LaTeX rekenynge-ſhap (formula) as a ſtampe; þe writynge of a leef red by ſtrakes (columns); Read aloud doon awey; þe ſetteres vp vſen Python 3.14 whan it is þere.</span></li>
+  <li><span class="when">1.28.0, 1.28.1<br>.xxviiii. Nou.</span><span>Tables ſent out as Markdown or CSV; OCR wiþ a mannes owene wordes, and wiþ leues maad ſtreiȝt and clenſed firſt; wordes myſwriten vnderlyned in notes; SyncTeX wiþ LaTeX; liȝt-takynges of writynge in blak and whit, fyue or ten tymes laſſe; a fondynge of eþe redynge for alle; þe owene writynge, likneſſes and drawynges of þe leef moeued and ſhifted; axynges aboute þe writynge ychoſen put to a ſpeche-ſhape on a mannes owene rekenere; PDFs from a liȝt-takere.</span></li>
+  <li><span class="when">1.29.0, 1.29.1<br>.xxviiii. Nou.</span><span>File &gt; Revert; þre, foure or ſixe leues ſyde by ſyde; a LaTeX rekenynge-ſhap as a ſtampe; þe writynge of a leef red by ſtrakes; Read aloud doon awey; þe ſetteres vp vſen Python 3.14 whan it is þere.</span></li>
   <li><span class="when">1.30.0, 1.31.0<br>.xxviiii. Nou.</span><span>OCR writynge in Grek, Cyrillik, Ebrew or Arabik kept, no lenger ſaued as prikkes; þe left bord cloſed by drawynge his egge; ſwifter wiþ þouſandes of biwritynges and in metynge; þe bok-merkes kept as a writ of writynge and red bak from oon; liȝt-takynges wiþ a pore OCR of biforn red aȝeyn; a mannes owene notes ſet on a leef wiþ þe riȝt knop of þe mous; a leef of what is wiþinne, maad from þe bok-merkes; Help &gt; What's new.</span></li>
   <li><span class="when">1.32.0–1.34.0<br>.xxviiii.–.xxx. Nou.</span><span>Þe wordes told; þe likneſſes and hir ſharpneſſe; an eft-writ wiþ þe feeldes of his fille-leef loked or vnloked, or wiþouten his tokenes; File &gt; This file (þe nexte or þe raþer PDF of þe ſhryne, newe nempnynge, caſtynge awey); leues from riȝt to left; þe keyes of euery heſte in Settings &gt; Shortcuts; LaTeX, Pandoc and þe oþere craftes founden whan it is bigonne from þe cheſynge-rewe of þe deſke, and ſet in Settings &gt; Programs; ſondry writtes opened at ones, in flappes; two fyngres nyped for enlargynge; Undo ſeiþ what it takeþ bak, and a warnynge vndooþ what was doon awey; þe book of þe brukere wiþinne þe craft (Shift+F1).</span></li>
   <li><span class="when">1.35.0, 1.36.0<br>.xxx. Nou.</span><span>Þe axynge-wyndowes of eft-writtes and of ſendynges out han in mynde hir cheſynge; a ſhelf of toles Colour and width in Annotate; View &gt; Full screen for reading (Ctrl+F11), wiþ þe toles at honde; enlargynge in þe ful ſhewe-glas of F11.</span></li>

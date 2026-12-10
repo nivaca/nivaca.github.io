@@ -2,7 +2,7 @@
   title: "nivaca-leuven"
   details: an Emacs colour theme based on Fabrice Niessen's Leuven, but a bit darker
   details_es: un tema de colores para Emacs basado en Leuven, de Fabrice Niessen, pero algo más oscuro
-  details_la: exemplar colorum (theme) pro Emacs, ex Leuven Fabricii Niessen ſumptum, ſed paulo obſcurius
+  details_la: exemplar colorum pro Emacs, ex Leuven Fabricii Niessen ſumptum, ſed paulo obſcurius
   details_me: a þeme of hewes for Emacs, maad after Leuven of Fabrice Niessen, but ſomdel derker
   url: https://github.com/nivaca/nivaca-leuven
 
@@ -10,7 +10,7 @@
   title: "nv-theme-color-adjustments"
   details: an Emacs package that lightens or darkens the current theme at runtime, without touching the theme file or Custom settings
   details_es: un paquete de Emacs que aclara u oscurece el tema activo sobre la marcha, sin tocar el archivo del tema ni la configuración de Custom
-  details_la: faſciculus pro Emacs qui exemplar colorum (theme) preſens, dum Emacs currit, clarius vel obſcurius reddit, nec volumen (file) exemplaris nec optiones Custom tangens
+  details_la: faſciculus pro Emacs qui exemplar colorum preſens, dum Emacs currit, clarius vel obſcurius reddit, nec volumen exemplaris nec optiones Custom tangens
   details_me: a pakke of Emacs þat makeþ þe þeme in vſe liȝter or derker whil it renneþ, wiþouten touchynge þe writ of þe þeme or þe ſettynges of Custom
   url: https://github.com/nivaca/nv-theme-color-adjustments
 
@@ -18,7 +18,7 @@
   title: "Prot's Emacs themes for Oxygen XML"
   details: a Python script that converts Protesilaos Stavrou's Emacs themes (the Modus, Ef and Doric families) into colour themes for Oxygen XML Editor
   details_es: un script de Python que convierte los temas de Emacs de Protesilaos Stavrou (las familias Modus, Ef y Doric) en temas de colores para Oxygen XML Editor
-  details_la: ſcriptum lingua Python quod exemplaria colorum (themes) Emacs Proteſilai Stavrou (familias Modus, Ef et Doric) in exemplaria colorum pro Oxygen XML Editor conuertit
+  details_la: ſcriptum lingua Python quod exemplaria colorum Emacs Proteſilai Stavrou (familias Modus, Ef et Doric) in exemplaria colorum pro Oxygen XML Editor conuertit
   details_me: a ſcript in Python þat turneþ þe þemes of Emacs of Protesilaos Stavrou (þe kynnes Modus, Ef and Doric) into þemes of hewes for Oxygen XML Editor
   url: https://github.com/nivaca/prot-emacs-themes-to-oxygen-xml
 
@@ -26,7 +26,7 @@
   title: "Leuven Beamer theme"
   details: a LaTeX Beamer theme loosely inspired by Fabrice Niessen's Leuven Emacs theme
   details_es: un tema para LaTeX Beamer inspirado libremente en Leuven, el tema de Emacs de Fabrice Niessen
-  details_la: exemplar (theme) pro LaTeX Beamer, libere ad imitationem Leuven, exemplaris Emacs Fabricii Niessen, factum
+  details_la: exemplar pro LaTeX Beamer, libere ad imitationem Leuven, exemplaris Emacs Fabricii Niessen, factum
   details_me: a þeme for LaTeX Beamer, freely maad after Leuven, þe þeme of Emacs of Fabrice Niessen
   url: https://github.com/nivaca/leuventhemeLeuven
 
@@ -34,7 +34,7 @@
   title: "Oxygen XML colour themes"
   details: colour themes for Oxygen XML Editor, including versions of the Modus, Ef, Doric and Dracula themes
   details_es: temas de colores para Oxygen XML Editor, entre ellos versiones de los temas Modus, Ef, Doric y Dracula
-  details_la: exemplaria colorum (themes) pro Oxygen XML Editor, inter que ſunt verſiones exemplarium Modus, Ef, Doric et Dracula
+  details_la: exemplaria colorum pro Oxygen XML Editor, inter que ſunt verſiones exemplarium Modus, Ef, Doric et Dracula
   details_me: þemes of hewes for Oxygen XML Editor, among whiche ben ſhapes of þe þemes Modus, Ef, Doric and Dracula
   url: https://github.com/nivaca/oxygenxml_color_themes
 
@@ -50,7 +50,7 @@
   title: "Ulauncher Baloo Search"
   details: a Ulauncher extension that finds files and folders with KDE's Baloo search (baloosearch6)
   details_es: una extensión de Ulauncher que busca archivos y carpetas con Baloo, el buscador de KDE (baloosearch6)
-  details_la: additamentum (extension) pro Ulauncher quod volumina et capſas (files and folders) per Baloo, inſtrumentum inquirendi KDE (baloosearch6), inuenit
+  details_la: additamentum pro Ulauncher quod volumina et capſas per Baloo, inſtrumentum inquirendi KDE (baloosearch6), inuenit
   details_me: an eekynge for Ulauncher þat fyndeþ writtes and ſhrynes by Baloo, þe ſekere of KDE (baloosearch6)
   url: https://github.com/nivaca/ulauncher-baloosearch
   note: "Adapted from [ulauncher-fzf](https://github.com/hillaryychan/ulauncher-fzf)."
@@ -62,7 +62,7 @@
   title: "witrels"
   details: software to establish witness relations in TEI-XML documents created according to the SCTA standard
   details_es: un programa que establece las relaciones entre testimonios en documentos TEI-XML hechos según el estándar de SCTA
-  details_la: opuſculum (software) quod relationes inter teſtes in voluminibus TEI-XML ſecundum normam SCTA confectis ſtatuit
+  details_la: programma quod relationes inter teſtes in voluminibus TEI-XML ſecundum normam SCTA confectis ſtatuit
   details_me: a craft þat ſetteþ þe bondes bitwixe þe witneſſes in TEI-XML writtes maad after þe lawe of SCTA
   url: https://github.com/nivaca/witrels
 
@@ -90,7 +90,7 @@
   title: "cleantex"
   details: a script to remove unwanted whitespace from LaTeX files produced from TEI
   details_es: un script que quita los espacios sobrantes de los archivos LaTeX generados a partir de TEI
-  details_la: ſcriptum quod ſpatia ſuperflua ex voluminibus (files) LaTeX ex TEI genitis tollit
+  details_la: ſcriptum quod ſpatia ſuperflua ex voluminibus LaTeX ex TEI genitis tollit
   details_me: a ſcript þat takeþ awey ouer-many ſpaces from LaTeX writtes maad out of TEI
   url: https://github.com/nivaca/cleantex
 
@@ -114,6 +114,6 @@
   title: "pythonxml"
   details: a script for collating differences in TEI files
   details_es: un script que coteja las diferencias entre archivos TEI
-  details_la: ſcriptum quo volumina (files) TEI inter ſe conferuntur eorumque differentie notantur
+  details_la: ſcriptum quo volumina TEI inter ſe conferuntur eorumque differentie notantur
   details_me: a ſcript þat ſheweþ þe vnlikneſſes bitwixe TEI writtes
   url: https://github.com/nivaca/pythonxml
