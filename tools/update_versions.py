@@ -176,7 +176,12 @@ def fetch_latest(repo: str, owner_gh: str) -> Latest:
     # La lista puede tardar en mostrar una versión recién publicada; «latest» no.
     if latest_rel := gh_json(f"repos/{owner_gh}/{repo}/releases/latest"):
         gh_rel = [latest_rel] + gh_rel
+    # «latest» suele estar también en la lista: cada release cuenta una vez.
+    seen: set[str] = set()
     for r in gh_rel:
+        if r["tag_name"] in seen:
+            continue
+        seen.add(r["tag_name"])
         if not r["draft"] and not r["prerelease"] and (v := clean_tag(r["tag_name"])):
             releases.append((vtuple(v), v, to_date(r["published_at"]), "GitHub"))
 
@@ -185,13 +190,9 @@ def fetch_latest(repo: str, owner_gh: str) -> Latest:
             tags.append((vtuple(v), v, "GitHub tag"))
 
     if releases:
+        # La versión más alta; desde 2026-12-01 solo hay releases en GitHub.
         best = max(releases, key=lambda r: r[0])
-        res.version, res.released = best[1], best[2]
-        hosts = [r[3] for r in releases if r[0] == best[0]]
-        res.source = " and ".join(hosts)
-        # Si la misma versión está en los dos, vale la fecha más temprana.
-        dates = [r[2] for r in releases if r[0] == best[0] and r[2]]
-        res.released = min(dates) if dates else None
+        res.version, res.released, res.source = best[1], best[2], best[3]
         if tags and max(tags)[0] > best[0]:
             res.notes.append(f"a newer tag exists without a release: {max(tags)[1]}")
     elif tags:
