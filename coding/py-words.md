@@ -16,7 +16,7 @@ py-words analyses inflected Latin words, and whole lines of Latin, into their fo
 </div>
 
 <dl class="facts">
-  <dt>Version</dt><dd>3.41 (4 December 2026)</dd>
+  <dt>Version</dt><dd>3.42 (10 December 2026)</dd>
   <dt>Programs</dt><dd>a window, the command line, the terminal in full screen, a web page; also in KRunner and on Android</dd>
   <dt>Dictionary</dt><dd>93,373 entries, with meanings in English and in Spanish</dd>
   <dt>Interface</dt><dd>English, Spanish and Medieval Latin</dd>
@@ -86,7 +86,7 @@ All of them share the same dictionary, the same settings and the same history of
 
 ### On Android
 
-[py-words for Android](https://github.com/{{ site.github_username }}/py-words-android) (version 2.17) carries py-words itself, with its data and a Python 3.13 to run it, so it works on the phone without the Internet. A menu changes the source to the online site, and back; both show the same page, and changing the source keeps the search on the screen. The first time, the dictionary takes a few seconds to load on the phone, and less afterwards. A word or a line of Latin can be looked up from any app, by selecting it and choosing *Look up in py-words*, or by sharing the text with the app. The app is written in Kotlin, with Chaquopy to run Python, and needs Android 10 or later on a 64-bit ARM device. It can be installed from its [releases on GitHub](https://github.com/{{ site.github_username }}/py-words-android/releases), with [Obtainium](https://github.com/ImranR98/Obtainium), or from my own F-Droid repository, [nivaca.codeberg.page/fdroid](https://nivaca.codeberg.page/fdroid/); all three use the same signed APK, so any one of them updates the others.
+[py-words for Android](https://github.com/{{ site.github_username }}/py-words-android) (version 2.18) carries py-words itself, with its data and a Python 3.13 to run it, so it works on the phone without the Internet. A menu changes the source to the online site, and back; both show the same page, and changing the source keeps the search on the screen. The first time, the dictionary takes a few seconds to load on the phone, and less afterwards. A word or a line of Latin can be looked up from any app, by selecting it and choosing *Look up in py-words*, or by sharing the text with the app. The app is written in Kotlin, with Chaquopy to run Python, and needs Android 10 or later on a 64-bit ARM device. It can be installed from its [releases on GitHub](https://github.com/{{ site.github_username }}/py-words-android/releases), with [Obtainium](https://github.com/ImranR98/Obtainium), or from my own F-Droid repository, [nivaca.codeberg.page/fdroid](https://nivaca.codeberg.page/fdroid/); all three use the same signed APK, so any one of them updates the others.
 
 <figure class="screenshot phone">
   <img src="{{ "/images/py-words/android.webp" | relative_url }}" alt="py-words for Android, with the analysis of arma and the DMLBS entry from Logeion" loading="lazy">
@@ -154,4 +154,5 @@ The main steps, from the first version to the present one. The [changelog](https
   <li><span class="when">3.36<br>2 Dec.</span><span>Releases on GitHub only; no more installers for Windows and macOS in them (they are built from the source).</span></li>
   <li><span class="when">3.37–3.40<br>2–3 Dec.</span><span>The window and the editor made with Qt (PySide6), with the older ones in Tk kept as a reserve and as a choice in the settings; a project of uv; the cookie banner of the public page shown again; a Flatpak again.</span></li>
   <li><span class="when">3.41<br>4 Dec.</span><span>The Flatpak's ID, now <code>io.github.nivaca.py-words</code>, as Flathub asks.</span></li>
+  <li><span class="when">3.42<br>10 Dec.</span><span>Logeion's entries easier to read: the DMLBS keeps its line breaks, each sense apart with its quotations below it, and each article of Du Cange is a paragraph of its own.</span></li>
 </ul>

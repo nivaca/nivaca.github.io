@@ -16,7 +16,7 @@ py-words analiza palabras latinas flexionadas, y líneas enteras de latín, en s
 </div>
 
 <dl class="facts">
-  <dt>Versión</dt><dd>3.41 (4 de diciembre de 2026)</dd>
+  <dt>Versión</dt><dd>3.42 (10 de diciembre de 2026)</dd>
   <dt>Programas</dt><dd>una ventana, la línea de comandos, la terminal a pantalla completa y una página web; también en KRunner y en Android</dd>
   <dt>Diccionario</dt><dd>93&nbsp;373 entradas, con significados en inglés y en español</dd>
   <dt>Interfaz</dt><dd>inglés, español y latín medieval</dd>
@@ -86,7 +86,7 @@ Todos comparten el mismo diccionario, los mismos ajustes y el mismo historial de
 
 ### En Android
 
-[py-words para Android](https://github.com/{{ site.github_username }}/py-words-android) (versión 2.17) lleva dentro el propio py-words, con sus datos y un Python 3.13 para correrlo, así que funciona en el teléfono sin internet. Un menú cambia la fuente al sitio en línea, y viceversa; las dos muestran la misma página, y al cambiar de fuente se conserva la búsqueda que hay en pantalla. La primera vez, el diccionario tarda unos segundos en cargar en el teléfono; después, menos. Desde cualquier aplicación puede consultarse una palabra o una línea de latín: se selecciona y se elige *Buscar en py-words*, o se comparte el texto con la aplicación. Está escrita en Kotlin, con Chaquopy para correr Python, y necesita Android 10 o posterior en un dispositivo ARM de 64 bits. Se instala desde sus [versiones publicadas en GitHub](https://github.com/{{ site.github_username }}/py-words-android/releases), con [Obtainium](https://github.com/ImranR98/Obtainium) o desde mi propio repositorio de F-Droid, [nivaca.codeberg.page/fdroid](https://nivaca.codeberg.page/fdroid/). Los tres usan el mismo APK firmado, de modo que cualquiera de ellos actualiza a los otros.
+[py-words para Android](https://github.com/{{ site.github_username }}/py-words-android) (versión 2.18) lleva dentro el propio py-words, con sus datos y un Python 3.13 para correrlo, así que funciona en el teléfono sin internet. Un menú cambia la fuente al sitio en línea, y viceversa; las dos muestran la misma página, y al cambiar de fuente se conserva la búsqueda que hay en pantalla. La primera vez, el diccionario tarda unos segundos en cargar en el teléfono; después, menos. Desde cualquier aplicación puede consultarse una palabra o una línea de latín: se selecciona y se elige *Buscar en py-words*, o se comparte el texto con la aplicación. Está escrita en Kotlin, con Chaquopy para correr Python, y necesita Android 10 o posterior en un dispositivo ARM de 64 bits. Se instala desde sus [versiones publicadas en GitHub](https://github.com/{{ site.github_username }}/py-words-android/releases), con [Obtainium](https://github.com/ImranR98/Obtainium) o desde mi propio repositorio de F-Droid, [nivaca.codeberg.page/fdroid](https://nivaca.codeberg.page/fdroid/). Los tres usan el mismo APK firmado, de modo que cualquiera de ellos actualiza a los otros.
 
 <figure class="screenshot phone">
   <img src="{{ "/images/py-words/android.webp" | relative_url }}" alt="py-words para Android, con el análisis de arma y la entrada del DMLBS en Logeion" loading="lazy">
@@ -154,4 +154,5 @@ Los pasos principales, desde la primera versión hasta la actual. El [registro d
   <li><span class="when">3.36<br>2 dic.</span><span>Las versiones, solo en GitHub, y ya sin instaladores para Windows y macOS (se construyen a partir del código fuente).</span></li>
   <li><span class="when">3.37–3.40<br>2–3 dic.</span><span>La ventana y el editor, hechos con Qt (PySide6), con los anteriores en Tk como reserva y como opción en los ajustes; un proyecto de uv; el aviso de cookies de la página pública, otra vez visible; de nuevo un Flatpak.</span></li>
   <li><span class="when">3.41<br>4 dic.</span><span>El identificador del Flatpak, ahora <code>io.github.nivaca.py-words</code>, como pide Flathub.</span></li>
+  <li><span class="when">3.42<br>10 dic.</span><span>Las entradas de Logeion, más fáciles de leer: el DMLBS conserva sus saltos de línea, cada acepción aparte con sus citas debajo, y cada artículo de Du Cange es un párrafo propio.</span></li>
 </ul>

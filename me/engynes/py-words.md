@@ -16,7 +16,7 @@ py-words vnbyndeþ bowed Latyn wordes, and hoole lynes of Latyn, into hir ſhape
 </div>
 
 <dl class="facts">
-  <dt>Verſioun</dt><dd>3.41 (þe .iiii. day of Decembre, .mmxxvi.)</dd>
+  <dt>Verſioun</dt><dd>3.42 (þe .x. day of Decembre, .mmxxvi.)</dd>
   <dt>Craftes</dt><dd>a wyndowe, þe heſte-lyne, þe ende-ſtede þat filleþ al þe ſhewe-glas, a leef of þe webbe; alſo in KRunner and on Android</dd>
   <dt>Word-hoord</dt><dd>93,373 heed-wordes, wiþ meenynges in modern Engliſſh and in Spaigniſſh</dd>
   <dt>Face</dt><dd>Engliſſh, Spaigniſſh and Latyn of þe Middel Elde</dd>
@@ -86,7 +86,7 @@ Alle þei deelen þe ſame word-hoord, þe ſame ſettynges and þe ſame tale o
 
 ### On Android
 
-[py-words for Android](https://github.com/{{ site.github_username }}/py-words-android) (verſioun 2.17) bereþ py-words itſelf, wiþ his tellynges and a Python 3.13 for to rennen it, ſo þat it werkeþ on þe fer-ſpekere wiþouten þe world-nette. A cheſynge-rewe ſhifteþ þe ſpryng to þe webbe-ſtede on þe world-nette, and aȝeyn; boþe ſhewen þe ſame leef, and whan þe ſpryng is ſhifted þe ſekynge dwelleþ on þe ſhewe-glas. Þe firſte tyme it nedeþ a fewe ſecoundes er þe word-hoord be laden on þe fer-ſpekere, and laſſe afterward. A word or a lyne of Latyn may be ſouȝt from any craft, by merkynge it and cheſynge *Look up in py-words*, or by ſendynge þe writynge to þe craft. Þe craft is writen in Kotlin, wiþ Chaquopy for to rennen Python, and nedeþ Android 10 or later on an ARM tole of 64 bits. It may be ſet vp from hiſe [forþ-ſendynges on GitHub](https://github.com/{{ site.github_username }}/py-words-android/releases), wiþ [Obtainium](https://github.com/ImranR98/Obtainium), or from myn owene F-Droid hoord, [nivaca.codeberg.page/fdroid](https://nivaca.codeberg.page/fdroid/); alle þre vſen þe ſame ytokned APK, ſo þat any oon of hem neweþ þat which þe oþere ſette vp.
+[py-words for Android](https://github.com/{{ site.github_username }}/py-words-android) (verſioun 2.18) bereþ py-words itſelf, wiþ his tellynges and a Python 3.13 for to rennen it, ſo þat it werkeþ on þe fer-ſpekere wiþouten þe world-nette. A cheſynge-rewe ſhifteþ þe ſpryng to þe webbe-ſtede on þe world-nette, and aȝeyn; boþe ſhewen þe ſame leef, and whan þe ſpryng is ſhifted þe ſekynge dwelleþ on þe ſhewe-glas. Þe firſte tyme it nedeþ a fewe ſecoundes er þe word-hoord be laden on þe fer-ſpekere, and laſſe afterward. A word or a lyne of Latyn may be ſouȝt from any craft, by merkynge it and cheſynge *Look up in py-words*, or by ſendynge þe writynge to þe craft. Þe craft is writen in Kotlin, wiþ Chaquopy for to rennen Python, and nedeþ Android 10 or later on an ARM tole of 64 bits. It may be ſet vp from hiſe [forþ-ſendynges on GitHub](https://github.com/{{ site.github_username }}/py-words-android/releases), wiþ [Obtainium](https://github.com/ImranR98/Obtainium), or from myn owene F-Droid hoord, [nivaca.codeberg.page/fdroid](https://nivaca.codeberg.page/fdroid/); alle þre brouken þe ſame ytokned APK, ſo þat any oon of hem neweþ þat which þe oþere ſette vp.
 
 <figure class="screenshot phone">
   <img src="{{ "/images/py-words/android.webp" | relative_url }}" alt="py-words for Android, wiþ þe vnbyndynge of arma and þe heed-word of þe DMLBS from Logeion" loading="lazy">
@@ -154,4 +154,5 @@ Euery forþ-ſendynge is ytokned, and is on [GitHub](https://github.com/{{ site.
   <li><span class="when">3.36<br>.ii. Dec.</span><span>Forþ-ſendynges on GitHub oonly; no mo ſetteres vp for Windows and macOS in hem (þei ben maad from þe welle-writ).</span></li>
   <li><span class="when">3.37–3.40<br>.ii.–.iii. Dec.</span><span>Þe wyndowe and þe betere maad wiþ Qt (PySide6), wiþ þe elder ones in Tk kept in waitynge and as a cheſynge in þe ſettynges; an vndertakynge of uv; þe warnynge of cookies on þe open leef ſhewed aȝeyn; a Flatpak aȝeyn.</span></li>
   <li><span class="when">3.41<br>.iiii. Dec.</span><span>Þe token of þe Flatpak, now <code>io.github.nivaca.py-words</code>, as Flathub axeþ.</span></li>
+  <li><span class="when">3.42<br>.x. Dec.</span><span>Þe heed-wordes of Logeion liȝter to rede: þe DMLBS kepeþ his brekynges of lynes, ech meenynge by itſelf wiþ his witneſſes vnder it, and ech heed-word of Du Cange ſtondeþ by itſelf.</span></li>
 </ul>

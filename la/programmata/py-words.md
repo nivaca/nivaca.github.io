@@ -16,7 +16,7 @@ py-words voces Latinas flexas, et integras lineas Latinas, in formas ſuas et in
 </div>
 
 <dl class="facts">
-  <dt>Editio</dt><dd>3.41 (die IV menſis Decembris anni MMXXVI)</dd>
+  <dt>Editio</dt><dd>3.42 (die X menſis Decembris anni MMXXVI)</dd>
   <dt>Programmata</dt><dd>feneſtra, linea mandatorum, feneſtra litteraria totum quadrum occupans, pagina retis; etiam in KRunner et in Android</dd>
   <dt>Lexicon</dt><dd>93.373 articuli, cum ſignificationibus Anglicis et Hiſpanicis</dd>
   <dt>Facies</dt><dd>Anglica, Hiſpanica et Latina medii eui</dd>
@@ -86,7 +86,7 @@ Omnia eodem lexico, eiſdem optionibus et eadem hiſtoria inquiſitionum vtuntur
 
 ### In Android
 
-[py-words pro Android](https://github.com/{{ site.github_username }}/py-words-android) (editio 2.17) ipſum py-words in ſe continet, cum datis eius et Python 3.13, quo id agitur, ita vt in inſtrumento longinquiloquo ſine rete operetur. Per tabellam fons a longinquiloquo ad ſitum in rete transfertur, et rurſus ad longinquiloquum; vterque eandem paginam oſtendit, et mutato fonte inquiſitio in quadro manet. Prima vice lexicon in longinquiloquo paucis ſecundis oneratur, poſtea celerius. Vox vel linea Latina ex quolibet programmate queri poteſt, eam eligendo et *Look up in py-words* premendo, vel textum cum programmate communicando. Programma lingua Kotlin ſcriptum eſt, adhibito Chaquopy, quo Python agitur, et Android 10 aut recentiorem in inſtrumento ARM 64 bitorum requirit. Inſtitui poteſt ex [editionibus eius in GitHub](https://github.com/{{ site.github_username }}/py-words-android/releases), per [Obtainium](https://github.com/ImranR98/Obtainium), vel ex meo repoſitorio F-Droid, [nivaca.codeberg.page/fdroid](https://nivaca.codeberg.page/fdroid/); omnes tres vie eodem faſciculo APK obſignato vtuntur, ita vt quelibet renouet quod per ceteras inſtitutum eſt.
+[py-words pro Android](https://github.com/{{ site.github_username }}/py-words-android) (editio 2.18) ipſum py-words in ſe continet, cum datis eius et Python 3.13, quo id agitur, ita vt in inſtrumento longinquiloquo ſine rete operetur. Per tabellam fons a longinquiloquo ad ſitum in rete transfertur, et rurſus ad longinquiloquum; vterque eandem paginam oſtendit, et mutato fonte inquiſitio in quadro manet. Prima vice lexicon in longinquiloquo paucis ſecundis oneratur, poſtea celerius. Vox vel linea Latina ex quolibet programmate queri poteſt, eam eligendo et *Look up in py-words* premendo, vel textum cum programmate communicando. Programma lingua Kotlin ſcriptum eſt, adhibito Chaquopy, quo Python agitur, et Android 10 aut recentiorem in inſtrumento ARM 64 bitorum requirit. Inſtitui poteſt ex [editionibus eius in GitHub](https://github.com/{{ site.github_username }}/py-words-android/releases), per [Obtainium](https://github.com/ImranR98/Obtainium), vel ex meo repoſitorio F-Droid, [nivaca.codeberg.page/fdroid](https://nivaca.codeberg.page/fdroid/); omnes tres vie eodem faſciculo APK obſignato vtuntur, ita vt quelibet renouet quod per ceteras inſtitutum eſt.
 
 <figure class="screenshot phone">
   <img src="{{ "/images/py-words/android.webp" | relative_url }}" alt="py-words pro Android, cum reſolutione vocis arma et articulo DMLBS ex Logeion" loading="lazy">
@@ -153,5 +153,6 @@ Precipui gradus, a prima editione vſque ad preſentem. [Index mutationum](https
   <li><span class="when">3.34, 3.35<br>XXVIII Nou.</span><span>Lectiones vſitatiſſime primo loco, ex numeris LASLA, vt eis Collatinus vtitur; ſingula verba linee in contextu ſuo lecta; vocabularium textus; accentus, ſi placet. 93.373 articuli.</span></li>
   <li><span class="when">3.36<br>II Dec.</span><span>Editiones in GitHub tantum, iam ſine inſtitutoribus pro Windows et macOS (ex fontibus conſtruendis).</span></li>
   <li><span class="when">3.37–3.40<br>II–III Dec.</span><span>Feneſtra et editor per Qt (PySide6) facta, antiquioribus per Tk factis vt ſubſidio et vt optione ſeruatis; inceptum uv; monitum de cruſtulis pagine publice iterum oſtenſum; Flatpak reſtitutum.</span></li>
-  <li><span class="when">3.41<br>IV Dec.</span><span>Nomen proprium (ID) Flatpak, nunc <code>io.github.nivaca.py-words</code>, vt Flathub poſtulat.</span></li>
+  <li><span class="when">3.41<br>IV Dec.</span><span>Nomen proprium Flatpak, nunc <code>io.github.nivaca.py-words</code>, vt Flathub poſtulat.</span></li>
+  <li><span class="when">3.42<br>X Dec.</span><span>Articuli Logeion facilius leguntur: DMLBS verſuum diuiſiones ſuas ſeruat, ſingulis ſignificationibus ſeorſum poſitis et teſtimoniis ſubiectis, et ſinguli articuli Du Cange ſingulas paragraphos efficiunt.</span></li>
 </ul>
