@@ -7,7 +7,7 @@
   <summary title="{{ t.language_menu }}" aria-label="{{ t.language_menu }}">{{ lang | upcase }}</summary>
   <ul>
     {%- for l in site_langs %}
-    <li><a href="{{ alt_urls[forloop.index0] | relative_url }}" hreflang="{{ site.data.i18n[l].html_lang | default: l }}" lang="{{ site.data.i18n[l].html_lang | default: l }}"{% if l == lang %} aria-current="true"{% endif %}>{{ site.data.i18n[l].language_name }}</a></li>
+    <li><a href="{{ alt_urls[forloop.index0] | relative_url }}" data-lang="{{ l }}" hreflang="{{ site.data.i18n[l].html_lang | default: l }}" lang="{{ site.data.i18n[l].html_lang | default: l }}"{% if l == lang %} aria-current="true"{% endif %}>{{ site.data.i18n[l].language_name }}</a></li>
     {%- endfor %}
   </ul>
 </details>
