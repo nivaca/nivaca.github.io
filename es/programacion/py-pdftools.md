@@ -15,7 +15,7 @@ py-pdftools edita documentos PDF. Los anota y los censura, cambia sus etiquetas 
 </div>
 
 <dl class="facts">
-  <dt>Versión</dt><dd>1.52.0 (9 de diciembre de 2026)</dd>
+  <dt>Versión</dt><dd>1.53.0 (10 de diciembre de 2026)</dd>
   <dt>Programas</dt><dd>una ventana (<code>py-pdftools-gui</code>) y una línea de comandos (<code>py-pdftools</code>)</dd>
   <dt>Interfaz</dt><dd>inglés y español</dd>
   <dt>Escrito en</dt><dd>Python, con PyMuPDF, pikepdf, reportlab y PySide6 (Qt)</dd>
@@ -158,4 +158,5 @@ py-pdftools es joven: su primera versión salió el 19 de noviembre de 2026. Sig
   <li><span class="when">1.48.0<br>4 dic.</span><span>Texto seleccionado y marcado letra por letra; una columna marcada con Alt y un arrastre; un resaltado y su nota en un solo paso; una marca pasada a otro texto; nuevos valores por omisión (el programa en segundo plano, la última sesión abierta de nuevo, pestañas).</span></li>
   <li><span class="when">1.49.0–1.51.0<br>4–5 dic.</span><span>Archivos para imprenta (PDF/X) con sus anotaciones aparte, y una pregunta antes de cambiar sus páginas; Aplicar censuras, que quita en el documento abierto el texto bajo las marcas, con Deshacer; una cuenta regresiva antes de que la extensión de Firefox abra un PDF; el escaneo, retirado.</span></li>
   <li><span class="when">1.52.0<br>9 dic.</span><span>Configuración &gt; Desplazamiento: la velocidad y el deslizamiento de la rueda del ratón, que puede acelerarse cuando gira rápido, y del touchpad, que puede seguir deslizándose después de soltarlo; la rueda, a su velocidad justa en Wayland.</span></li>
+  <li><span class="when">1.53.0<br>10 dic.</span><span>Una revisión de su seguridad: los documentos convertidos en PDF ya no pueden leer otros archivos ni la red, la extensión de Firefox solo acepta PDF verdaderos, las contraseñas no pasan por la línea de comandos, los archivos guardados conservan sus permisos y el texto de un documento se muestra siempre como texto plano.</span></li>
 </ul>
