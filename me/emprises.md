@@ -16,7 +16,7 @@ description: Digital ediciouns and vndertakynges of þe digital humanitees of Ni
   <li class="project">
     <h2><a href="https://scta.info/">Scholastic Commentaries and Texts Archive (SCTA)</a></h2>
     <p class="project-role">Oon of þe redeſmen of þe craft</p>
-    <p>An hoord of writynges of þe ſcole-men of þe Middel Age, maad of tellynges knyt togidre (<i>linked data</i>), þat bryngeþ togidre hond-writtes, eft-writynges and ediciouns.</p>
+    <p>An hoord of writynges of þe ſcole-men of þe Middel Elde, maad of tellynges knyt togidre, þat bryngeþ togidre hond-writtes, eft-writynges and ediciouns.</p>
   </li>
 
   <li class="project">

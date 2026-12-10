@@ -108,7 +108,7 @@
   note: "With [critical](https://github.com/lombardpress/lombardpress-schema/blob/master/docs/critical.md) and [diplomatic](https://github.com/lombardpress/lombardpress-schema/blob/master/docs/diplomatic.md) transcription guidelines."
   note_es: "Con normas de transcripción [crítica](https://github.com/lombardpress/lombardpress-schema/blob/master/docs/critical.md) y [diplomática](https://github.com/lombardpress/lombardpress-schema/blob/master/docs/diplomatic.md)."
   note_la: "Cum regulis tranſcriptionis [critice](https://github.com/lombardpress/lombardpress-schema/blob/master/docs/critical.md) et [diplomatice](https://github.com/lombardpress/lombardpress-schema/blob/master/docs/diplomatic.md)."
-  note_me: "Wiþ reules of [critical](https://github.com/lombardpress/lombardpress-schema/blob/master/docs/critical.md) and [diplomatik](https://github.com/lombardpress/lombardpress-schema/blob/master/docs/diplomatic.md) eft-writynge."
+  note_me: "Wiþ lawes of [critical](https://github.com/lombardpress/lombardpress-schema/blob/master/docs/critical.md) and [diplomatik](https://github.com/lombardpress/lombardpress-schema/blob/master/docs/diplomatic.md) eft-writynge."
 
 - year: 2016
   title: "pythonxml"

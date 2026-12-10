@@ -8,7 +8,7 @@ description: Þe ſpeches of craftes and þe toles þat Nicolás Vaughan werkeþ
 
 ## In what ſpeches I write
 
-I write craftes mooſt in [Python](https://www.python.org/): toles for þe heſte-lyne, craftes wiþ wyndowes in PySide6 (Qt), and eekynges for KDE Plasma. Writtes in Bash han in honde þe bildynge and þe laſſe werkes. Muche of my werk wiþ textes is in XML: I merke hem after [TEI](https://tei-c.org/), I write ſhapynges in ODD wiþ hir ſhapes in RelaxNG and hir lawes in Schematron, I axe of þe writtes by XPath and turne hem by XSLT, mooſt ofte into [LaTeX](https://www.latex-project.org/), þat I ſette wiþ LuaLaTeX. I werke in [Emacs](https://www.gnu.org/software/emacs/), and for it I write Emacs Lisp (Elisp): myn owene ſettynges, and pakkes ſwiche as [py-schematron.el]({{ "/me/engynes/" | relative_url }}#py-schematron-el). I haue eek writen ſomwhat in TypeScript, for an eekynge of VS Code. My welle-writ is on [GitHub](https://github.com/{{ site.github_username }}).
+I write craftes mooſt in [Python](https://www.python.org/): toles for þe heſte-lyne, craftes wiþ wyndowes in PySide6 (Qt), and eekynges for KDE Plasma. Scriptes in Bash han in honde þe bildynge and þe laſſe werkes. Muche of my werk wiþ textes is in XML: I merke hem after [TEI](https://tei-c.org/), I write ſhapynges in ODD wiþ hir frames in RelaxNG and hir lawes in Schematron, I axe of þe writtes by XPath and turne hem by XSLT, mooſt ofte into [LaTeX](https://www.latex-project.org/), þat I ſette wiþ LuaLaTeX. I werke in [Emacs](https://www.gnu.org/software/emacs/), and for it I write Emacs Lisp (Elisp): myn owene ſettynges, and pakkes ſwiche as [py-schematron.el]({{ "/me/engynes/" | relative_url }}#py-schematron-el). I haue eek writen ſomwhat in TypeScript, for an eekynge of VS Code. My welle-writ is on [GitHub](https://github.com/{{ site.github_username }}).
 
 ## Toles þat I vſe
 
@@ -22,12 +22,12 @@ For ſmale ſhiftes in haſte I vſe Vim or Sublime Text, and [Visual Studio Cod
 
 In þe ende-ſtede I vſe [Ghostty](https://ghostty.org/) wiþ þe ſhelle [fish](https://fishshell.com/) and tmux, and a fewe toles of þe heſte-lyne: ripgrep and fd for to ſeken, fzf, bat, eza, zoxide, atuin for þe tale of þe ſhelle, and delta for to rede þe ſhiftes bitwene two writtes.
 
-For Python I vſe [uv](https://docs.astral.sh/uv/), þat kepeþ þe verſiouns of Python, hir hoordes and þe þinges þat þe craftes hongen on; and for þe fondynges, pytest.
+For Python I vſe [uv](https://docs.astral.sh/uv/), þat kepeþ þe verſiouns of Python, þe ſtedes þat þe craftes rennen inne and þe þinges þat þei hongen on; and for þe fondynges, pytest.
 I bynde myn craftes in RPM pakkes for Fedora, bilt wiþ rpmbuild and ſet forþ on [Copr](https://copr.fedorainfracloud.org/), and in AppImages for oþere deles.
 Þe welle-writ is on [GitHub](https://github.com/{{ site.github_username }}), þat I vſe from þe ende-ſtede wiþ git and gh.
 I vſe [Claude Code](https://claude.com/product/claude-code) for to fonde and to ſette forþ welle-writ.
 
-Wiþoute þe betere, I make turnynges in XSLT and axynges in XPath wiþ [Saxon](https://www.saxonica.com/), and I fonde and turne ſhapes of RELAX NG wiþ [Jing](https://relaxng.org/jclark/jing.html) and [Trang](https://relaxng.org/jclark/trang.html).
+Wiþoute þe betere, I make turnynges in XSLT and axynges in XPath wiþ [Saxon](https://www.saxonica.com/), and I fonde and turne frames of RELAX NG wiþ [Jing](https://relaxng.org/jclark/jing.html) and [Trang](https://relaxng.org/jclark/trang.html).
 I ſette wiþ LuaLaTeX of [TeX Live](https://tug.org/texlive/), wiþ Biber for þe bok-tales, þe whiche I kepe in [Zotero](https://www.zotero.org/) wiþ þe eekynge Better BibTeX; [Pandoc](https://pandoc.org/) makeþ þe oþere turnynges from ſhap to ſhap.
 
 I bilt þis webbe-ſtede wiþ [Jekyll](https://jekyllrb.com), a makere of ſtille webbe-ſtedes; þe ſhap of it was firſt taken of a þeme of [S.V. Miller](https://svmiller.com/).

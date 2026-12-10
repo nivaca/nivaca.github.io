@@ -16,13 +16,13 @@ description: Editiones digitales et incepta humanitatum digitalium Nicolai Vaugh
   <li class="project">
     <h2><a href="https://scta.info/">Scholastic Commentaries and Texts Archive (SCTA)</a></h2>
     <p class="project-role">Socius conſilii technici</p>
-    <p>Archiuum textuum ſcholaſticorum medii eui, per data inter ſe conexa (<i>linked data</i>) contextum, quod codices, tranſcriptiones et editiones coniungit.</p>
+    <p>Archiuum textuum ſcholaſticorum medii eui, per data inter ſe conexa contextum, quod codices, tranſcriptiones et editiones coniungit.</p>
   </li>
 
   <li class="project">
     <h2><a href="https://programminghistorian.org/es/"><i>Programming Historian en español</i></a></h2>
     <p class="project-role">Editor et auctor</p>
-    <p>Lectiones de methodis digitalibus in humanitatibus, omnibus libere patentes et a peritis recognite. Introductio mea in codificationem textuum ſecundum <a href="https://tei-c.org/">TEI</a>, in duas partes diuiſa, in linguas Anglicam, Gallicam et Luſitanam tranſlata eſt (vide <a href="{{ "/la/scripta/" | relative_url }}">Scripta</a>).</p>
+    <p>Lectiones de methodis digitalibus in humanitatibus, omnibus libere patentes et a peritis recognite. Introductio mea in notationem textuum ſecundum <a href="https://tei-c.org/">TEI</a>, in duas partes diuiſa, in linguas Anglicam, Gallicam et Luſitanam tranſlata eſt (vide <a href="{{ "/la/scripta/" | relative_url }}">Scripta</a>).</p>
   </li>
 
   <li class="project">
