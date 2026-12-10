@@ -15,7 +15,7 @@ py-pdftools edits PDF documents. It annotates and redacts them, changes their pa
 </div>
 
 <dl class="facts">
-  <dt>Version</dt><dd>1.51.0 (5 December 2026)</dd>
+  <dt>Version</dt><dd>1.52.0 (9 December 2026)</dd>
   <dt>Programs</dt><dd>a window (<code>py-pdftools-gui</code>) and a command line (<code>py-pdftools</code>)</dd>
   <dt>Interface</dt><dd>English and Spanish</dd>
   <dt>Written in</dt><dd>Python, with PyMuPDF, pikepdf, reportlab and PySide6 (Qt)</dd>
@@ -157,4 +157,5 @@ py-pdftools is young: its first version came out on 19 November 2026. The main s
   <li><span class="when">1.46.0, 1.47.0<br>2–3 Dec.</span><span>Sites always left to Firefox, in the options of the extension; a Flatpak with each release.</span></li>
   <li><span class="when">1.48.0<br>4 Dec.</span><span>Text selected and marked letter by letter; a column marked with Alt and a drag; a highlight and its note in one step; a mark moved onto other text; new defaults (running in the background, the last session opened again, tabs).</span></li>
   <li><span class="when">1.49.0–1.51.0<br>4–5 Dec.</span><span>Files for print (PDF/X) keep their annotations apart, and changes to their pages ask first; Apply redactions removes the text under the marks in the document open, with Undo; a countdown before the Firefox extension opens a PDF; scanning removed.</span></li>
+  <li><span class="when">1.52.0<br>9 Dec.</span><span>Settings &gt; Scrolling: the speed and glide of the mouse wheel, which can speed up when it turns fast, and of the touchpad, which can glide on after the fingers leave it; the wheel at its right speed on Wayland.</span></li>
 </ul>

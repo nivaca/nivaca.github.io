@@ -69,16 +69,16 @@ la:
 # (þ), yogh (ȝ) and long s (ſ). The code shown in the menu is ME; the page's lang
 # attribute is the ISO 639-2 code, enm.
 me:
-  language_name: Middel Engliſſh
+  language_name: Engliſſh
   html_lang: enm
   home: /me/
   skip_link: Go to þat which is writen
-  theme_toggle: Chaunge bitwixe þe liȝte colour and þe derke
-  language_menu: Langage
-  nav_label: Principal rolle
+  theme_toggle: Shifte bitwixe þe liȝte hewe and þe derke
+  language_menu: Speche
+  nav_label: Heed cheſynge-rewe
   jobtitle: Profeſſour aſſociat
   department: Departement of Lettres
-  email: Lettre
+  email: Erende
   in: In
   link: Lynk
   sections:

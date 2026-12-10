@@ -23,7 +23,7 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project project-featured" id="py-pdftools">
     <p class="feature-label">Main project</p>
     <h2><a href="https://github.com/{{ site.github_username }}/py-pdftools">py-pdftools: annotate, redact, label, impose and OCR PDF documents in one program</a></h2>
-    <p class="project-role">v1.51.0 · <span class="project-tags"><abbr title="in a window">GUI</abbr> · <abbr title="on the command line">CLI</abbr> · Firefox</span> · <a href="https://github.com/{{ site.github_username }}/py-pdftools">GitHub</a></p>
+    <p class="project-role">v1.52.0 · <span class="project-tags"><abbr title="in a window">GUI</abbr> · <abbr title="on the command line">CLI</abbr> · Firefox</span> · <a href="https://github.com/{{ site.github_username }}/py-pdftools">GitHub</a></p>
     <a class="project-shot" href="{{ "/coding/py-pdftools/" | relative_url }}"><img src="{{ "/images/py-pdftools/annotate_en.webp" | relative_url }}" alt="py-pdftools in the mode Annotate" loading="lazy"></a>
     <p><b>py-pdftools</b> edits PDF documents: it annotates and redacts them, changes their page labels, headers, footers, watermarks and the order of their pages, imposes them for printing, reads the text of their scanned pages with tesseract, and changes their text and pictures themselves. It brings together, in one window and one command line, seven programs I wrote before it (py-annotate, py-redact, py-foliation, py-imposition, py-pdfocr, pdf-word-finder and pdf2iso), and adds forms, digital signatures, passwords, bookmarks, and the combining, splitting and exporting of documents. From version 1.43.0 it also opens PDFs from the web, and a Firefox extension, “Open in py-pdftools”, sends it a PDF link or the PDF shown in a tab. It is in English and Spanish, and is written in Python with PyMuPDF, pikepdf, reportlab and PySide6; it comes as an AppImage or a Flatpak for Linux, as Fedora and Debian packages, with an installer for Linux, or from the source with Python 3.14 or later.</p>
     <p><a class="button button-primary" href="{{ "/coding/py-pdftools/" | relative_url }}"><i class="fas fa-info-circle" aria-hidden="true"></i> More about it</a></p>
@@ -32,7 +32,7 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project project-featured" id="py-abbr">
     <p class="feature-label">Main project</p>
     <h2><a href="https://github.com/{{ site.github_username }}/py-abbr">py-abbr: an abbreviation expander and clipboard history for Linux</a></h2>
-    <p class="project-role">v4.8.0 · <span class="project-tags"><abbr title="in a window">GUI</abbr> · KRunner</span> · <a href="https://github.com/{{ site.github_username }}/py-abbr">GitHub</a></p>
+    <p class="project-role">v4.8.1 · <span class="project-tags"><abbr title="in a window">GUI</abbr> · KRunner</span> · <a href="https://github.com/{{ site.github_username }}/py-abbr">GitHub</a></p>
     <a class="project-shot" href="https://github.com/{{ site.github_username }}/py-abbr"><img src="{{ "/images/py-abbr/main_en.webp" | relative_url }}" alt="The window of py-abbr in dark mode, showing the abbreviations found for today" loading="lazy"></a>
     <p><b>py-abbr</b> expands abbreviations on Linux: type <code>isod</code>, press Enter, and today's date goes to the clipboard, or, with <code>|paste</code>, is pasted in the window where you were working. It runs in a small search window of its own, opened with a global shortcut in Plasma, GNOME or other desktops, and in <a href="https://userbase.kde.org/Plasma/Krunner">KRunner</a>, the launcher of KDE Plasma 6, after a keyword (<code>ex isod</code>); both use the same abbreviations. These live in one TOML file, edited by hand or in a settings dialog, and can use dates in any format and language, the clipboard, small forms that ask for data, shell commands and chainable filters (case, quotes, unwrapping text copied from PDFs), with examples for LaTeX, Latin and Spanish and for fetching BibTeX from a DOI; abbreviations can also be imported from espanso. Abbreviations are found by their names, by words of their descriptions, and by letters typed in order with others between them (<code>mcrns</code> finds <code>macrons</code>), and the window can show them by group. It also finds emoji by their names, in English or Spanish (<code>emoji star</code>). The window also keeps its own history of the clipboard, with text and pictures: entries can be pinned, edited, given a note, searched and pasted several at once, while passwords, what is copied in programs one excludes and big copies are never kept; in Plasma it can take the place of Klipper, with Meta+V. Until version 3 it was called krunner-abbr. It is written in Python and needs Python 3.14 or later with dbus-python and PyGObject, and PyQt6 or PySide6 for the window; it comes as a Fedora package (in Copr), an AppImage or a Flatpak, or from the source.</p>
     <p><a class="button button-primary" href="https://github.com/{{ site.github_username }}/py-abbr"><i class="fab fa-github" aria-hidden="true"></i> See it on GitHub</a></p>
@@ -72,7 +72,7 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project" id="quickview">
     <h3><a href="https://github.com/{{ site.github_username }}/QuickView">QuickView</a></h3>
     <p class="project-tagline">Quick Look-style file previews for KDE Plasma</p>
-    <p class="project-role">v1.2.0 · <span class="project-tags">KDE Plasma</span> · <a href="https://github.com/{{ site.github_username }}/QuickView">GitHub</a></p>
+    <p class="project-role">v1.2.1 · <span class="project-tags">KDE Plasma</span> · <a href="https://github.com/{{ site.github_username }}/QuickView">GitHub</a></p>
     <p>Press Space on a file in Dolphin and a preview appears: images, PDFs, EPUB books, Markdown, code, audio, video, spreadsheets and office documents. A reworked fork of Mustapha Alioglou's program.</p>
     <details>
       <summary>Read more</summary>
@@ -94,7 +94,7 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project" id="py-antispam">
     <h3><a href="https://github.com/{{ site.github_username }}/py-antispam">py-antispam</a></h3>
     <p class="project-tagline">Unwanted mail to the trash, by rules of your own</p>
-    <p class="project-role">v0.2.3 · <span class="project-tags"><abbr title="on the command line">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-antispam">GitHub</a></p>
+    <p class="project-role">v0.2.4 · <span class="project-tags"><abbr title="on the command line">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-antispam">GitHub</a></p>
     <p>Moves unwanted mail to the trash, in a Microsoft 365 (Outlook) mailbox or any IMAP one, following rules you write. It also looks in the junk folder, and every action can be undone.</p>
     <details>
       <summary>Read more</summary>
@@ -105,7 +105,7 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project" id="py-lockkeyboard">
     <h3><a href="https://github.com/{{ site.github_username }}/py-lockkeyboard">py-lockkeyboard</a></h3>
     <p class="project-tagline">Lock the keyboard for a while, to clean it</p>
-    <p class="project-role">v0.2.1 · <span class="project-tags"><abbr title="in a window">GUI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-lockkeyboard">GitHub</a></p>
+    <p class="project-role">v0.2.2 · <span class="project-tags"><abbr title="in a window">GUI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-lockkeyboard">GitHub</a></p>
     <p>Locks every keyboard for a while, with a large countdown, so that it can be cleaned; the mouse and the touchpad keep working, on Wayland and on X11.</p>
     <details>
       <summary>Read more</summary>
@@ -116,7 +116,7 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project" id="krunner-org-roam">
     <h3><a href="https://github.com/{{ site.github_username }}/krunner-org-roam">krunner-org-roam</a></h3>
     <p class="project-tagline">Your org-roam notes, searched from KRunner</p>
-    <p class="project-role">v1.1 · <span class="project-tags">KRunner</span> · <a href="https://github.com/{{ site.github_username }}/krunner-org-roam">GitHub</a></p>
+    <p class="project-role">v1.1.1 · <span class="project-tags">KRunner</span> · <a href="https://github.com/{{ site.github_username }}/krunner-org-roam">GitHub</a></p>
     <p>Finds the headlines of your org-roam notes from KRunner, in KDE Plasma 6, and opens them in Emacs at that headline; it can also start a new note.</p>
     <details>
       <summary>Read more</summary>
@@ -131,7 +131,7 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project" id="py-slowdown">
     <h3><a href="https://github.com/{{ site.github_username }}/py-slowdown">py-slowdown</a></h3>
     <p class="project-tagline">Play music slower or faster without changing its pitch</p>
-    <p class="project-role">v2.3.0 · <span class="project-tags"><abbr title="in a window">GUI</abbr> · Android · Firefox</span> · <a href="https://github.com/{{ site.github_username }}/py-slowdown">GitHub</a></p>
+    <p class="project-role">v2.3.1 · <span class="project-tags"><abbr title="in a window">GUI</abbr> · Android · Firefox</span> · <a href="https://github.com/{{ site.github_username }}/py-slowdown">GitHub</a></p>
     <p>Plays music slower or faster without changing its pitch, for practising a piece and learning it by ear. It has loops, finds the note of a passage, counts in, opens the audio of YouTube videos (also from Firefox, with an extension of its own), and has an Android version that opens the same files.</p>
     <p><a class="button button-primary" href="{{ "/coding/py-slowdown/" | relative_url }}"><i class="fas fa-info-circle" aria-hidden="true"></i> More about it</a></p>
   </li>
@@ -161,6 +161,17 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
       <summary>Read more</summary>
     <p><b>py-metronome</b> is a metronome that runs in a window, in a full-screen terminal or as a single line on the command line. The tempo goes from 20 to 300 BPM, set with a slider or the keys or tapped with the beat, and its Italian marking (Largo, Andante, Allegro…) is shown beside it; a bar has from 1 to 16 beats, the first one accented or not, and the beat can be divided into eighths, triplets or sixteenths, with a softer click of their own. It has seven sounds (wood, woodblock, cowbell, claves, hi-hat, beep and click) and a boost for playing over a loud instrument. Each click falls on its exact sample, so that no rounding error piles up at any tempo, and the beat is shown when it is heard, the delay of the sound card taken into account; every change is heard from the next click, without stopping. An animation arrives with each beat: a pendulum, a bouncing ball, a sweep, a ring that fills through the bar, a flash or a conductor's beat pattern. A very faint noise between the clicks keeps Bluetooth headphones from falling silent, and the clicks can also be written to a WAV file. It is in English and Spanish, and is written in Python with PySide6, NumPy and sounddevice; it comes as an AppImage, a Fedora package (also in Copr), a Debian package, a wheel, or from the source with Python 3.14 or later.</p>
     <p><b>py-metronome for Android</b> is the Android version of <a href="#py-metronome">py-metronome</a>, with the same clicks written again in Kotlin and the same settings. Each click is placed at its exact sample in the sound that goes to the speaker, not timed by a clock the phone may wake late, so the tempo does not drift at any speed from 20 to 300 BPM; and the beat is shown when it leaves the speaker, also through Bluetooth headphones, which delay the sound by a fraction of a second. The tempo is set with − and +, a slider, by typing it or by tapping with the beat (the median of the last taps, so one uneven tap does not move it). It has from 1 to 16 beats in a bar, the first accented or not, eighths, triplets or sixteenths, the seven sounds of the desktop program, a volume boost, and one animation: the pendulum of a mechanical metronome, a bouncing ball, a sweep, a ring that fills through the bar, a flash or a conductor's pattern. It keeps playing with the screen off or the app left, with a notification that shows the tempo and has a Stop button, and it stops when the headphones are disconnected; with a keyboard, the keys are those of the desktop. It asks only to show that notification, and does not use the internet. It needs Android 10 or later; the signed APK is in the releases, and the app can also be installed, and kept up to date, with Obtainium or from my <a href="https://nivaca.codeberg.page/fdroid/">F-Droid repository</a>.</p>
+    </details>
+  </li>
+
+  <li class="project" id="py-record">
+    <h3><a href="https://github.com/{{ site.github_username }}/py-record">py-record</a></h3>
+    <p class="project-tagline">Recording music on Android as it comes, with no effects</p>
+    <p class="project-role">v1.0 · <span class="project-tags">Android</span> · <a href="https://github.com/{{ site.github_username }}/py-record">GitHub</a></p>
+    <p>An Android app that records music from the phone's microphone, or from one plugged in, in WAV or lossless FLAC, with no automatic gain, no effects and no compression.</p>
+    <details>
+      <summary>Read more</summary>
+    <p><b>py-record</b> records music on Android as it reaches the microphone. Most recording apps take what the phone gives a call: a gain that rides the level up and down, noise suppression, sometimes a limiter. py-record asks Android for the unprocessed input, turns off any effect still on, and writes the samples without touching them; under the meters it says what Android really does, with the input in use, its own format, any effect, and a warning if Android converts the sample rate. It writes WAV (16-bit, 24-bit or 32-bit float, RF64 past 4 GB) or lossless FLAC, with an encoder of its own, and offers only the sample rates and channels that the chosen input takes: the phone's microphone, a USB microphone or audio interface, a headset. Five presets go from HQ music to LQ voice. The level meters, in dBFS, mark the peak and show CLIP in red when a sample reaches full scale. A touch starts recording, and stopping asks to hold the button, so that a take is not cut by a touch in the wrong place; it keeps recording with the screen off, and a recording cut short by a failure is mended the next time the app opens. A list of the recordings plays, renames, shares and deletes them. It is in English and Spanish, written in Kotlin with no other library, does not use the internet, and needs Android 10 or later; the signed APK is in the releases, and the app can also be installed, and kept up to date, with Obtainium or from my <a href="https://nivaca.codeberg.page/fdroid/">F-Droid repository</a>.</p>
     </details>
   </li>
 </ul>

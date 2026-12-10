@@ -2,12 +2,12 @@
 layout: page
 ref: py-words
 title: py-words
-subtitle: Lexicon Latino-Anglico-Latinum et Latino-Hiſpanico-Latinum cum morphologia
+subtitle: Lexicon Latino-Anglico-Latinum et Latino-Hiſpanico-Latinum, cum formarum reſolutione
 permalink: /la/programmata/py-words/
-description: py-words, lexicon Latinum cum morphologia a Nicolao Vaughan confectum, in omnibus eius formis (feneſtra, linea mandatorum, terminali, pagina interretiali, KRunner et Android); quomodo inſtituatur, et editiones eius.
+description: py-words, lexicon Latinum formas vocum reſoluens, a Nicolao Vaughan confectum, omnibus formis quibus prebetur (feneſtra, linea mandatorum, feneſtra litteraria, pagina retis, KRunner et Android); quomodo inſtituatur, et editiones eius.
 ---
 
-py-words voces Latinas flexas, et integras lineas Latinas, in formas ſuas et in articulos lexici reſoluit, cum ſignificationibus Anglice vel Hiſpanice redditis, et voces Latinas pro Anglicis vel Hiſpanicis inuenit. Initium eius fuit fidelis tranſlatio programmatis *WORDS* Guillelmi Whitaker in linguam Python, ex verſione Ada que ſeruatur in [mk270/whitakers-words](https://github.com/mk270/whitakers-words). Deinde ipſum vt codicem Python vſitatum denuo diſpoſui, cum eiſdem analyſibus, inuentis clarioribus et datis in XML; et poſtea lexicon creuit ex Lewis et Short, ex De Miguel et Echave-Sustaeta pro parte Hiſpanica, et ex indice verborum medii eui Latham.
+py-words voces Latinas flexas, et integras lineas Latinas, in formas ſuas et in articulos lexici reſoluit, ſignificationibus Anglice vel Hiſpanice redditis, et voces Latinas Anglicis vel Hiſpanicis reſpondentes inuenit. Ortum eſt ex opuſculo (program) *WORDS* Guillelmi Whitaker, fideliter in linguam Python tranſlato ex verſione Ada que in [mk270/whitakers-words](https://github.com/mk270/whitakers-words) ſeruatur. Deinde illud more Python vſitato denuo compoſui, eiſdem reſolutionibus (analyses) ſeruatis, inuentis clarius propoſitis, datis in XML poſitis; lexicon autem ex eo tempore auctum eſt ex Lewis et Short, ex De Miguel et Echave-Sustaeta pro parte Hiſpanica, et ex indice verborum medii eui Latham.
 
 <div class="buttons">
   <a class="button button-primary" href="{{ "/py-words/" | relative_url }}"><i class="fas fa-book-open" aria-hidden="true"></i> py-words in rete aperi</a>
@@ -36,17 +36,17 @@ Scribe *laudatus*, et py-words dicit quid eſſe poſſit:
     participle + est  3SG.PRF.PASS.IND
 </code></pre>
 
-Quiſque articulus oſtendit partes principales et grammaticam, notas etatis, frequentie et fontis inter vncos, ſignificationem, et omnes formas quas vox eſſe poteſt, radice a terminatione diſtincta, vocalibus longis notatis (*amīc-ōrum*, *am-ābat*). Analyſes abbreuiationibus Leipzig Glossing Rules ſcribuntur (`GEN.PL`, `2SG.PRF.ACT.IND`), et in feneſtra et in pagina interretiali quelibet nota et quelibet abbreuiatio, mure ſuper eam poſito, ſe ipſam explicat. Prefixa, ſuffixa et enclitica lineam propriam habent, et ſimiliter artificia quibus opus fuit vt vox inueniretur: orthographie medii eui (*michi*, *ecclesie*, *hystorie*), perfecta ſyncopata, due voces vt vna ſcripte. Vox cum errore ſcripta non perditur: inquiſitio approximata orthographias vna littera diſtantes temptat (*amcius* inuenit *amicus*).
+Quiſque articulus oſtendit partes principales et grammaticam, notas etatis, frequentie et fontis inter vncos, ſignificationem, et omnes formas quas vox eſſe poteſt, radice a terminatione diſtincta, vocalibus longis notatis (*amīc-ōrum*, *am-ābat*). Reſolutiones abbreuiationibus ſcribuntur quas Leipzig Glossing Rules preſcribunt (`GEN.PL`, `2SG.PRF.ACT.IND`), et in feneſtra et in pagina retis (web page) quelibet nota et quelibet abbreuiatio, mure ſuper eam poſito, ſe ipſam explicat. Prefixa, ſuffixa et enclitica ſuis queque lineis oſtenduntur, itemque artificia quibus opus fuit ad vocem inueniendam: orthographie medii eui (*michi*, *ecclesie*, *hystorie*), perfecta ſyncopata, due voces vt vna ſcripte. Vox mendoſe ſcripta non perit: inquiſitio approximata orthographias vna littera diſtantes temptat (*amcius* inuenit *amicus*).
 
-Inquiſitio etiam in partem contrariam procedit, a voce Anglica vel Hiſpanica ad Latinam. Feneſtra autem, terminale, linea mandatorum et pagina interretialis poſſunt, loco articulorum ipſius py-words, articulos [Logeion](https://logeion.uchicago.edu) oſtendere, quod dictionaria Latina Vniuerſitatis Chicagienſis complectitur (Lewis et Short, Gaffiot, Georges, Du Cange, DMLBS et alia). Logeion formas flexas non reſoluit; ideo py-words vocem primo reſoluit, et a Logeion lemmata eius petit.
+Inquiſitio etiam in partem contrariam procedit, a voce Anglica vel Hiſpanica ad Latinam. Feneſtra autem, feneſtra litteraria (terminal), linea mandatorum et pagina retis poſſunt, loco articulorum ipſius py-words, articulos [Logeion](https://logeion.uchicago.edu) oſtendere, quod dictionaria Latina Vniuerſitatis Chicagienſis complectitur (Lewis et Short, Gaffiot, Georges, Du Cange, DMLBS et alia). Logeion formas flexas non reſoluit; quare py-words vocem prius reſoluit, deinde lemmata eius a Logeion petit.
 
-## Programmata
+## Opuſcula
 
 Omnia eodem lexico, eiſdem optionibus et eadem hiſtoria inquiſitionum vtuntur.
 
 ### Feneſtra
 
-`words_gui.py` via vſitata eſt qua programma adhibetur: area inquiſitionis, directio (a Latino in Anglicum vel Hiſpanicum, vel e contrario), lingua ſignificationum, et inuenta, in quibus ictus muris in prima voce articuli, vel duplex ictus in quacumque voce, eam querit. Modum obſcurum habet, ductum auxilii, optiones et duos editores lexici. Ab editione 3.37 feneſtra per Qt facta eſt, ope PySide6; vbi PySide6 deeſt, feneſtra antiquior, per Tk facta, eius loco aperitur, et in optionibus vtralibet eligi poteſt.
+`words_gui.py` via vſitata eſt qua opuſculum adhibetur: area inquiſitionis, directio (a Latino in Anglicum vel Hiſpanicum, vel e contrario), lingua ſignificationum, et inuenta, in quibus ictus muris in prima voce articuli, vel duplex ictus in quacumque voce, eam querit. Modum obſcurum habet, ductum auxilii, optiones et duos editores lexici. Ab editione 3.37 feneſtra per Qt facta eſt, ope PySide6; vbi PySide6 deeſt, feneſtra antiquior, per Tk facta, eius loco aperitur, et in optionibus vtralibet eligi poteſt.
 
 <figure class="screenshot">
   <img src="{{ "/images/py-words/gui_la.webp" | relative_url }}" alt="Feneſtra py-words in modo obſcuro, articulos vocis perspicio oſtendens" loading="lazy">
@@ -55,78 +55,78 @@ Omnia eodem lexico, eiſdem optionibus et eadem hiſtoria inquiſitionum vtuntur
 
 ### Linea mandatorum
 
-`words.py` voces vt argumenta accipit (`python3 words.py rem acu tetigisti`), vel eas lineam poſt lineam in modo interlocutorio legit, vbi mandata vt `~E` directionem mutant et `~H` auxilium oſtendit. Faſciculos quoque legit, et inuenta eius in faſciculo ſeruari poſſunt.
+`words.py` voces vt argumenta accipit (`python3 words.py rem acu tetigisti`), vel eas lineam poſt lineam in modo interlocutorio legit, vbi mandata qualia ſunt `~E` directionem mutant et `~H` auxilium oſtendit. Faſciculos quoque legit, et inuenta eius in faſciculo ſeruari poſſunt.
 
 <figure class="screenshot">
   <img src="{{ "/images/py-words/cli_la.webp" | relative_url }}" alt="py-words in linea mandatorum" loading="lazy">
   <figcaption>Linea mandatorum, in modo interlocutorio.</figcaption>
 </figure>
 
-### Terminale, totum quadrum occupans
+### Feneſtra litteraria, totum quadrum occupans
 
-`words_tui.py` eſt feneſtra in terminali: linea ad querendum, inuenta infra, et claues functionum in vltima linea oſtenſe (F2 directionem mutat, F5 linguam ſignificationum, F6 linguam interfaciei, F8 ad Logeion tranſit). Nichil requirit niſi curses, quam bibliothecam Python in Linux et macOS habet.
+`words_tui.py` eſt feneſtra intra feneſtram litterariam: linea ad querendum, inuenta infra, et claues functionum in vltima linea oſtenſe (F2 directionem mutat, F5 linguam ſignificationum, F6 linguam faciei (interface), F8 ad Logeion tranſit). Nichil requirit niſi curses, quam bibliothecam Python in Linux et macOS habet.
 
 <figure class="screenshot">
-  <img src="{{ "/images/py-words/tui_la.webp" | relative_url }}" alt="py-words in terminali, totum quadrum occupans" loading="lazy">
-  <figcaption>Verſio terminalis totum quadrum occupans.</figcaption>
+  <img src="{{ "/images/py-words/tui_la.webp" | relative_url }}" alt="py-words in feneſtra litteraria, totum quadrum occupans" loading="lazy">
+  <figcaption>Verſio litteraria totum quadrum occupans.</figcaption>
 </figure>
 
-### Pagina interretialis
+### Pagina retis
 
-`words_web.py` paruum ſeruitrum interretiale in computatro incipit et nauigatrum ad id aperit. Pagina omnia habet que feneſtra, editoribus exceptis, et quelibet inquiſitio ſuam inſcriptionem habet, ita vt inter ſignacula ſeruari poſſit. Idem programma, in ſeruitro publico, eſt lexicon in rete: [py-words.uniandes.edu.co](https://py-words.uniandes.edu.co/), cum ſpeculo ad [nivaca.pythonanywhere.com](https://nivaca.pythonanywhere.com/). Ibi quiſque viſitator ſuas optiones et inquiſitiones priores habet, in cruſtulis (cookies) nauigatri ſui ſeruatas, numquam in ſeruitro.
+`words_web.py` in machina computatrice (computer) paruum miniſtrum retis (web server) excitat, et paginam eius in nauigatro aperit. Pagina omnia habet que feneſtra, editoribus exceptis, et quelibet inquiſitio ſuam inſcriptionem habet, ita vt inter ſignacula ſeruari poſſit. Idem opuſculum, apud miniſtrum publicum, eſt lexicon in rete: [py-words.uniandes.edu.co](https://py-words.uniandes.edu.co/), cum ſpeculo ad [nivaca.pythonanywhere.com](https://nivaca.pythonanywhere.com/). Ibi quiſque viſitator ſuas optiones et inquiſitiones priores habet, in cruſtulis (cookies) nauigatri ſui ſeruatas, numquam apud miniſtrum.
 
 <figure class="screenshot">
-  <img src="{{ "/images/py-words/web_la.webp" | relative_url }}" alt="Pagina interretialis py-words" loading="lazy">
-  <figcaption>Pagina interretialis, eadem que in rete eſt.</figcaption>
+  <img src="{{ "/images/py-words/web_la.webp" | relative_url }}" alt="Pagina retis py-words" loading="lazy">
+  <figcaption>Pagina retis, eadem que in rete eſt.</figcaption>
 </figure>
 
 ### In KRunner (KDE Plasma)
 
-[krunner-py-words](https://github.com/{{ site.github_username }}/krunner-py-words) (editio 1.1.4) lexicon in KRunner ponit, inſtrumentum quo in KDE Plasma 6 programmata aperiuntur. Scribe `pw` et vocem Latinam, vel integram lineam, et articuli dum ſcribis apparent, quiſque cum lemmate, ſignificatione et formis ſuis; `pw ~e friend` ab Anglico vel Hiſpanico in Latinum procedit. Clauis Enter inquiſitionem in feneſtra py-words aperit, et alie actiones inuenta exſcribunt vel inquiſitionem in rete aperiunt. Programma, lexico onerato, in memoria manet, ita vt quelibet inquiſitio celeris ſit. Optiones py-words ſequitur, et paruam feneſtram optionum propriam habet (`pw ?`), pro prefixo, linguis et numero inuentorum. In Fedora, faſciculus eius in [Copr](https://copr.fedorainfracloud.org/coprs/nivaca/krunner-py-words/) py-words ſecum affert.
+[krunner-py-words](https://github.com/{{ site.github_username }}/krunner-py-words) (editio 1.1.4) lexicon in KRunner ponit, inſtrumentum quo in KDE Plasma 6 opuſcula excitantur. Scribe `pw` et vocem Latinam, vel integram lineam, et articuli dum ſcribis apparent, quiſque cum lemmate, ſignificatione et formis ſuis; `pw ~e friend` ab Anglico vel Hiſpanico in Latinum procedit. Clauis Enter inquiſitionem in feneſtra py-words aperit; alie actiones inuenta exſcribunt vel inquiſitionem in rete aperiunt. Lexico ſemel onerato, opuſculum in memoria manet, ita vt quelibet inquiſitio celeriter fiat. Optiones py-words ſequitur, et paruam feneſtram optionum propriam habet (`pw ?`), in qua prefixum, lingue et numerus inuentorum ſtatuuntur. In Fedora, faſciculus eius in [Copr](https://copr.fedorainfracloud.org/coprs/nivaca/krunner-py-words/) py-words ſecum affert.
 
 ### In Android
 
-[py-words pro Android](https://github.com/{{ site.github_username }}/py-words-android) (editio 2.17) ipſum py-words in ſe continet, cum datis eius et Python 3.13 quo currit, ita vt in telephono ſine rete operetur. Per tabellam fons a telephono ad ſitum in rete transfertur, et rurſus ad telephonum; vterque eandem paginam oſtendit, et mutato fonte inquiſitio in quadro manet. Prima vice lexicon in telephono paucis momentis oneratur, poſtea celerius. Vox vel linea Latina ex quolibet programmate queri poteſt, eam eligendo et *Look up in py-words* premendo, vel textum cum programmate communicando. Programma lingua Kotlin ſcriptum eſt, cum Chaquopy, per quod Python currit, et Android 10 aut recentiorem in inſtrumento ARM 64 bitorum requirit. Inſtitui poteſt ex [editionibus eius in GitHub](https://github.com/{{ site.github_username }}/py-words-android/releases), per [Obtainium](https://github.com/ImranR98/Obtainium), vel ex meo repoſitorio F-Droid, [nivaca.codeberg.page/fdroid](https://nivaca.codeberg.page/fdroid/); omnes tres vie eodem faſciculo APK obſignato vtuntur, ita vt quelibet renouet quod per ceteras inſtitutum eſt.
+[py-words pro Android](https://github.com/{{ site.github_username }}/py-words-android) (editio 2.17) ipſum py-words in ſe continet, cum datis eius et Python 3.13, quo id agitur, ita vt in inſtrumento longinquiloquo (phone) ſine rete orbis terrarum (Internet) operetur. Per tabellam fons a longinquiloquo ad ſitum in rete transfertur, et rurſus ad longinquiloquum; vterque eandem paginam oſtendit, et mutato fonte inquiſitio in quadro manet. Prima vice lexicon in longinquiloquo paucis ſecundis oneratur, poſtea celerius. Vox vel linea Latina ex quolibet opuſculo queri poteſt, eam eligendo et *Look up in py-words* premendo, vel textum cum opuſculo communicando. Opuſculum lingua Kotlin ſcriptum eſt, adhibito Chaquopy, quo Python agitur, et Android 10 aut recentiorem in inſtrumento ARM 64 bitorum requirit. Inſtitui poteſt ex [editionibus eius in GitHub](https://github.com/{{ site.github_username }}/py-words-android/releases), per [Obtainium](https://github.com/ImranR98/Obtainium), vel ex meo repoſitorio F-Droid, [nivaca.codeberg.page/fdroid](https://nivaca.codeberg.page/fdroid/); omnes tres vie eodem faſciculo APK obſignato vtuntur, ita vt quelibet renouet quod per ceteras inſtitutum eſt.
 
 <figure class="screenshot phone">
-  <img src="{{ "/images/py-words/android.webp" | relative_url }}" alt="py-words pro Android, cum analyſi vocis arma et articulo DMLBS ex Logeion" loading="lazy">
+  <img src="{{ "/images/py-words/android.webp" | relative_url }}" alt="py-words pro Android, cum reſolutione vocis arma et articulo DMLBS ex Logeion" loading="lazy">
   <figcaption>py-words pro Android, cum Logeion vt fonte.</figcaption>
 </figure>
 
 ## Lingue
 
-Programmata Anglice, Hiſpanice vel Latine medii eui loquuntur: tabelle, nuntii, auxilium et optiones eorum, editores, et commentarii faſciculi configurationis. Lingua eligitur per bullam que notam eius oſtendit (EN, ES, LA), et electio pro omnibus programmatibus ſeruatur. Significationes ſunt Anglice vel Hiſpanice; cum interfacie Latina in altera harum duarum manent. Significationes Hiſpanice ex dictionariis Latino-Hiſpanicis De Miguel et Echave-Sustaeta ſumuntur vbicumque vocem habent, et cetere ex Anglico tranſlate ſunt. Alie lingue addi poſſunt, ſingulis faſciculis XML.
+Opuſcula Anglice, Hiſpanice vel Latine medii eui loquuntur: tabelle, nuntii, auxilium et optiones eorum, editores, et commentarii faſciculi configurationis. Lingua eligitur per bullam que notam eius oſtendit (EN, ES, LA), et electio omnibus opuſculis communis ſeruatur. Significationes Anglice vel Hiſpanice redduntur; facie Latina adhibita, in alterutra harum manent. Significationes Hiſpanice ex dictionariis Latino-Hiſpanicis De Miguel et Echave-Sustaeta ſumuntur, vbicumque ea vocem habent; cetere ex Anglicis tranſlate ſunt. Alie lingue addi poſſunt, ſingule ſingulis faſciculis XML.
 
 ## Lexicon
 
-Lexicon eſt faſciculus XML 93.373 articulorum, cuius flexiones, forme irregulares, affixa et vocales longe in faſciculis propriis ſeruantur. Ex his operibus venit:
+Lexicon eſt faſciculus XML 93.373 articulorum, cuius flexiones, forme irregulares, affixa et vocales longe in faſciculis propriis ſeruantur. Ex his operibus conflatum eſt:
 
-- *WORDS*, auctore Guillelmo Whitaker (1936–2010): analyſes, flexiones et articuli originales.
+- *WORDS*, auctore Guillelmo Whitaker (1936–2010): reſolutiones, flexiones et articuli originales.
 - R. E. Latham, *Revised Medieval Latin Word-List from British and Irish Sources* (1965): ſenſus medii eui, voces noue et orthographie varie.
 - J. Echave-Sustaeta, *Lengua latina. Vocabulario básico*: articuli correcti et additi, Anglice et Hiſpanice.
 - C. T. Lewis et C. Short, *A Latin Dictionary* (1879), ex Perseus Digital Library: 6.653 voces rare, 1.783 nomina propria, et definitiones Anglice 30.601 articulorum.
 - R. de Miguel et marchio de Morante, *Nuevo diccionario latino-español etimológico* (1867): 25.149 voces et nomina propria, et plereque ſignificationes Hiſpanice.
 - *Collatinus*, auctoribus Yves Ouvrard et Philippe Verkerk: vocales longe radicum et terminationum; ordo lectionum ſecundum frequentiam, ex numeris LASLA (Université de Liège), et lectio in contextu.
 
-Duo editores, alter in feneſtra, alter in terminali, articulos addunt, corrigunt et delent, et examinator data probat.
+Duo editores, alter in feneſtra, alter in feneſtra litteraria, articulos addunt, corrigunt et delent, et examinator data probat.
 
 ## Quomodo inſtituatur
 
 Omnes editiones obſignate ſunt, et in [GitHub](https://github.com/{{ site.github_username }}/py-words/releases) inueniuntur.
 
-| Syſtema | Quomodo |
+| Regimen (system) | Quomodo |
 |---|---|
-| Windows, macOS | inſtitutor in ipſo ſyſtemate ex fontibus factus, per `tools/bundle-installer.py` (README docet quomodo) |
+| Windows, macOS | inſtitutor in ipſo regimine ex fontibus factus, per `tools/bundle-installer.py` (README docet quomodo) |
 | Linux | inſtitutor (`.run`), vel AppImage, ambo cum proprio Python |
-| Quodlibet ſyſtema Linux | Flatpak, vnus faſciculus ſuper runtime KDE, quod Flatpak ex Flathub petit: `flatpak install --user py-words-v.VERSION.flatpak`, deinde `flatpak run io.github.nivaca.py-words` (addito `cli`, `tui` vel `web` pro ceteris programmatibus) |
+| Quodlibet regimen Linux | Flatpak, vnus faſciculus qui runtime KDE innititur, quod Flatpak ex Flathub petit: `flatpak install --user py-words-v.VERSION.flatpak`, deinde `flatpak run io.github.nivaca.py-words` (addito `cli`, `tui` vel `web` ad cetera opuſcula) |
 | Fedora | `sudo dnf copr enable nivaca/py-words`, deinde `sudo dnf install py-words` |
 | Debian, Ubuntu | faſciculus `.deb` obſignatus |
-| Android | programma, ex editionibus eius, per Obtainium vel ex F-Droid (vide ſupra) |
+| Android | opuſculum, ex editionibus eius, per Obtainium vel ex F-Droid (vide ſupra) |
 | Vbicumque eſt Python 3.13 | faſciculus zip, vel exemplar repoſitorii: `python3 words_gui.py` (cum PySide6 pro feneſtra), vel `uv run words_gui.py` |
 
-Inſtitutores et faſciculi locos in tabella applicationum et mandatum `py-words` addunt (`py-words` feneſtram aperit, `py-words cli amicus` vocem querit). Vt programma ex fontibus adhibeatur, nichil conſtruendum eſt: capſula ipſa eſt programma.
+Inſtitutores et faſciculi locos in tabella opuſculorum et mandatum `py-words` addunt (`py-words` feneſtram aperit, `py-words cli amicus` vocem querit). Vt opuſculum ex fontibus adhibeatur, nichil conſtruendum eſt: capſa ipſa eſt opuſculum.
 
-## De programmate ſcripta
+## De opuſculo ſcripta
 
 - Manuale vſuarii, in forma PDF: [Latine medii eui](https://github.com/{{ site.github_username }}/py-words/blob/main/docs/MANUAL_la.pdf), [Anglice](https://github.com/{{ site.github_username }}/py-words/blob/main/docs/MANUAL_en.pdf), [Hiſpanice](https://github.com/{{ site.github_username }}/py-words/blob/main/docs/MANUAL_es.pdf).
 - README, vbi omnia fuſius exponuntur: [Latine](https://github.com/{{ site.github_username }}/py-words/blob/main/README_la.md), [Anglice](https://github.com/{{ site.github_username }}/py-words/blob/main/README.md), [Hiſpanice](https://github.com/{{ site.github_username }}/py-words/blob/main/README_es.md).
@@ -138,20 +138,20 @@ Precipui gradus, a prima editione vſque ad preſentem. [Index mutationum](https
 
 <ul class="history">
   <li><span class="when">1.0</span><span>Prima editio publica: <i>WORDS</i> in Python, ex verſione eius Ada, cum datis in XML.</span></li>
-  <li><span class="when">1.4–1.6</span><span>Analyſes abbreuiationibus Leipzig Glossing Rules ſcripte; dialogus optionum; inquiſitiones ab vna ſeſſione in aliam memorie mandate.</span></li>
-  <li><span class="when">1.7, 1.8</span><span>Verſio terminalis totum quadrum occupans (<code>words_tui.py</code>) et pagina interretialis (<code>words_web.py</code>).</span></li>
-  <li><span class="when">2.0, 2.1</span><span>Significationes in aliis linguis quam Anglica, et totum lexicon et interfacies Hiſpanice.</span></li>
-  <li><span class="when">2.2–2.12</span><span>Modus obſcurus; lexicon in rete; inquiſitio approximata pro erroribus ſcribendi; ductus auxilii in quolibet programmate; feneſtra clarior.</span></li>
+  <li><span class="when">1.4–1.6</span><span>Reſolutiones abbreuiationibus Leipzig Glossing Rules ſcripte; feneſtrella (dialog) optionum; inquiſitiones ab vna ſeſſione in aliam memorie mandate.</span></li>
+  <li><span class="when">1.7, 1.8</span><span>Verſio litteraria totum quadrum occupans (<code>words_tui.py</code>) et pagina retis (<code>words_web.py</code>).</span></li>
+  <li><span class="when">2.0, 2.1</span><span>Significationes aliis linguis quam Anglica reddite; totum lexicon et facies Hiſpanice.</span></li>
+  <li><span class="when">2.2–2.12</span><span>Modus obſcurus; lexicon in rete; inquiſitio approximata ad mendas ſcribendi; ductus auxilii in quolibet opuſculo; feneſtra clarior.</span></li>
   <li><span class="when">2.13–2.15<br>Oct. MMXXVI</span><span>Initium repoſitorii. Lexicon cum Echave-Sustaeta et cum indice verborum medii eui Latham collatum: 44.380 articuli.</span></li>
   <li><span class="when">3.0<br>XXIII Oct.</span><span>Vocales longe, ex Collatino; plures orthographie medii eui; licentia nunc GNU GPL, verſio 3 aut poſterior.</span></li>
   <li><span class="when">3.2<br>XXV Oct.</span><span>Lewis et Short et De Miguel additi: 93.370 articuli, ſignificationibus Hiſpanicis ex De Miguel et Echave-Sustaeta denuo ſcriptis.</span></li>
-  <li><span class="when">3.5–3.10<br>Nou.</span><span>AppImage pro Linux; pagina interretialis in ſeruitro publico, optionibus cuiuſque viſitatoris in cruſtulis ſeruatis; faſciculus RPM obſignatus pro Fedora.</span></li>
-  <li><span class="when">3.17–3.23</span><span>Logeion vt alter fons, in omni programmate.</span></li>
-  <li><span class="when">3.26–3.29</span><span>Manuale Anglice, Hiſpanice et Latine medii eui; faſciculus <code>.deb</code>; lingua interfaciei in feneſtra principali; inſtitutores pro Windows, macOS et Linux.</span></li>
-  <li><span class="when">3.30, 3.31<br>XXII–XXIV Nou.</span><span>Omnes cuiuſque editionis faſciculi obſignati, cum ſummis probatoriis ſuis; vie ad programma pro Android habendum.</span></li>
-  <li><span class="when">3.32, 3.33<br>XXVI–XXVII Nou.</span><span>Aditus ad Logeion ex inſtitutore pro Windows reſtitutus; in pagina interretiali publica conſenſus de cruſtulis Vniuerſitatis de los Andes.</span></li>
+  <li><span class="when">3.5–3.10<br>Nou.</span><span>AppImage pro Linux; pagina retis apud miniſtrum publicum, optionibus cuiuſque viſitatoris in cruſtulis ſeruatis; faſciculus RPM obſignatus pro Fedora.</span></li>
+  <li><span class="when">3.17–3.23</span><span>Logeion alter fons, in omni opuſculo.</span></li>
+  <li><span class="when">3.26–3.29</span><span>Manuale Anglice, Hiſpanice et Latine medii eui; faſciculus <code>.deb</code>; lingua faciei in feneſtra principali eligenda; inſtitutores pro Windows, macOS et Linux.</span></li>
+  <li><span class="when">3.30, 3.31<br>XXII–XXIV Nou.</span><span>Omnes cuiuſque editionis faſciculi obſignati, cum ſummis probatoriis ſuis; vie ad opuſculum pro Android habendum.</span></li>
+  <li><span class="when">3.32, 3.33<br>XXVI–XXVII Nou.</span><span>Aditus ad Logeion ex inſtitutore pro Windows reſtitutus; in pagina retis publica conſenſus de cruſtulis Vniuerſitatis de los Andes.</span></li>
   <li><span class="when">3.34, 3.35<br>XXVIII Nou.</span><span>Lectiones vſitatiſſime primo loco, ex numeris LASLA, vt eis Collatinus vtitur; ſingula verba linee in contextu ſuo lecta; vocabularium textus; accentus, ſi placet. 93.373 articuli.</span></li>
   <li><span class="when">3.36<br>II Dec.</span><span>Editiones in GitHub tantum, iam ſine inſtitutoribus pro Windows et macOS (ex fontibus conſtruendis).</span></li>
-  <li><span class="when">3.37–3.40<br>II–III Dec.</span><span>Feneſtra et editor per Qt (PySide6) facta, antiquioribus per Tk factis vt ſubſidio et vt optione ſeruatis; inceptum (project) uv; monitum de cruſtulis (cookies) pagine publice iterum viſibile; Flatpak iterum.</span></li>
+  <li><span class="when">3.37–3.40<br>II–III Dec.</span><span>Feneſtra et editor per Qt (PySide6) facta, antiquioribus per Tk factis vt ſubſidio et vt optione ſeruatis; inceptum (project) uv; monitum de cruſtulis (cookies) pagine publice iterum oſtenſum; Flatpak reſtitutum.</span></li>
   <li><span class="when">3.41<br>IV Dec.</span><span>Nomen proprium (ID) Flatpak, nunc <code>io.github.nivaca.py-words</code>, vt Flathub poſtulat.</span></li>
 </ul>

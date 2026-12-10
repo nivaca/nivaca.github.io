@@ -15,7 +15,7 @@ py-slowdown reproduce audio más lento o más rápido sin cambiarle la altura. E
 </div>
 
 <dl class="facts">
-  <dt>Versión</dt><dd>2.3.0 (7 de diciembre de 2026); Slowdown para Android 2.2 (8 de diciembre de 2026)</dd>
+  <dt>Versión</dt><dd>2.3.1 (9 de diciembre de 2026); Slowdown para Android 2.2 (8 de diciembre de 2026)</dd>
   <dt>Programas</dt><dd>una ventana para Linux, Windows y macOS; una aplicación para Android</dd>
   <dt>Motor</dt><dd>la biblioteca Rubber Band, con su motor R3, el de mayor calidad</dd>
   <dt>Interfaz</dt><dd>inglés y español</dd>
@@ -101,4 +101,5 @@ Los pasos principales, desde la primera versión hasta la actual. El [registro d
   <li><span class="when">2.1.2; Android 1.9<br>1 dic.</span><span>Las versiones del programa y de la aplicación de Android, solo en GitHub.</span></li>
   <li><span class="when">2.2.0, 2.3.0<br>7 dic.</span><span>Archivo &gt; Abrir de YouTube, el audio de un video a partir de su enlace, con yt-dlp, también con la cuenta de Firefox o de Google Chrome; la extensión de Firefox «Abrir en py-slowdown», firmada por Mozilla; un enlace mandado a la ventana que ya está abierta.</span></li>
   <li><span class="when">Android 2.0–2.2<br>7–8 dic.</span><span>Abrir de YouTube, también desde Compartir en la app de YouTube, con yt-dlp dentro de la aplicación; AAC y Opus, decodificados por la aplicación misma, y descargas cinco veces más rápidas; Abrir una grabación reciente.</span></li>
+  <li><span class="when">2.3.1<br>9 dic.</span><span>El instalador para Linux y macOS, escrito en Python.</span></li>
 </ul>

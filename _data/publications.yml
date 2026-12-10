@@ -50,7 +50,7 @@
       details: translated by Andrea Lozano-Vásquez, Felipe Castañeda, Nicolás Vaughan and Liliana Sánchez, Bogotá, Ediciones Uniandes
       details_es: traducción de Andrea Lozano-Vásquez, Felipe Castañeda, Nicolás Vaughan y Liliana Sánchez, Bogotá, Ediciones Uniandes
       details_la: interpretibus Andrea Lozano-Vásquez, Felipe Castañeda, Nicolás Vaughan et Liliana Sánchez, Bogotá, Ediciones Uniandes
-      details_me: tranſlated by Andrea Lozano-Vásquez, Felipe Castañeda, Nicolás Vaughan and Liliana Sánchez, Bogotá, Ediciones Uniandes
+      details_me: ouerſet by Andrea Lozano-Vásquez, Felipe Castañeda, Nicolás Vaughan and Liliana Sánchez, Bogotá, Ediciones Uniandes
       doi: 10.51573/Andes.9789587985719.9789587985726
 
     - authors: Lou Burnard
@@ -59,7 +59,7 @@
       details: translated by Nicolás Vaughan, Marseille, OpenEdition Press
       details_es: traducción de Nicolás Vaughan, Marsella, OpenEdition Press
       details_la: interprete Nicolás Vaughan, Maſſilie, OpenEdition Press
-      details_me: tranſlated by Nicolás Vaughan, Marseille, OpenEdition Press
+      details_me: ouerſet by Nicolás Vaughan, Marseille, OpenEdition Press
       doi: 10.4000/books.oep.15662
 
     - authors: Felipe Castañeda, Andrea Lozano-Vásquez and Nicolás Vaughan (eds.)
@@ -80,12 +80,12 @@
       details: Scholastic Commentaries and Texts Archive, online
       details_es: Scholastic Commentaries and Texts Archive, en línea
       details_la: Scholastic Commentaries and Texts Archive, in rete
-      details_me: Scholastic Commentaries and Texts Archive, on þe net
+      details_me: Scholastic Commentaries and Texts Archive, on þe world-nette
       url: "https://scta.lombardpress.org/text?resourceid=http://scta.info/resource/b1-d3-qun"
       note: "Part of the [online critical edition of Wodeham's *Ordinatio*](/projects/)."
       note_es: "Parte de la [edición crítica en línea de la *Ordinatio* de Wodeham](/es/proyectos/)."
       note_la: "Pars [editionis critice *Ordinationis* Ade de Wodeham in rete](/la/incepta/)."
-      note_me: "A part of þe [critical edicioun on þe net of þe *Ordinatio* of Wodeham](/me/emprises/)."
+      note_me: "A deel of þe [critical edicioun on þe world-nette of þe *Ordinatio* of Wodeham](/me/emprises/)."
 
 - section: Book chapters
   items:
@@ -117,7 +117,7 @@
       details: translated by Nicolás Vaughan, Bogotá, Ediciones Uniandes, pp. 117–140
       details_es: traducción de Nicolás Vaughan, Bogotá, Ediciones Uniandes, pp. 117–140
       details_la: interprete Nicolás Vaughan, Bogotá, Ediciones Uniandes, pp. 117–140
-      details_me: tranſlated by Nicolás Vaughan, Bogotá, Ediciones Uniandes, pp. 117–140
+      details_me: ouerſet by Nicolás Vaughan, Bogotá, Ediciones Uniandes, pp. 117–140
       doi: 10.51573/andes.9789587988901.9789587988963.9789587988970
 
     - year: 2023
@@ -218,7 +218,7 @@
       in: the congress of the Société Internationale pour l'Étude de la Philosophie Médiévale (SIEPM)
       in_es: el congreso de la Société Internationale pour l'Étude de la Philosophie Médiévale (SIEPM)
       in_la: congreſſu Societatis Internationalis pro Studio Philoſophie Medii Eui (SIEPM)
-      in_me: þe parlement of þe Société Internationale pour l'Étude de la Philosophie Médiévale (SIEPM)
+      in_me: þe moot of þe Société Internationale pour l'Étude de la Philosophie Médiévale (SIEPM)
       url: https://hiw.kuleuven.be/siepm/siepm-2020
 
     - year: 2021
@@ -231,10 +231,10 @@
       details: online
       in_es: TUG 2021, el congreso anual del TeX Users Group
       in_la: TUG 2021, congreſſu annuo TeX Users Group
-      in_me: TUG 2021, þe ȝeerly parlement of þe TeX Users Group
+      in_me: TUG 2021, þe ȝeerly moot of þe TeX Users Group
       details_es: en línea
       details_la: in rete
-      details_me: on þe net
+      details_me: on þe world-nette
       url: https://tug.org/tug2021/
 
     - year: 2018
