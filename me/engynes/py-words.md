@@ -16,7 +16,7 @@ py-words vnbyndeþ bowed Latyn wordes, and hoole lynes of Latyn, into hir ſhape
 </div>
 
 <dl class="facts">
-  <dt>Verſioun</dt><dd>3.42 (þe .x. day of Decembre, .mmxxvi.)</dd>
+  <dt>Verſioun</dt><dd>3.43 (þe .x. day of Decembre, .mmxxvi.)</dd>
   <dt>Craftes</dt><dd>a wyndowe, þe heſte-lyne, þe ende-ſtede þat filleþ al þe ſhewe-glas, a leef of þe webbe; alſo in KRunner and on Android</dd>
   <dt>Word-hoord</dt><dd>93,373 heed-wordes, wiþ meenynges in modern Engliſſh and in Spaigniſſh</dd>
   <dt>Face</dt><dd>Engliſſh, Spaigniſſh and Latyn of þe Middel Elde</dd>
@@ -86,7 +86,7 @@ Alle þei deelen þe ſame word-hoord, þe ſame ſettynges and þe ſame tale o
 
 ### On Android
 
-[py-words for Android](https://github.com/{{ site.github_username }}/py-words-android) (verſioun 2.18) bereþ py-words itſelf, wiþ his tellynges and a Python 3.13 for to rennen it, ſo þat it werkeþ on þe fer-ſpekere wiþouten þe world-nette. A cheſynge-rewe ſhifteþ þe ſpryng to þe webbe-ſtede on þe world-nette, and aȝeyn; boþe ſhewen þe ſame leef, and whan þe ſpryng is ſhifted þe ſekynge dwelleþ on þe ſhewe-glas. Þe firſte tyme it nedeþ a fewe ſecoundes er þe word-hoord be laden on þe fer-ſpekere, and laſſe afterward. A word or a lyne of Latyn may be ſouȝt from any craft, by merkynge it and cheſynge *Look up in py-words*, or by ſendynge þe writynge to þe craft. Þe craft is writen in Kotlin, wiþ Chaquopy for to rennen Python, and nedeþ Android 10 or later on an ARM tole of 64 bits. It may be ſet vp from hiſe [forþ-ſendynges on GitHub](https://github.com/{{ site.github_username }}/py-words-android/releases), wiþ [Obtainium](https://github.com/ImranR98/Obtainium), or from myn owene F-Droid hoord, [nivaca.codeberg.page/fdroid](https://nivaca.codeberg.page/fdroid/); alle þre brouken þe ſame ytokned APK, ſo þat any oon of hem neweþ þat which þe oþere ſette vp.
+[py-words for Android](https://github.com/{{ site.github_username }}/py-words-android) (verſioun 2.19) bereþ py-words itſelf, wiþ his tellynges and a Python 3.13 for to rennen it, ſo þat it werkeþ on þe fer-ſpekere wiþouten þe world-nette. A cheſynge-rewe ſhifteþ þe ſpryng to þe webbe-ſtede on þe world-nette, and aȝeyn; boþe ſhewen þe ſame leef, and whan þe ſpryng is ſhifted þe ſekynge dwelleþ on þe ſhewe-glas. Þe firſte tyme it nedeþ a fewe ſecoundes er þe word-hoord be laden on þe fer-ſpekere, and laſſe afterward. A word or a lyne of Latyn may be ſouȝt from any craft, by merkynge it and cheſynge *Look up in py-words*, or by ſendynge þe writynge to þe craft. Þe craft is writen in Kotlin, wiþ Chaquopy for to rennen Python, and nedeþ Android 10 or later on an ARM tole of 64 bits. It may be ſet vp from hiſe [forþ-ſendynges on GitHub](https://github.com/{{ site.github_username }}/py-words-android/releases), wiþ [Obtainium](https://github.com/ImranR98/Obtainium), or from myn owene F-Droid hoord, [nivaca.codeberg.page/fdroid](https://nivaca.codeberg.page/fdroid/); alle þre brouken þe ſame ytokned APK, ſo þat any oon of hem neweþ þat which þe oþere ſette vp.
 
 <figure class="screenshot phone">
   <img src="{{ "/images/py-words/android.webp" | relative_url }}" alt="py-words for Android, wiþ þe vnbyndynge of arma and þe heed-word of þe DMLBS from Logeion" loading="lazy">
