@@ -15,7 +15,7 @@ py-pdftools beteþ PDF writtes. It biwriteþ hem and hydeþ þat which ſhal nat
 </div>
 
 <dl class="facts">
-  <dt>Verſioun</dt><dd>1.53.0 (þe .x. day of Decembre, .mmxxvi.)</dd>
+  <dt>Verſioun</dt><dd>1.54.0 (þe .xi. day of Decembre, .mmxxvi.)</dd>
   <dt>Craftes</dt><dd>a wyndowe (<code>py-pdftools-gui</code>) and an heſte-lyne (<code>py-pdftools</code>)</dd>
   <dt>Face</dt><dd>Engliſſh and Spaigniſſh</dd>
   <dt>Writen in</dt><dd>Python, wiþ PyMuPDF, pikepdf, reportlab and PySide6 (Qt)</dd>
@@ -159,4 +159,5 @@ py-pdftools is yong: his firſte verſioun cam forþ þe .xviiii. day of Nouembr
   <li><span class="when">1.49.0–1.51.0<br>.iiii.–.v. Dec.</span><span>Writtes for ſtampynge (PDF/X) kepen hir biwritynges apart, and ſhiftes to hir leues axen firſt; Apply redactions dooþ awey þe writynge vnder þe hydynge-merkes in þe writ þat is open, wiþ Undo; a tellynge doun er þe eekynge of Firefox open a PDF; liȝt-takynge doon awey.</span></li>
   <li><span class="when">1.52.0<br>.viiii. Dec.</span><span>Settings &gt; Scrolling: þe ſpede and þe glydynge of þe whele of þe mous, þat may goon þe faſter whan men turne it faſt, and of þe touchpad, þat may glyde forþ after þe fyngres ben lift; þe whele at his riȝt ſpede on Wayland.</span></li>
   <li><span class="when">1.53.0<br>.x. Dec.</span><span>Þe ſikerneſſe of it ſouȝt þurgh: writtes turned into PDF mowe no lenger rede oþere writtes ne þe world-nette, þe eekynge of Firefox takeþ oonly trewe PDF, derne wordes ſtonden nat on þe heſte-lyne, writtes þat ben kept holden hir leue as it was, and þe text of a writ is euere ſhewed as pleyn text.</span></li>
+  <li><span class="when">1.54.0<br>.xi. Dec.</span><span>Settings &gt; Documents &gt; Default tool, þe tole wiþ which a writ openeþ, and to which Escape gooþ aȝeyn; text choſen in þe riȝte rewe on leues kept on hir ſide, as leues taken by liȝt wiþ OCR ofte ben; bettre eft-writtes for ſmale ſhewe-glaſſes of ſwiche leues.</span></li>
 </ul>

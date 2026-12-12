@@ -15,7 +15,7 @@ py-pdftools volumina PDF tractat. Ea annotat et expungit, titulos paginarum, cap
 </div>
 
 <dl class="facts">
-  <dt>Editio</dt><dd>1.53.0 (die X menſis Decembris anni MMXXVI)</dd>
+  <dt>Editio</dt><dd>1.54.0 (die XI menſis Decembris anni MMXXVI)</dd>
   <dt>Programmata</dt><dd>feneſtra (<code>py-pdftools-gui</code>) et linea mandatorum (<code>py-pdftools</code>)</dd>
   <dt>Facies</dt><dd>Anglica et Hiſpanica</dd>
   <dt>Scriptum</dt><dd>lingua Python, cum PyMuPDF, pikepdf, reportlab et PySide6 (Qt)</dd>
@@ -159,4 +159,5 @@ py-pdftools recens eſt: prima eius editio die XIX menſis Nouembris anni MMXXVI
   <li><span class="when">1.49.0–1.51.0<br>IV–V Dec.</span><span>Volumina prelo deſtinata (PDF/X) annotationes ſeorſum ſeruantia, et interrogatio antequam pagine eorum mutentur; Apply redactions, mandatum quod textum ſub ſignis in ipſo volumine aperto tollit, cum Undo; numeratio retrograda antequam additamentum Firefox PDF aperiat; PDF ex inſtrumento quod paginas in imagines transfert factum, ſublatum.</span></li>
   <li><span class="when">1.52.0<br>IX Dec.</span><span>Settings &gt; Scrolling: velocitas et lapſus rote muris, que celerius ire poteſt cum cito voluitur, et tabule tactilis, que etiam digitis remotis labi pergere poteſt; rota in Wayland iuſta velocitate.</span></li>
   <li><span class="when">1.53.0<br>X Dec.</span><span>Securitas eius recognita: volumina in PDF conuerſa alia volumina vel rete legere iam non poſſunt, additamentum Firefox ſola vera volumina PDF admittit, verba arcana extra lineam mandatorum manent, volumina conſeruata iura ſua retinent, et textus voluminis ſemper vt textus ſimplex oſtenditur.</span></li>
+  <li><span class="when">1.54.0<br>XI Dec.</span><span>Settings &gt; Documents &gt; Default tool, inſtrumentum quo volumen aperitur et ad quod Escape redit; textus iuſto ordine eligitur in paginis in latus conſeruatis, vt ſepe pagine luce capte cum OCR; meliora exemplaria pro paruis feneſtris ex paginis luce captis cum OCR.</span></li>
 </ul>

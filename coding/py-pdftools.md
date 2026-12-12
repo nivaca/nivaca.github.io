@@ -15,7 +15,7 @@ py-pdftools edits PDF documents. It annotates and redacts them, changes their pa
 </div>
 
 <dl class="facts">
-  <dt>Version</dt><dd>1.53.0 (10 December 2026)</dd>
+  <dt>Version</dt><dd>1.54.0 (11 December 2026)</dd>
   <dt>Programs</dt><dd>a window (<code>py-pdftools-gui</code>) and a command line (<code>py-pdftools</code>)</dd>
   <dt>Interface</dt><dd>English and Spanish</dd>
   <dt>Written in</dt><dd>Python, with PyMuPDF, pikepdf, reportlab and PySide6 (Qt)</dd>
@@ -159,4 +159,5 @@ py-pdftools is young: its first version came out on 19 November 2026. The main s
   <li><span class="when">1.49.0–1.51.0<br>4–5 Dec.</span><span>Files for print (PDF/X) keep their annotations apart, and changes to their pages ask first; Apply redactions removes the text under the marks in the document open, with Undo; a countdown before the Firefox extension opens a PDF; scanning removed.</span></li>
   <li><span class="when">1.52.0<br>9 Dec.</span><span>Settings &gt; Scrolling: the speed and glide of the mouse wheel, which can speed up when it turns fast, and of the touchpad, which can glide on after the fingers leave it; the wheel at its right speed on Wayland.</span></li>
   <li><span class="when">1.53.0<br>10 Dec.</span><span>A review of its safety: documents turned into PDF can no longer read other files or the network, the Firefox extension takes only real PDFs, passwords stay off the command line, saved files keep their permissions, and the text of a document is always shown as plain text.</span></li>
+  <li><span class="when">1.54.0<br>11 Dec.</span><span>Settings &gt; Documents &gt; Default tool, the one a document opens with and Escape goes back to; text selected in the right order on pages stored on their side, as scans with OCR often are; better copies for small screens of scans with OCR.</span></li>
 </ul>
