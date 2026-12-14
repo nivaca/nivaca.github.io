@@ -10,7 +10,7 @@ y el Visual Studio Marketplace para la extensión Schematron Validator) y la esc
   me/glee.md);
 - el recuadro de datos de las páginas de detalle (coding/*.md y sus pares
   en es/, la/ y me/), con la fecha de la versión;
-- las menciones «(version X)», «(versión X)», «(editio X)», «(verſioun X)»
+- las menciones “(version X)”, “(versión X)”, “(editio X)”, “(verſioun X)”
   que siguen a un enlace a un repositorio en esas páginas.
 
 No escribe prosa: si a la historia de una página de detalle le falta la
@@ -62,7 +62,7 @@ USER_AGENT = "site-version-updater"
 # El enlace a un repositorio, tal como se escribe en las páginas (con las
 # variables de Liquid del sitio).
 REPO_LINK = r"https://github\.com/\{\{ site\.github_username \}\}/([A-Za-z0-9._-]+?)"
-# La línea empieza por la versión («v1.2 · …»); antes llevaba el año delante.
+# La línea empieza por la versión (“v1.2 · …”); antes llevaba el año delante.
 ROLE_LINE = re.compile(r'(<p class="project-role">(?:[^<]*?· )?v)([0-9][0-9.]*)( ·.*?</p>)')
 FACTS = re.compile(r"(<dt>(?:Version|Versión|Editio|Verſioun)</dt><dd>)(.*?)(</dd>)")
 FACT_PART = re.compile(r"^(?P<label>.*?)(?P<ver>\d+(?:\.\d+)+)(?P<rest>\s*\((?P<date>[^)]*)\))$")
@@ -173,10 +173,10 @@ def fetch_latest(repo: str, owner_gh: str) -> Latest:
 
     # GitHub no siempre pone primero la más nueva: se toma la versión más alta.
     gh_rel = gh_json(f"repos/{owner_gh}/{repo}/releases?per_page=20") or []
-    # La lista puede tardar en mostrar una versión recién publicada; «latest» no.
+    # La lista puede tardar en mostrar una versión recién publicada; “latest” no.
     if latest_rel := gh_json(f"repos/{owner_gh}/{repo}/releases/latest"):
         gh_rel = [latest_rel] + gh_rel
-    # «latest» suele estar también en la lista: cada release cuenta una vez.
+    # “latest” suele estar también en la lista: cada release cuenta una vez.
     seen: set[str] = set()
     for r in gh_rel:
         if r["tag_name"] in seen:
@@ -427,7 +427,7 @@ def main() -> int:
         en_text = files[str(langs["en"].relative_to(ROOT))] if "en" in langs else ""
         # Las partes del recuadro, en el orden de la página en inglés: la
         # primera es el programa de la página; las demás se reconocen por el
-        # texto de los enlaces (p. ej. «Slowdown for Android»).
+        # texto de los enlaces (p. ej. “Slowdown for Android”).
         links = {txt: repo for txt, repo in LINK_TEXT.findall(en_text)}
         facts = FACTS.search(en_text)
         part_repos = []
