@@ -12,7 +12,7 @@ Estos programas nacieron de tocar música: aprender una pieza de oído, afinar, 
   <li class="project" id="py-slowdown">
     <h3><a href="https://github.com/{{ site.github_username }}/py-slowdown">py-slowdown</a></h3>
     <p class="project-tagline">Reproducir música más lenta o más rápida sin cambiarle la altura</p>
-    <p class="project-role">v2.3.1 · <span class="project-tags"><abbr title="en una ventana">GUI</abbr> · Android · Firefox</span> · <a href="https://github.com/{{ site.github_username }}/py-slowdown">GitHub</a></p>
+    <p class="project-role">v2.4.0 · <span class="project-tags"><abbr title="en una ventana">GUI</abbr> · Android · Firefox</span> · <a href="https://github.com/{{ site.github_username }}/py-slowdown">GitHub</a></p>
     <p>Toca música más lenta o más rápida sin cambiarle la altura, para estudiar una pieza y aprenderla de oído. Tiene bucles, halla la nota de un pasaje, hace la cuenta previa y abre el audio de los videos de YouTube (también desde Firefox, con una extensión propia); su versión para Android abre los mismos archivos.</p>
     <p><a class="button button-primary" href="{{ "/es/programacion/py-slowdown/" | relative_url }}"><i class="fas fa-info-circle" aria-hidden="true"></i> Más información</a></p>
   </li>
@@ -48,7 +48,7 @@ Estos programas nacieron de tocar música: aprender una pieza de oído, afinar, 
   <li class="project" id="py-record">
     <h3><a href="https://github.com/{{ site.github_username }}/py-record">py-record</a></h3>
     <p class="project-tagline">Grabar música en Android tal como llega, sin efectos</p>
-    <p class="project-role">v1.0 · <span class="project-tags">Android</span> · <a href="https://github.com/{{ site.github_username }}/py-record">GitHub</a></p>
+    <p class="project-role">v1.1 · <span class="project-tags">Android</span> · <a href="https://github.com/{{ site.github_username }}/py-record">GitHub</a></p>
     <p>Una aplicación de Android que graba música con el micrófono del teléfono, o con uno conectado, en WAV o en FLAC sin pérdida, sin ganancia automática, sin efectos y sin compresión.</p>
     <details>
       <summary>Leer más</summary>

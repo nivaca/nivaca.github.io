@@ -15,7 +15,7 @@ py-pdftools volumina PDF tractat. Ea annotat et expungit, titulos paginarum, cap
 </div>
 
 <dl class="facts">
-  <dt>Editio</dt><dd>1.54.0 (die XI menſis Decembris anni MMXXVI)</dd>
+  <dt>Editio</dt><dd>1.57.1 (die XIII menſis Decembris anni MMXXVI)</dd>
   <dt>Programmata</dt><dd>feneſtra (<code>py-pdftools-gui</code>) et linea mandatorum (<code>py-pdftools</code>)</dd>
   <dt>Facies</dt><dd>Anglica et Hiſpanica</dd>
   <dt>Scriptum</dt><dd>lingua Python, cum PyMuPDF, pikepdf, reportlab et PySide6 (Qt)</dd>

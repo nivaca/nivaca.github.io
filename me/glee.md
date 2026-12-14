@@ -12,7 +12,7 @@ description: "Craftes of Nicolás Vaughan for gleemen and for ſwough: to pleye 
   <li class="project" id="py-slowdown">
     <h3><a href="https://github.com/{{ site.github_username }}/py-slowdown">py-slowdown</a></h3>
     <p class="project-tagline">To pleyen glee more ſlowe or more ſwifte wiþouten ſhiftynge þe heiȝte of þe ſwough</p>
-    <p class="project-role">v2.3.1 · <span class="project-tags"><abbr title="in a wyndowe">GUI</abbr> · Android · Firefox</span> · <a href="https://github.com/{{ site.github_username }}/py-slowdown">GitHub</a></p>
+    <p class="project-role">v2.4.0 · <span class="project-tags"><abbr title="in a wyndowe">GUI</abbr> · Android · Firefox</span> · <a href="https://github.com/{{ site.github_username }}/py-slowdown">GitHub</a></p>
     <p>Pleyeþ glee more ſlowe or more ſwifte wiþouten ſhiftynge þe heiȝte of þe ſwough, for to pleyen a ſong ofte ouer and lernen it by ere. It haþ rynges, fyndeþ þe note of a ſtrecche, telleþ beetes er þe glee bigynne, openeþ þe ſwough of quik-ſiȝtes of YouTube (eek from Firefox, wiþ an eekynge of his owene), and haþ a ſhap for Android þat openeþ þe ſame writtes.</p>
     <p><a class="button button-primary" href="{{ "/me/engynes/py-slowdown/" | relative_url }}"><i class="fas fa-info-circle" aria-hidden="true"></i> More þerof</a></p>
   </li>
@@ -48,7 +48,7 @@ description: "Craftes of Nicolás Vaughan for gleemen and for ſwough: to pleye 
   <li class="project" id="py-record">
     <h3><a href="https://github.com/{{ site.github_username }}/py-record">py-record</a></h3>
     <p class="project-tagline">To taken glee on Android as it comeþ, wiþouten any ſwough-ſhiftynge</p>
-    <p class="project-role">v1.0 · <span class="project-tags">Android</span> · <a href="https://github.com/{{ site.github_username }}/py-record">GitHub</a></p>
+    <p class="project-role">v1.1 · <span class="project-tags">Android</span> · <a href="https://github.com/{{ site.github_username }}/py-record">GitHub</a></p>
     <p>A craft for Android þat takeþ glee from þe ſwough-taker of þe fer-ſpekere, or from oon knyt þerto, in WAV or in FLAC þat leſeþ noþing, wiþouten ſtrengþynge of þe ſwough by itſelf, wiþouten ſwough-ſhiftynges and wiþouten þryngynge togidre.</p>
     <details>
       <summary>Rede more</summary>

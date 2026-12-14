@@ -15,7 +15,7 @@ py-pdftools beteþ PDF writtes. It biwriteþ hem and hydeþ þat which ſhal nat
 </div>
 
 <dl class="facts">
-  <dt>Verſioun</dt><dd>1.54.0 (þe .xi. day of Decembre, .mmxxvi.)</dd>
+  <dt>Verſioun</dt><dd>1.57.1 (þe .xiii. day of Decembre, .mmxxvi.)</dd>
   <dt>Craftes</dt><dd>a wyndowe (<code>py-pdftools-gui</code>) and an heſte-lyne (<code>py-pdftools</code>)</dd>
   <dt>Face</dt><dd>Engliſſh and Spaigniſſh</dd>
   <dt>Writen in</dt><dd>Python, wiþ PyMuPDF, pikepdf, reportlab and PySide6 (Qt)</dd>
