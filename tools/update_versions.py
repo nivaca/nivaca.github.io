@@ -15,12 +15,20 @@ y el Visual Studio Marketplace para la extensión Schematron Validator) y la esc
 
 No escribe prosa: si a la historia de una página de detalle le falta la
 versión nueva, o si la descripción de una entrada puede haber quedado
-atrás, lo avisa para que se corrija a mano. Tampoco hace commit ni push.
+atrás, lo avisa para que se corrija a mano.
+
+Después construye el sitio con Jekyll, para ver que sigue compilando, y
+hace commit y push de las páginas cambiadas; GitHub Actions publica el
+sitio a partir del push. --no-push se queda en el commit, y --no-commit
+solo escribe las páginas, como antes.
 """
 
 import argparse
 import json
 import re
+import shlex
+import shutil
+import time
 import subprocess
 import sys
 import urllib.error
@@ -37,7 +45,12 @@ HELP = """\
 Update the version numbers of the Coding page and its detail pages, in
 English, Spanish, Latin and Middle English, from the latest releases on GitHub (and the
 Visual Studio Marketplace for Schematron Validator).
-Nothing is committed: check the result with `git diff`.
+
+Then it builds the site with Jekyll (`bundle exec jekyll build`), commits
+the pages it changed, and pushes them; GitHub Actions publishes the site
+from the push. Version edits already in those pages, not yet committed,
+go into the same commit. --no-push stops after the commit, --no-commit
+after writing the pages, and --dry-run writes nothing.
 
 --add-repo and --remove-repo change which repositories are checked (kept
 in tools/update_versions.json) and do nothing else."""
@@ -338,6 +351,96 @@ def covered_by_history(text: str, version: str) -> bool:
     return False
 
 
+# --- Construir, commit y push --------------------------------------------------
+
+def run(cmd: list[str]) -> int:
+    """Corre una orden en la raíz del sitio, mostrándola y con su salida tal cual."""
+    print("$ " + shlex.join(cmd), flush=True)
+    return subprocess.run(cmd, cwd=ROOT).returncode
+
+
+def git_out(*args: str) -> str:
+    # La salida de git, sin mostrarla; vacía si git falla.
+    r = subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True)
+    return r.stdout.strip() if r.returncode == 0 else ""
+
+
+def pending_pages(pages: list[str]) -> list[str]:
+    """Las páginas del script con cambios sin commit (git status)."""
+    dirty = set(git_out("diff", "--name-only", "HEAD").splitlines())
+    return [rel for rel in pages if rel in dirty]
+
+
+def committed_summary(pages: list[str], names: dict[str, str]) -> list[str]:
+    """“py-x 1.2” por cada versión que cambia respecto de HEAD, en las páginas inglesas."""
+    found: dict[str, str] = {}
+
+    def versions(rel: str, text: str) -> dict[str, str]:
+        # Nombre visible → versión, de las tres partes que el script escribe.
+        out = {}
+        for m in ROLE_LINE.finditer(text):
+            if repo := role_repo(m.group(0)):
+                out[names.get(repo, repo)] = m.group(2)
+        if f := FACTS.search(text):
+            ref = front_matter(text, "ref") or rel
+            for i, part in enumerate(f.group(2).split("; ")):
+                if pm := FACT_PART.match(part):
+                    out[names.get(ref, ref) if i == 0 else pm.group("label").strip()] = pm.group("ver")
+        for m in PROSE.finditer(text):
+            out[m.group("name")] = m.group("ver")
+        return out
+
+    # Only the English pages: the other languages carry the same numbers.
+    for rel in pages:
+        if rel not in EN_LIST_PAGES and not rel.startswith(DETAIL_DIRS["en"] + "/"):
+            continue
+        old = versions(rel, git_out("show", f"HEAD:{rel}"))
+        for name, ver in versions(rel, (ROOT / rel).read_text(encoding="utf-8")).items():
+            if old.get(name) not in (None, ver):
+                found[name] = ver
+    return [f"{n} {v}" for n, v in found.items()]
+
+
+def publish(pages: list[str], names: dict[str, str], push: bool) -> int:
+    """Construye el sitio, hace commit de las páginas y, si se pide, push."""
+    # Jekyll first: a page that no longer builds is never committed.
+    print("\n==> Build the site")
+    if run(["bundle", "exec", "jekyll", "build"]) != 0:
+        print("error: the site does not build; nothing committed (the pages stay written)", file=sys.stderr)
+        return 1
+
+    print("\n==> Commit")
+    summary = committed_summary(pages, names)
+    message = "Coding page: update versions" + (f" ({', '.join(summary)})" if summary else "")
+    if run(["git", "add", "--", *pages]) != 0 or run(["git", "commit", "-q", "-m", message]) != 0:
+        print("error: the commit failed", file=sys.stderr)
+        return 1
+    print(git_out("log", "--oneline", "-1"))
+    if not push:
+        print("\nNot pushed (--no-push): `git push` publishes it.")
+        return 0
+
+    print("\n==> Push")
+    if run(["git", "push"]) != 0:
+        print("error: the push failed; the commit is kept, `git push` tries again", file=sys.stderr)
+        return 1
+    # GitHub Actions publica el sitio. Su ejecución tarda unos segundos en
+    # aparecer: se busca la de este commit, no la anterior.
+    url, head = "", git_out("rev-parse", "HEAD")
+    for _ in range(10 if shutil.which("gh") else 0):
+        r = subprocess.run(["gh", "run", "list", "--workflow", "pages.yml", "--limit", "5",
+                            "--json", "url,headSha"], cwd=ROOT, capture_output=True, text=True)
+        try:
+            url = next((x["url"] for x in json.loads(r.stdout or "[]") if x["headSha"] == head), "")
+        except json.JSONDecodeError:
+            break
+        if url:
+            break
+        time.sleep(2)
+    print("\nPushed. GitHub Actions now publishes the site" + (f": {url}" if url else "."))
+    return 0
+
+
 @dataclass
 class Change:
     name: str
@@ -349,6 +452,10 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=HELP, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("-n", "--dry-run", action="store_true",
                     help="only report what would change; write nothing")
+    ap.add_argument("--no-commit", action="store_true",
+                    help="write the pages, but do not build, commit or push")
+    ap.add_argument("--no-push", action="store_true",
+                    help="build and commit, but do not push")
     ap.add_argument("--add-repo", action="append", default=[], metavar="REPO",
                     help="also check REPO (on GitHub); can be repeated")
     ap.add_argument("--remove-repo", action="append", default=[], metavar="REPO",
@@ -356,6 +463,15 @@ def main() -> int:
     ap.add_argument("repos", nargs="*", metavar="REPO",
                     help="check only these repositories (default: every one on the pages)")
     args = ap.parse_args()
+    publishing = not (args.dry_run or args.no_commit or args.add_repo or args.remove_repo)
+
+    # Antes de leer las páginas, traer lo que haya en GitHub, para que el
+    # push no choque después con commits hechos en otra máquina.
+    if publishing:
+        print("==> Bring the site up to date with GitHub")
+        if run(["git", "pull", "--ff-only", "--quiet"]) != 0:
+            print("error: `git pull --ff-only` failed; nothing changed", file=sys.stderr)
+            return 1
 
     owner_gh = site_config()
     files = {rel: (ROOT / rel).read_text(encoding="utf-8") for rel in LIST_PAGES}
@@ -460,10 +576,12 @@ def main() -> int:
             text = PROSE.sub(lambda m: m.group(1) + bump(m.group(3), m.group("ver")) + m.group(5), text)
             files[rel] = text
 
-            # La historia es prosa: solo se avisa.
-            main = latest.get(ref)
-            if main and main.version and ref in changes and not covered_by_history(text, main.version):
-                warnings.append(f"{rel}: the history has no line for {main.version}; add it by hand")
+            # La historia es prosa: solo se avisa. Se mira la versión del
+            # recuadro, sea de esta pasada o escrita antes sin su línea.
+            f = FACTS.search(text)
+            pm = FACT_PART.match(f.group(2).split("; ")[0]) if f else None
+            if pm and not covered_by_history(text, pm.group("ver")):
+                warnings.append(f"{rel}: the history has no line for {pm.group('ver')}; add it by hand")
 
     # --- Informe ---
     width = max((len(names.get(r, r)) for r in repos), default=10)
@@ -489,18 +607,27 @@ def main() -> int:
             print(f"check:   {c.name}: does its description on the Coding or audio page still fit {c.new}?")
 
     changed = [rel for rel in files if files[rel] != original[rel]]
-    if not changed:
+    # Edits of the pages not yet committed (an earlier run with --no-commit,
+    # or by hand) go into the same commit.
+    earlier = [rel for rel in pending_pages(list(files)) if rel not in changed]
+    if not changed and not (publishing and earlier):
         print("\nEverything is up to date.")
+        if earlier:
+            print("Not committed yet: " + ", ".join(earlier))
         return 0
     if args.dry_run:
         print("\nWould change: " + ", ".join(changed))
-    else:
+    elif changed:
         for rel in changed:
             (ROOT / rel).write_text(files[rel], encoding="utf-8")
         print("\nChanged: " + ", ".join(changed))
-    summary = ", ".join(f"{c.name} {c.new}" for c in changes.values())
-    print(f"\nSuggested commit message:\n  Coding page: update versions ({summary})")
-    return 0
+    if not publishing:
+        summary = ", ".join(f"{c.name} {c.new}" for c in changes.values())
+        print(f"\nSuggested commit message:\n  Coding page: update versions ({summary})")
+        return 0
+    if earlier:
+        print("Also committed, edited before this run: " + ", ".join(earlier))
+    return publish(changed + earlier, names, push=not args.no_push)
 
 
 if __name__ == "__main__":
