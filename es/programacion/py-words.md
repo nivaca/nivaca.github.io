@@ -155,4 +155,5 @@ Los pasos principales, desde la primera versión hasta la actual. El [registro d
   <li><span class="when">3.37–3.40<br>2–3 dic.</span><span>La ventana y el editor, hechos con Qt (PySide6), con los anteriores en Tk como reserva y como opción en los ajustes; un proyecto de uv; el aviso de cookies de la página pública, otra vez visible; de nuevo un Flatpak.</span></li>
   <li><span class="when">3.41<br>4 dic.</span><span>El identificador del Flatpak, ahora <code>io.github.nivaca.py-words</code>, como pide Flathub.</span></li>
   <li><span class="when">3.42<br>10 dic.</span><span>Las entradas de Logeion, más fáciles de leer: el DMLBS conserva sus saltos de línea, cada acepción aparte con sus citas debajo, y cada artículo de Du Cange es un párrafo propio.</span></li>
+  <li><span class="when">3.43<br>10 dic.</span><span>La ventana puede seguir funcionando en segundo plano, con un icono en la bandeja del sistema, y entonces abre al instante; en PythonAnywhere, donde no se llega a Logeion, un enlace a la misma búsqueda en py-words.uniandes.edu.co.</span></li>
 </ul>

@@ -102,4 +102,5 @@ Los pasos principales, desde la primera versión hasta la actual. El [registro d
   <li><span class="when">2.2.0, 2.3.0<br>7 dic.</span><span>Archivo &gt; Abrir de YouTube, el audio de un video a partir de su enlace, con yt-dlp, también con la cuenta de Firefox o de Google Chrome; la extensión de Firefox “Abrir en py-slowdown”, firmada por Mozilla; un enlace mandado a la ventana que ya está abierta.</span></li>
   <li><span class="when">Android 2.0–2.2<br>7–8 dic.</span><span>Abrir de YouTube, también desde Compartir en la app de YouTube, con yt-dlp dentro de la aplicación; AAC y Opus, decodificados por la aplicación misma, y descargas cinco veces más rápidas; Abrir una grabación reciente.</span></li>
   <li><span class="when">2.3.1<br>9 dic.</span><span>El instalador para Linux y macOS, escrito en Python.</span></li>
+  <li><span class="when">2.4.0<br>14 dic.</span><span>Ecualizador &gt; Ajustes guardados &gt; Cambiar el nombre de un ajuste, para los ajustes propios; lo mismo en Slowdown para Android 2.3.</span></li>
 </ul>

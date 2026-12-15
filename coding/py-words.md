@@ -155,4 +155,5 @@ The main steps, from the first version to the present one. The [changelog](https
   <li><span class="when">3.37–3.40<br>2–3 Dec.</span><span>The window and the editor made with Qt (PySide6), with the older ones in Tk kept as a reserve and as a choice in the settings; a project of uv; the cookie banner of the public page shown again; a Flatpak again.</span></li>
   <li><span class="when">3.41<br>4 Dec.</span><span>The Flatpak's ID, now <code>io.github.nivaca.py-words</code>, as Flathub asks.</span></li>
   <li><span class="when">3.42<br>10 Dec.</span><span>Logeion's entries easier to read: the DMLBS keeps its line breaks, each sense apart with its quotations below it, and each article of Du Cange is a paragraph of its own.</span></li>
+  <li><span class="when">3.43<br>10 Dec.</span><span>The window can keep running in the background, with an icon in the system tray, and then opens at once; on PythonAnywhere, where Logeion can't be reached, a link to the same search on py-words.uniandes.edu.co.</span></li>
 </ul>
