@@ -182,7 +182,7 @@ Programmata ſcribo maxime lingua [Python](https://www.python.org/): inſtrument
   <li class="project" id="py-schematron-el">
     <h3><a href="https://github.com/{{ site.github_username }}/py-schematron.el">py-schematron.el</a></h3>
     <p class="project-tagline">TEI-XML in Emacs dum ſcribis probare, per Flycheck aut Flymake</p>
-    <p class="project-role">v1.2.0 · <span class="project-tags">Emacs</span> · <a href="https://github.com/{{ site.github_username }}/py-schematron.el">GitHub</a></p>
+    <p class="project-role">v1.2.1 · <span class="project-tags">Emacs</span> · <a href="https://github.com/{{ site.github_username }}/py-schematron.el">GitHub</a></p>
     <p>py-schematron in Emacs, per Flycheck aut Flymake: peccata dum ſcribis ſublineat, et in nxml-mode elementa et attributa ex ſchemate RelaxNG proponit.</p>
     <details>
       <summary>Plura lege</summary>
@@ -193,7 +193,7 @@ Programmata ſcribo maxime lingua [Python](https://www.python.org/): inſtrument
   <li class="project" id="odd2rng">
     <h3><a href="https://github.com/{{ site.github_username }}/ODD2RNG">ODD2RNG</a></h3>
     <p class="project-tagline">Schemata RELAX NG ex ODD TEI facta, ex linea mandatorum</p>
-    <p class="project-role">v1.4 · <span class="project-tags"><abbr title="in linea mandatorum">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/ODD2RNG">GitHub</a></p>
+    <p class="project-role">v1.5 · <span class="project-tags"><abbr title="in linea mandatorum">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/ODD2RNG">GitHub</a></p>
     <p>Schema RELAX NG alicuius ODD TEI ex linea mandatorum facit, eaſdem duas transformationes TEI exſequens quas oXygen, et dicit vtrum ſchema re vera mutatum ſit.</p>
     <details>
       <summary>Plura lege</summary>

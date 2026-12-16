@@ -182,7 +182,7 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project" id="py-schematron-el">
     <h3><a href="https://github.com/{{ site.github_username }}/py-schematron.el">py-schematron.el</a></h3>
     <p class="project-tagline">TEI-XML validation as you type in Emacs, with Flycheck or Flymake</p>
-    <p class="project-role">v1.2.0 · <span class="project-tags">Emacs</span> · <a href="https://github.com/{{ site.github_username }}/py-schematron.el">GitHub</a></p>
+    <p class="project-role">v1.2.1 · <span class="project-tags">Emacs</span> · <a href="https://github.com/{{ site.github_username }}/py-schematron.el">GitHub</a></p>
     <p>py-schematron in Emacs, with Flycheck or Flymake: problems underlined as you type, and completion from the RelaxNG schema in nxml-mode.</p>
     <details>
       <summary>Read more</summary>
@@ -193,7 +193,7 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project" id="odd2rng">
     <h3><a href="https://github.com/{{ site.github_username }}/ODD2RNG">ODD2RNG</a></h3>
     <p class="project-tagline">RELAX NG schemas from TEI ODDs, from the command line</p>
-    <p class="project-role">v1.4 · <span class="project-tags"><abbr title="on the command line">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/ODD2RNG">GitHub</a></p>
+    <p class="project-role">v1.5 · <span class="project-tags"><abbr title="on the command line">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/ODD2RNG">GitHub</a></p>
     <p>Makes the RELAX NG schema of a TEI ODD from the command line, with the same two TEI transformations that oXygen runs, and says whether the schema really changed.</p>
     <details>
       <summary>Read more</summary>

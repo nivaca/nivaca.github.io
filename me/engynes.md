@@ -182,7 +182,7 @@ I write craftes mooſt in [Python](https://www.python.org/): toles for þe heſt
   <li class="project" id="py-schematron-el">
     <h3><a href="https://github.com/{{ site.github_username }}/py-schematron.el">py-schematron.el</a></h3>
     <p class="project-tagline">TEI-XML yfonded as ȝe writen, in Emacs, wiþ Flycheck or Flymake</p>
-    <p class="project-role">v1.2.0 · <span class="project-tags">Emacs</span> · <a href="https://github.com/{{ site.github_username }}/py-schematron.el">GitHub</a></p>
+    <p class="project-role">v1.2.1 · <span class="project-tags">Emacs</span> · <a href="https://github.com/{{ site.github_username }}/py-schematron.el">GitHub</a></p>
     <p>py-schematron in Emacs, wiþ Flycheck or Flymake: wronges vnderlyned as ȝe writen, and fulfillynge from þe frame of RelaxNG in nxml-mode.</p>
     <details>
       <summary>Rede more</summary>
@@ -193,7 +193,7 @@ I write craftes mooſt in [Python](https://www.python.org/): toles for þe heſt
   <li class="project" id="odd2rng">
     <h3><a href="https://github.com/{{ site.github_username }}/ODD2RNG">ODD2RNG</a></h3>
     <p class="project-tagline">Frames of RELAX NG from ODDs of TEI, from þe heſte-lyne</p>
-    <p class="project-role">v1.4 · <span class="project-tags"><abbr title="on þe heſte-lyne">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/ODD2RNG">GitHub</a></p>
+    <p class="project-role">v1.5 · <span class="project-tags"><abbr title="on þe heſte-lyne">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/ODD2RNG">GitHub</a></p>
     <p>Makeþ þe frame of RELAX NG of an ODD of TEI from þe heſte-lyne, wiþ þe ſame two turnynges of TEI þat oXygen renneþ, and ſeiþ wheþer þe frame were ſhifted in ſooþ.</p>
     <details>
       <summary>Rede more</summary>
