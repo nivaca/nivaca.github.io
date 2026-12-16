@@ -102,5 +102,5 @@ Precipui gradus, a prima editione vſque ad preſentem. [Index mutationum](https
   <li><span class="when">2.2.0, 2.3.0<br>VII Dec.</span><span>File &gt; Open from YouTube, ſonus pellicule ex nexu eius, per yt-dlp, etiam cum ratione Firefox vel Google Chrome; additamentum Firefox “Open in py-slowdown”, a Mozilla obſignatum; nexus ad feneſtram iam apertam miſſus.</span></li>
   <li><span class="when">Android 2.0–2.2<br>VII–VIII Dec.</span><span>Open from YouTube, etiam per Share in programmate YouTube, cum yt-dlp intra ipſum programma; AAC et Opus ab ipſo programmate reſoluta, et deductiones quinquies celeriores; Open a recent recording.</span></li>
   <li><span class="when">2.3.1<br>IX Dec.</span><span>Inſtitutor pro Linux et macOS lingua Python ſcriptus.</span></li>
-  <li><span class="when">2.4.0<br>XIV Dec.</span><span>Equalizer &gt; Presets &gt; Rename a preset, quo temperationes proprie nouis nominibus appellantur; idem in Slowdown pro Android 2.3.</span></li>
+  <li><span class="when">2.4.0–2.4.1<br>XIV–XV Dec.</span><span>Equalizer &gt; Presets &gt; Rename a preset, quo temperationes proprie nouis nominibus appellantur; idem in Slowdown pro Android 2.3.</span></li>
 </ul>

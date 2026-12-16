@@ -102,5 +102,5 @@ The main steps, from the first version to the present one. The [changelog](https
   <li><span class="when">2.2.0, 2.3.0<br>7 Dec.</span><span>File &gt; Open from YouTube, the audio of a video from its link, with yt-dlp, also with the account of Firefox or Google Chrome; the Firefox extension “Open in py-slowdown”, signed by Mozilla; a link sent to the window already open.</span></li>
   <li><span class="when">Android 2.0–2.2<br>7–8 Dec.</span><span>Open from YouTube, also from Share in the YouTube app, with yt-dlp inside the app; AAC and Opus decoded by the app itself, and downloads five times faster; Open a recent recording.</span></li>
   <li><span class="when">2.3.1<br>9 Dec.</span><span>The installer for Linux and macOS written in Python.</span></li>
-  <li><span class="when">2.4.0<br>14 Dec.</span><span>Equalizer &gt; Presets &gt; Rename a preset, for one's own presets; the same in Slowdown for Android 2.3.</span></li>
+  <li><span class="when">2.4.0–2.4.1<br>14–15 Dec.</span><span>Equalizer &gt; Presets &gt; Rename a preset, for one's own presets; the same in Slowdown for Android 2.3.</span></li>
 </ul>

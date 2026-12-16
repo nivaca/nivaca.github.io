@@ -102,5 +102,5 @@ A ſettere vp ymaad in þis wiſe is nat ytokned by Microsoft or Apple, ſo þat
   <li><span class="when">2.2.0, 2.3.0<br>.vii. Dec.</span><span>File &gt; Open from YouTube, þe ſwough of a quik-ſiȝte from his lynk, wiþ yt-dlp, alſo wiþ þe name on Firefox or Google Chrome; þe eekynge of Firefox “Open in py-slowdown”, ytokned by Mozilla; a lynk ſent to þe wyndowe þat is open al redy.</span></li>
   <li><span class="when">Android 2.0–2.2<br>.vii.–.viii. Dec.</span><span>Open from YouTube, alſo from Share in þe craft of YouTube, wiþ yt-dlp wiþinne þe craft; AAC and Opus vnknytte by þe craft itſelf, and drawynges doun fyue tymes ſwifter; Open a recent recording.</span></li>
   <li><span class="when">2.3.1<br>.viiii. Dec.</span><span>Þe ſettere vp for Linux and macOS writen in Python.</span></li>
-  <li><span class="when">2.4.0<br>.xiiii. Dec.</span><span>Equalizer &gt; Presets &gt; Rename a preset, to ȝeue a newe name to a mannes owene ſettynges of þe euenere; þe ſame in Slowdown for Android 2.3.</span></li>
+  <li><span class="when">2.4.0–2.4.1<br>.xiiii.–.xv. Dec.</span><span>Equalizer &gt; Presets &gt; Rename a preset, to ȝeue a newe name to a mannes owene ſettynges of þe euenere; þe ſame in Slowdown for Android 2.3.</span></li>
 </ul>
