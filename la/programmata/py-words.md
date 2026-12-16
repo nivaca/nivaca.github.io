@@ -156,4 +156,5 @@ Precipui gradus, a prima editione vſque ad preſentem. [Index mutationum](https
   <li><span class="when">3.41<br>IV Dec.</span><span>Nomen proprium Flatpak, nunc <code>io.github.nivaca.py-words</code>, vt Flathub poſtulat.</span></li>
   <li><span class="when">3.42<br>X Dec.</span><span>Articuli Logeion facilius leguntur: DMLBS verſuum diuiſiones ſuas ſeruat, ſingulis ſignificationibus ſeorſum poſitis et teſtimoniis ſubiectis, et ſinguli articuli Du Cange ſingulas paragraphos efficiunt.</span></li>
   <li><span class="when">3.43<br>X Dec.</span><span>Feneſtra in occulto currens manere poteſt, cum inſigni in area notitiarum, et tum ſtatim aperitur; in PythonAnywhere, vnde Logeion attingi non poteſt, nexus ad eandem inquiſitionem in py-words.uniandes.edu.co.</span></li>
+  <li><span class="when">3.44–3.45<br>XV Dec.</span><span>Quattuor pagine Logeion ſimul petuntur, et inquiſitio interrumpi poteſt; View &gt; Back et Forward in feneſtra, que magnitudine ſua vltima aperitur; pagina retis in inſtrumento longinquiloquo facilior et decies celerior; Help &gt; What's new…, cum notis cuiuſque editionis in lingua faciei.</span></li>
 </ul>

@@ -156,4 +156,5 @@ The main steps, from the first version to the present one. The [changelog](https
   <li><span class="when">3.41<br>4 Dec.</span><span>The Flatpak's ID, now <code>io.github.nivaca.py-words</code>, as Flathub asks.</span></li>
   <li><span class="when">3.42<br>10 Dec.</span><span>Logeion's entries easier to read: the DMLBS keeps its line breaks, each sense apart with its quotations below it, and each article of Du Cange is a paragraph of its own.</span></li>
   <li><span class="when">3.43<br>10 Dec.</span><span>The window can keep running in the background, with an icon in the system tray, and then opens at once; on PythonAnywhere, where Logeion can't be reached, a link to the same search on py-words.uniandes.edu.co.</span></li>
+  <li><span class="when">3.44–3.45<br>15 Dec.</span><span>Logeion asked four pages at a time, and a search can be stopped; View &gt; Back and Forward in the window, which opens at its last size; the web page easier to use on phones and ten times faster; Help &gt; What's new…, with the notes of each version in the language of the interface.</span></li>
 </ul>

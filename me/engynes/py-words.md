@@ -156,4 +156,5 @@ Euery forþ-ſendynge is ytokned, and is on [GitHub](https://github.com/{{ site.
   <li><span class="when">3.41<br>.iiii. Dec.</span><span>Þe token of þe Flatpak, now <code>io.github.nivaca.py-words</code>, as Flathub axeþ.</span></li>
   <li><span class="when">3.42<br>.x. Dec.</span><span>Þe heed-wordes of Logeion liȝter to rede: þe DMLBS kepeþ his brekynges of lynes, ech meenynge by itſelf wiþ his witneſſes vnder it, and ech heed-word of Du Cange ſtondeþ by itſelf.</span></li>
   <li><span class="when">3.43<br>.x. Dec.</span><span>Þe wyndowe may abyde, rennynge bihynde, wiþ a token in þe tray, and þanne openeþ anon; on PythonAnywhere, þere Logeion may nat ben reached, a lynk to þe ſame ſekynge on py-words.uniandes.edu.co.</span></li>
+  <li><span class="when">3.44–3.45<br>.xv. Dec.</span><span>Four leues of Logeion axed at ones, and a ſekynge may ben ſtynted; View &gt; Back and Forward in þe wyndowe, þat openeþ at his laſte mikelneſſe; þe leef of þe webbe eſier on þe fer-ſpekere and ten tymes ſwifter; Help &gt; What's new…, wiþ þe notes of ech verſioun in þe ſpeche of þe face.</span></li>
 </ul>

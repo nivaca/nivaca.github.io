@@ -156,4 +156,5 @@ Los pasos principales, desde la primera versión hasta la actual. El [registro d
   <li><span class="when">3.41<br>4 dic.</span><span>El identificador del Flatpak, ahora <code>io.github.nivaca.py-words</code>, como pide Flathub.</span></li>
   <li><span class="when">3.42<br>10 dic.</span><span>Las entradas de Logeion, más fáciles de leer: el DMLBS conserva sus saltos de línea, cada acepción aparte con sus citas debajo, y cada artículo de Du Cange es un párrafo propio.</span></li>
   <li><span class="when">3.43<br>10 dic.</span><span>La ventana puede seguir funcionando en segundo plano, con un icono en la bandeja del sistema, y entonces abre al instante; en PythonAnywhere, donde no se llega a Logeion, un enlace a la misma búsqueda en py-words.uniandes.edu.co.</span></li>
+  <li><span class="when">3.44–3.45<br>15 dic.</span><span>A Logeion se le piden cuatro páginas a la vez, y una búsqueda se puede detener; la ventana vuelve atrás y adelante por las búsquedas y se abre con su último tamaño; la página web, más cómoda en el teléfono y diez veces más rápida; Ayuda &gt; Novedades…, con las notas de cada versión en el idioma de la interfaz.</span></li>
 </ul>
