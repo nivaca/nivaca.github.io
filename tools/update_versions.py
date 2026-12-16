@@ -15,7 +15,10 @@ y el Visual Studio Marketplace para la extensión Schematron Validator) y la esc
 
 No escribe prosa: si a la historia de una página de detalle le falta la
 versión nueva, o si la descripción de una entrada puede haber quedado
-atrás, lo avisa para que se corrija a mano.
+atrás, lo avisa para que se corrija a mano. La única excepción es una
+versión de corrección (2.4.0 → 2.4.1, solo cambia el último número): la
+línea más nueva de la historia ensancha su intervalo (“2.4.0–2.4.1”,
+“14–15 Dec.”), en los cuatro idiomas, sin prosa nueva.
 
 Después construye el sitio con Jekyll, para ver que sigue compilando, y
 hace commit y push de las páginas cambiadas; GitHub Actions publica el
@@ -45,6 +48,11 @@ HELP = """\
 Update the version numbers of the Coding page and its detail pages, in
 English, Spanish, Latin and Middle English, from the latest releases on GitHub (and the
 Visual Studio Marketplace for Schematron Validator).
+
+A detail page whose history has no line for the new version gets a
+warning, to be written by hand, except for a correction release (2.4.0 to
+2.4.1, only the last number changes): then the newest history line widens
+its range (“2.4.0–2.4.1”, “14–15 Dec.”), in the four languages.
 
 Then it builds the site with Jekyll (`bundle exec jekyll build`), commits
 the pages it changed, and pushes them; GitHub Actions publishes the site
@@ -94,6 +102,15 @@ MONTHS_LA = ["Ianuarii", "Februarii", "Martii", "Aprilis", "Maii", "Iunii", "Iul
 # Los meses en el inglés de Chaucer (u y v según su lugar, como en los códices).
 MONTHS_ME = ["Ianuarie", "Feuerer", "March", "Aprill", "May", "Iuyn", "Iuyl",
              "Auguſt", "Septembre", "Octobre", "Nouembre", "Decembre"]
+# Los meses abreviados de las fechas de la historia (“14 Dec.”, “14 dic.”).
+MONTHS_SHORT = {
+    "en": ["Jan.", "Feb.", "Mar.", "Apr.", "May", "June", "July", "Aug.", "Sept.", "Oct.", "Nov.", "Dec."],
+    "es": ["ene.", "feb.", "mar.", "abr.", "may.", "jun.", "jul.", "ago.", "sept.", "oct.", "nov.", "dic."],
+    "la": ["Ian.", "Feb.", "Mart.", "Apr.", "Mai.", "Iun.", "Iul.", "Aug.", "Sept.", "Oct.", "Nou.", "Dec."],
+    "me": ["Ian.", "Feb.", "Mar.", "Apr.", "May", "Iuyn", "Iuyl", "Aug.", "Sept.", "Oct.", "Nou.", "Dec."],
+}
+# A whole history line, its versions and its dates apart.
+HISTORY_LINE = re.compile(r'(<li><span class="when">)([^<]*)<br>([^<]*)(</span>)')
 
 
 def vtuple(v: str) -> tuple[int, ...]:
@@ -351,6 +368,97 @@ def covered_by_history(text: str, version: str) -> bool:
     return False
 
 
+# --- Fechas de la historia y fusión de las versiones de corrección -----------
+
+def unroman(s: str) -> int | None:
+    """'XIV' o '.xiiii.' -> 14; None si no es un número romano."""
+    vals = {"i": 1, "v": 5, "x": 10, "l": 50, "c": 100, "d": 500, "m": 1000}
+    s = s.strip(".").lower()
+    if not s or any(ch not in vals for ch in s):
+        return None
+    total = 0
+    for i, ch in enumerate(s):
+        # Subtractive pairs (IV, IX) only in the Latin pages; the additive ones never have them.
+        total += -vals[ch] if i + 1 < len(s) and vals[ch] < vals[s[i + 1]] else vals[ch]
+    return total
+
+
+def short_day(day: int, lang: str) -> str:
+    # El día como lo escribe la historia de cada idioma.
+    match lang:
+        case "la":
+            return roman(day)
+        case "me":
+            return f".{roman(day, True).lower()}."
+        case _:
+            return str(day)
+
+
+def short_date_range(start: date, end: date, lang: str) -> str:
+    """“13–15 Dec.”, “XIII–XV Dec.”, “.xiii.–.xv. Dec.”; “30 Nov.–1 Dec.” entre dos meses."""
+    month = MONTHS_SHORT[lang]
+    if start == end:
+        return f"{short_day(end.day, lang)} {month[end.month - 1]}"
+    if start.month == end.month:
+        return f"{short_day(start.day, lang)}–{short_day(end.day, lang)} {month[end.month - 1]}"
+    return (f"{short_day(start.day, lang)} {month[start.month - 1]}–"
+            f"{short_day(end.day, lang)} {month[end.month - 1]}")
+
+
+def history_start(text: str, lang: str, year: int) -> date | None:
+    """La primera fecha de una línea de la historia; None si no se entiende (p. ej. con año)."""
+    left = text.split("–")[0].split()
+    months = [m.lower() for m in MONTHS_SHORT[lang]]
+    # El mes del principio, o el del final si la línea es “13–15 Dec.”.
+    tokens = text.replace("–", " ").split()
+    # Una línea que lleva el año (“24 Nov. 2026”) es vieja: no se toca.
+    if not tokens or any(re.fullmatch(r"\d{4}|\.?m[mdclxvi]*\.?", tok, re.I) for tok in tokens):
+        return None
+    day = int(left[0]) if left[0].isdigit() else unroman(left[0])
+    month_word = left[1] if len(left) > 1 else tokens[-1]
+    if day is None or month_word.lower() not in months:
+        return None
+    try:
+        return date(year, months.index(month_word.lower()) + 1, day)
+    except ValueError:
+        return None
+
+
+def merge_patch_release(text: str, version: str, released: date | None, lang: str) -> str | None:
+    """Ensancha la última línea de la historia para una versión de corrección.
+
+    Si la línea más nueva acaba en 2.4.0 y la versión nueva es 2.4.1 (solo
+    cambia el último número), “2.4.0 · 14 Dec.” pasa a ser “2.4.0–2.4.1 ·
+    14–15 Dec.”, sin prosa nueva. Devuelve el texto cambiado, o None si no
+    se puede (no es una corrección, falta la fecha, la línea no se entiende).
+    """
+    new = vtuple(version)
+    if len(new) < 3 or released is None:
+        return None
+    # The newest line that names only versions (not “Android 2.0–2.2”).
+    best = None
+    for m in HISTORY_LINE.finditer(text):
+        nums = re.findall(r"\d+(?:\.\d+)+", m.group(2))
+        if not nums or re.sub(r"[\d.–\s]", "", m.group(2)):
+            continue
+        top = max(vtuple(n) for n in nums)
+        if best is None or top > best[1]:
+            best = (m, top)
+    if best is None:
+        return None
+    m, top = best
+    # Solo la corrección inmediata de la misma serie: 2.4.0 o 2.4.0–2.4.1 → 2.4.x mayor.
+    if len(top) != len(new) or top[:-1] != new[:-1] or top >= new:
+        return None
+    first = re.findall(r"\d+(?:\.\d+)+", m.group(2))[0]
+    start = history_start(m.group(3), lang, released.year)
+    if start is None or start > released:
+        return None
+    line = (f"{m.group(1)}{first}–{version}<br>"
+            f"{short_date_range(start, released, lang)}{m.group(4)}")
+    return text[:m.start()] + line + text[m.end():]
+
+
 # --- Construir, commit y push --------------------------------------------------
 
 def run(cmd: list[str]) -> int:
@@ -401,7 +509,17 @@ def committed_summary(pages: list[str], names: dict[str, str]) -> list[str]:
     return [f"{n} {v}" for n, v in found.items()]
 
 
-def publish(pages: list[str], names: dict[str, str], push: bool) -> int:
+def commit_message(versions: list[str], merged: dict[str, str]) -> str:
+    """El mensaje del commit: las versiones nuevas y las historias ensanchadas."""
+    parts = []
+    if versions:
+        parts.append(f"update versions ({', '.join(versions)})")
+    if merged:
+        parts.append("history lines widened to " + ", ".join(f"{n} {v}" for n, v in merged.items()))
+    return "Coding page: " + ("; ".join(parts) or "update versions")
+
+
+def publish(pages: list[str], names: dict[str, str], push: bool, merged: dict[str, str]) -> int:
     """Construye el sitio, hace commit de las páginas y, si se pide, push."""
     # Jekyll first: a page that no longer builds is never committed.
     print("\n==> Build the site")
@@ -410,8 +528,7 @@ def publish(pages: list[str], names: dict[str, str], push: bool) -> int:
         return 1
 
     print("\n==> Commit")
-    summary = committed_summary(pages, names)
-    message = "Coding page: update versions" + (f" ({', '.join(summary)})" if summary else "")
+    message = commit_message(committed_summary(pages, names), merged)
     if run(["git", "add", "--", *pages]) != 0 or run(["git", "commit", "-q", "-m", message]) != 0:
         print("error: the commit failed", file=sys.stderr)
         return 1
@@ -522,6 +639,8 @@ def main() -> int:
 
     changes: dict[str, Change] = {}
     warnings: list[str] = []
+    merged_lines: list[str] = []
+    merged_names: dict[str, str] = {}   # programa → versión de corrección fusionada
 
     def bump(repo: str, old: str) -> str:
         lt = latest.get(repo)
@@ -576,12 +695,22 @@ def main() -> int:
             text = PROSE.sub(lambda m: m.group(1) + bump(m.group(3), m.group("ver")) + m.group(5), text)
             files[rel] = text
 
-            # La historia es prosa: solo se avisa. Se mira la versión del
-            # recuadro, sea de esta pasada o escrita antes sin su línea.
+            # La historia es prosa: se escribe a mano y aquí solo se avisa.
+            # Se mira la versión del recuadro, sea de esta pasada o escrita
+            # antes sin su línea. A correction release (2.4.0 → 2.4.1) needs no
+            # new prose: the newest line just widens its range of versions.
             f = FACTS.search(text)
             pm = FACT_PART.match(f.group(2).split("; ")[0]) if f else None
             if pm and not covered_by_history(text, pm.group("ver")):
-                warnings.append(f"{rel}: the history has no line for {pm.group('ver')}; add it by hand")
+                lt = latest.get(ref)
+                released = lt.released if lt and lt.version == pm.group("ver") else None
+                merged = merge_patch_release(text, pm.group("ver"), released, lang)
+                if merged is not None:
+                    files[rel] = text = merged
+                    merged_lines.append(f"{rel}: the history line now reaches {pm.group('ver')}")
+                    merged_names[names.get(ref, ref)] = pm.group("ver")
+                else:
+                    warnings.append(f"{rel}: the history has no line for {pm.group('ver')}; add it by hand")
 
     # --- Informe ---
     width = max((len(names.get(r, r)) for r in repos), default=10)
@@ -597,6 +726,8 @@ def main() -> int:
         print(f"{names.get(r, r):<{width}}  {shown:<21} {lt.source}")
         for note in lt.notes:
             print(f"{'':<{width}}    note: {note}")
+    for line in merged_lines:
+        print("merged:  " + line)
     for w in warnings:
         print("warning: " + w)
     # Las descripciones de las entradas tampoco se tocan: se recuerda revisarlas.
@@ -622,12 +753,12 @@ def main() -> int:
             (ROOT / rel).write_text(files[rel], encoding="utf-8")
         print("\nChanged: " + ", ".join(changed))
     if not publishing:
-        summary = ", ".join(f"{c.name} {c.new}" for c in changes.values())
-        print(f"\nSuggested commit message:\n  Coding page: update versions ({summary})")
+        message = commit_message([f"{c.name} {c.new}" for c in changes.values()], merged_names)
+        print(f"\nSuggested commit message:\n  {message}")
         return 0
     if earlier:
         print("Also committed, edited before this run: " + ", ".join(earlier))
-    return publish(changed + earlier, names, push=not args.no_push)
+    return publish(changed + earlier, names, push=not args.no_push, merged=merged_names)
 
 
 if __name__ == "__main__":
