@@ -15,7 +15,7 @@ py-slowdown pleyeþ ſwough more ſlowely or more ſwiftly, wiþouten ſhiftynge
 </div>
 
 <dl class="facts">
-  <dt>Verſioun</dt><dd>2.4.0 (þe .xiii. day of Decembre, .mmxxvi.); Slowdown for Android 2.3 (þe .xiii. day of Decembre, .mmxxvi.)</dd>
+  <dt>Verſioun</dt><dd>2.4.1 (þe .xv. day of Decembre, .mmxxvi.); Slowdown for Android 2.3 (þe .xiii. day of Decembre, .mmxxvi.)</dd>
   <dt>Craftes</dt><dd>a wyndowe for Linux, Windows and macOS; a craft for Android</dd>
   <dt>Herte</dt><dd>þe bok-hoord Rubber Band, wiþ his herte R3, þe which ȝeueþ þe beſte ſwough</dd>
   <dt>Face</dt><dd>Engliſſh and Spaigniſſh</dd>

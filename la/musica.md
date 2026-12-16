@@ -12,7 +12,7 @@ Hec programmata ex muſica exercenda orta ſunt: ex cantu auribus diſcendo, ex 
   <li class="project" id="py-slowdown">
     <h3><a href="https://github.com/{{ site.github_username }}/py-slowdown">py-slowdown</a></h3>
     <p class="project-tagline">Muſicam tardius vel celerius reddere, altitudine ſoni non mutata</p>
-    <p class="project-role">v2.4.0 · <span class="project-tags"><abbr title="in feneſtra">GUI</abbr> · Android · Firefox</span> · <a href="https://github.com/{{ site.github_username }}/py-slowdown">GitHub</a></p>
+    <p class="project-role">v2.4.1 · <span class="project-tags"><abbr title="in feneſtra">GUI</abbr> · Android · Firefox</span> · <a href="https://github.com/{{ site.github_username }}/py-slowdown">GitHub</a></p>
     <p>Muſicam tardius vel celerius reddit, altitudine ſoni non mutata, vt opus exerceatur et auribus diſcatur. Partes iterat, notam loci inuenit, ante ſonum numerat, ſonum pellicularum YouTube aperit (etiam ex Firefox, per additamentum proprium), et formam pro Android habet que eadem volumina aperit.</p>
     <p><a class="button button-primary" href="{{ "/la/programmata/py-slowdown/" | relative_url }}"><i class="fas fa-info-circle" aria-hidden="true"></i> Plura de eo</a></p>
   </li>

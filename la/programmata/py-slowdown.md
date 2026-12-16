@@ -15,7 +15,7 @@ py-slowdown ſonos tardius vel celerius reddit, altitudine ſoni non mutata. Ad 
 </div>
 
 <dl class="facts">
-  <dt>Editio</dt><dd>2.4.0 (die XIII menſis Decembris anni MMXXVI); Slowdown pro Android 2.3 (die XIII menſis Decembris anni MMXXVI)</dd>
+  <dt>Editio</dt><dd>2.4.1 (die XV menſis Decembris anni MMXXVI); Slowdown pro Android 2.3 (die XIII menſis Decembris anni MMXXVI)</dd>
   <dt>Programmata</dt><dd>feneſtra pro Linux, Windows et macOS; programma pro Android</dd>
   <dt>Machina</dt><dd>bibliotheca Rubber Band, cum machina ſua R3, que optima eſt</dd>
   <dt>Facies</dt><dd>Anglica et Hiſpanica</dd>
