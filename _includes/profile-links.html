@@ -1,3 +1,12 @@
+{%- comment -%}
+  Una página que incluye estos enlaces en su propio contenido (la portada)
+  se procesa antes que el layout, que es quien fija `t`: por eso se fija
+  aquí también, con el idioma de la dirección, como en lang-vars.html.
+{%- endcomment -%}
+{%- assign pl_prefix = page.url | slice: 0, 4 -%}
+{%- assign pl_lang = "en" -%}
+{%- if pl_prefix == "/es/" -%}{%- assign pl_lang = "es" -%}{%- elsif pl_prefix == "/la/" -%}{%- assign pl_lang = "la" -%}{%- elsif pl_prefix == "/me/" -%}{%- assign pl_lang = "me" -%}{%- endif -%}
+{%- assign t = site.data.i18n[pl_lang] -%}
 <ul class="profile-links">
   <li><a href="mailto:{{ site.email }}"><i class="fas fa-envelope" aria-hidden="true"></i> {{ t.email }}</a></li>
   {% if site.orcid_id %}

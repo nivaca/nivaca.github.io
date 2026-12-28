@@ -8,6 +8,8 @@ description: "Programmata Nicolai Vaughan muſicis et ſonis dicata: muſicam ta
 
 Hec programmata ex muſica exercenda orta ſunt: ex cantu auribus diſcendo, ex fidibus temperandis, ex tempore ſeruando, ex ſono excipiendo, ex voluminibus in ordinem redigendis. Alia in menſa currunt, alia in Android, pauca in vtroque. Omnia Anglice et Hiſpanice loquuntur, et fontes eorum in [GitHub](https://github.com/{{ site.github_username }}) ſunt; cetera programmata in [pagina programmatum]({{ "/la/programmata/" | relative_url }}) inueniuntur.
 
+<h2 class="visually-hidden">Programmata</h2>
+
 <ul class="projects project-grid">
   <li class="project" id="py-slowdown">
     <h3><a href="https://github.com/{{ site.github_username }}/py-slowdown">py-slowdown</a></h3>

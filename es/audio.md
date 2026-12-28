@@ -8,6 +8,8 @@ description: "Programas de Nicolás Vaughan para músicos y para el sonido: repr
 
 Estos programas nacieron de tocar música: aprender una pieza de oído, afinar, llevar el tempo, grabar una toma y poner en orden los archivos. Unos funcionan en el escritorio, otros en Android, y algunos en los dos. Todos están en inglés y en español, y su código está en [GitHub](https://github.com/{{ site.github_username }}); los demás programas están en [la página de programación]({{ "/es/programacion/" | relative_url }}).
 
+<h2 class="visually-hidden">Los programas</h2>
+
 <ul class="projects project-grid">
   <li class="project" id="py-slowdown">
     <h3><a href="https://github.com/{{ site.github_username }}/py-slowdown">py-slowdown</a></h3>

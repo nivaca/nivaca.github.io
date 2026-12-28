@@ -222,6 +222,9 @@
 
     p {
         margin-bottom: 0;
+        // Los enlaces de líneas seguidas (Department, Universidad) necesitan
+        // aire: cada uno, un blanco fácil de tocar (24 px al menos).
+        line-height: 1.75;
     }
 
     a {

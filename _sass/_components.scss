@@ -75,6 +75,8 @@
     font-family: $sans;
     font-size: 1rem;
     color: var(--text-muted);
+    // Lines far enough apart that each link is an easy target (24 px at least).
+    line-height: 1.6;
 }
 
 /**

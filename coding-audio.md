@@ -8,6 +8,8 @@ description: "Programs by Nicolás Vaughan for musicians and for sound: playing 
 
 These programs came from playing music: learning a piece by ear, tuning, keeping time, recording a take and putting the files in order. Some run on the desktop, some on Android, a few on both. All of them are in English and Spanish, and their code is on [GitHub](https://github.com/{{ site.github_username }}); the other programs are on [the Coding page]({{ "/coding/" | relative_url }}).
 
+<h2 class="visually-hidden">The programs</h2>
+
 <ul class="projects project-grid">
   <li class="project" id="py-slowdown">
     <h3><a href="https://github.com/{{ site.github_username }}/py-slowdown">py-slowdown</a></h3>

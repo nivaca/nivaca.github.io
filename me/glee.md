@@ -8,6 +8,8 @@ description: "Craftes of Nicolás Vaughan for gleemen and for ſwough: to pleye 
 
 Þiſe craftes ſprongen of þe pleyynge of glee: of lernynge a ſong by ere, of temprynge, of kepynge of tyme, of takynge of a pleyynge and of ſettynge þe writtes in rewe. Som rennen on þe deſke, ſom on Android, and a fewe on boþe. Alle ſpeken Engliſſh and Spaigniſſh, and hir welle-writ is on [GitHub](https://github.com/{{ site.github_username }}); þe oþere craftes ben on [þe leef of craftes]({{ "/me/engynes/" | relative_url }}).
 
+<h2 class="visually-hidden">Þe craftes</h2>
+
 <ul class="projects project-grid">
   <li class="project" id="py-slowdown">
     <h3><a href="https://github.com/{{ site.github_username }}/py-slowdown">py-slowdown</a></h3>
