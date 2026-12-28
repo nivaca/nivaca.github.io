@@ -12,7 +12,7 @@ These programs came from playing music: learning a piece by ear, tuning, keeping
   <li class="project" id="py-slowdown">
     <h3><a href="https://github.com/{{ site.github_username }}/py-slowdown">py-slowdown</a></h3>
     <p class="project-tagline">Play music slower or faster without changing its pitch</p>
-    <p class="project-role">v2.4.1 · <span class="project-tags"><abbr title="in a window">GUI</abbr> · Android · Firefox</span> · <a href="https://github.com/{{ site.github_username }}/py-slowdown">GitHub</a></p>
+    <p class="project-role">v2.4.2 · <span class="project-tags"><abbr title="in a window">GUI</abbr> · Android · Firefox</span> · <a href="https://github.com/{{ site.github_username }}/py-slowdown">GitHub</a></p>
     <p>Plays music slower or faster without changing its pitch, for practising a piece and learning it by ear. It has loops, finds the note of a passage, counts in, opens the audio of YouTube videos (also from Firefox, with an extension of its own), and has an Android version that opens the same files.</p>
     <p><a class="button button-primary" href="{{ "/coding/py-slowdown/" | relative_url }}"><i class="fas fa-info-circle" aria-hidden="true"></i> More about it</a></p>
   </li>
@@ -20,7 +20,7 @@ These programs came from playing music: learning a piece by ear, tuning, keeping
   <li class="project" id="py-tuner">
     <h3><a href="https://github.com/{{ site.github_username }}/py-tuner">py-tuner</a></h3>
     <p class="project-tagline">An accurate tuner for strings, with a needle and a strobe</p>
-    <p class="project-role">v0.7.0 · <span class="project-tags"><abbr title="in a window">GUI</abbr> · <abbr title="in a full-screen terminal">TUI</abbr> · <abbr title="on the command line">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-tuner">GitHub</a></p>
+    <p class="project-role">v0.7.1 · <span class="project-tags"><abbr title="in a window">GUI</abbr> · <abbr title="in a full-screen terminal">TUI</abbr> · <abbr title="on the command line">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-tuner">GitHub</a></p>
     <p>A tuner for guitar, bass, double bass and violin, or chromatic, with a needle and a strobe. It finds the fundamental from all the harmonics, so even a low string heard through a small microphone tunes well.</p>
     <details>
       <summary>Read more</summary>
@@ -31,7 +31,7 @@ These programs came from playing music: learning a piece by ear, tuning, keeping
   <li class="project" id="py-metronome">
     <h3><a href="https://github.com/{{ site.github_username }}/py-metronome">py-metronome</a></h3>
     <p class="project-tagline">A metronome with accents, subdivisions and tap tempo</p>
-    <p class="project-role">v0.1.3 · <span class="project-tags"><abbr title="in a window">GUI</abbr> · <abbr title="in a full-screen terminal">TUI</abbr> · <abbr title="on the command line">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-metronome">GitHub</a></p>
+    <p class="project-role">v0.1.4 · <span class="project-tags"><abbr title="in a window">GUI</abbr> · <abbr title="in a full-screen terminal">TUI</abbr> · <abbr title="on the command line">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-metronome">GitHub</a></p>
     <p>A metronome with accents, subdivisions, seven sounds and tap tempo. Each click falls on its exact sample, and an animation shows the beat.</p>
     <div class="project-companion" id="py-metronome-android">
       <h4><a href="https://github.com/{{ site.github_username }}/py-metronome-android">py-metronome for Android</a></h4>

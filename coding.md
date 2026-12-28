@@ -12,7 +12,7 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project project-featured" id="py-words">
     <p class="feature-label">Main project</p>
     <h2><a href="https://github.com/{{ site.github_username }}/py-words">py-words: a Latin dictionary with morphology</a></h2>
-    <p class="project-role">v3.45 · <span class="project-tags"><abbr title="in a window">GUI</abbr> · <abbr title="in a full-screen terminal">TUI</abbr> · <abbr title="on the command line">CLI</abbr> · Web · KRunner · Android</span> · <a href="https://github.com/{{ site.github_username }}/py-words">GitHub</a></p>
+    <p class="project-role">v3.47 · <span class="project-tags"><abbr title="in a window">GUI</abbr> · <abbr title="in a full-screen terminal">TUI</abbr> · <abbr title="on the command line">CLI</abbr> · Web · KRunner · Android</span> · <a href="https://github.com/{{ site.github_username }}/py-words">GitHub</a></p>
     <a class="project-shot" href="{{ "/coding/py-words/" | relative_url }}"><img src="{{ "/images/py-words/gui_en.webp" | relative_url }}" alt="The window of py-words in dark mode, showing the entries of perspicio" loading="lazy"></a>
     <p><b>py-words</b> is a Latin-English-Latin and Latin-Spanish-Latin dictionary written in Python. It started from William Whitaker's WORDS, but both code and data have been redesigned, and it now includes Lewis and Short's English dictionary and the Spanish ones of Echave-Sustaeta and De Miguel. It analyses inflected Latin words, and whole lines of Latin, into their forms and dictionary entries, with meanings in English or Spanish, and finds the Latin for English or Spanish words. It runs in a window, on the command line, in the terminal or in a web browser, and needs Python 3.13 or later, with PySide6 for the window. It also works in KRunner, the launcher of KDE Plasma, and as an Android app that carries the whole dictionary and needs no Internet connection.</p>
     <p><a class="button button-primary" href="{{ "/py-words/" | relative_url }}"><i class="fas fa-book-open" aria-hidden="true"></i> Try it in your browser</a>
@@ -23,7 +23,7 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project project-featured" id="py-pdftools">
     <p class="feature-label">Main project</p>
     <h2><a href="https://github.com/{{ site.github_username }}/py-pdftools">py-pdftools: annotate, redact, label, impose and OCR PDF documents in one program</a></h2>
-    <p class="project-role">v1.59.0 · <span class="project-tags"><abbr title="in a window">GUI</abbr> · <abbr title="on the command line">CLI</abbr> · Firefox</span> · <a href="https://github.com/{{ site.github_username }}/py-pdftools">GitHub</a></p>
+    <p class="project-role">v1.64.0 · <span class="project-tags"><abbr title="in a window">GUI</abbr> · <abbr title="on the command line">CLI</abbr> · Firefox</span> · <a href="https://github.com/{{ site.github_username }}/py-pdftools">GitHub</a></p>
     <a class="project-shot" href="{{ "/coding/py-pdftools/" | relative_url }}"><img src="{{ "/images/py-pdftools/annotate_en.webp" | relative_url }}" alt="py-pdftools in the mode Annotate" loading="lazy"></a>
     <p><b>py-pdftools</b> edits PDF documents: it annotates and redacts them, changes their page labels, headers, footers, watermarks and the order of their pages, imposes them for printing, reads the text of their scanned pages with tesseract, and changes their text and pictures themselves. It brings together, in one window and one command line, seven programs I wrote before it (py-annotate, py-redact, py-foliation, py-imposition, py-pdfocr, pdf-word-finder and pdf2iso), and adds forms, digital signatures, passwords, bookmarks, and the combining, splitting and exporting of documents. From version 1.43.0 it also opens PDFs from the web, and a Firefox extension, “Open in py-pdftools”, sends it a PDF link or the PDF shown in a tab. It is in English and Spanish, and is written in Python with PyMuPDF, pikepdf, reportlab and PySide6; it comes as an AppImage or a Flatpak for Linux, as Fedora and Debian packages, with an installer for Linux, or from the source with Python 3.14 or later.</p>
     <p><a class="button button-primary" href="{{ "/coding/py-pdftools/" | relative_url }}"><i class="fas fa-info-circle" aria-hidden="true"></i> More about it</a></p>
@@ -32,7 +32,7 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project project-featured" id="py-abbr">
     <p class="feature-label">Main project</p>
     <h2><a href="https://github.com/{{ site.github_username }}/py-abbr">py-abbr: an abbreviation expander and clipboard history for Linux</a></h2>
-    <p class="project-role">v4.10.0 · <span class="project-tags"><abbr title="in a window">GUI</abbr> · KRunner</span> · <a href="https://github.com/{{ site.github_username }}/py-abbr">GitHub</a></p>
+    <p class="project-role">v4.12.1 · <span class="project-tags"><abbr title="in a window">GUI</abbr> · KRunner</span> · <a href="https://github.com/{{ site.github_username }}/py-abbr">GitHub</a></p>
     <a class="project-shot" href="https://github.com/{{ site.github_username }}/py-abbr"><img src="{{ "/images/py-abbr/main_en.webp" | relative_url }}" alt="The window of py-abbr in dark mode, showing the abbreviations found for today" loading="lazy"></a>
     <p><b>py-abbr</b> expands abbreviations on Linux: type <code>isod</code>, press Enter, and today's date goes to the clipboard, or, with <code>|paste</code>, is pasted in the window where you were working. It runs in a small search window of its own, opened with a global shortcut in Plasma, GNOME or other desktops, and in <a href="https://userbase.kde.org/Plasma/Krunner">KRunner</a>, the launcher of KDE Plasma 6, after a keyword (<code>ex isod</code>); both use the same abbreviations. These live in one TOML file, edited by hand or in a settings dialog, and can use dates in any format and language, the clipboard, small forms that ask for data, shell commands and chainable filters (case, quotes, unwrapping text copied from PDFs), with examples for LaTeX, Latin and Spanish and for fetching BibTeX from a DOI; abbreviations can also be imported from espanso. Abbreviations are found by their names, by words of their descriptions, and by letters typed in order with others between them (<code>mcrns</code> finds <code>macrons</code>), and the window can show them by group. It also finds emoji by their names, in English or Spanish (<code>emoji star</code>). The window also keeps its own history of the clipboard, with text and pictures: entries can be pinned, edited, given a note, searched and pasted several at once, while passwords, what is copied in programs one excludes and big copies are never kept; in Plasma it can take the place of Klipper, with Meta+V. Until version 3 it was called krunner-abbr. It is written in Python and needs Python 3.14 or later with dbus-python and PyGObject, and PyQt6 or PySide6 for the window; it comes as a Fedora package (in Copr), an AppImage or a Flatpak, or from the source.</p>
     <p><a class="button button-primary" href="https://github.com/{{ site.github_username }}/py-abbr"><i class="fab fa-github" aria-hidden="true"></i> See it on GitHub</a></p>
@@ -54,7 +54,7 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
     </div>
     <div class="project-companion" id="wk">
       <h4><a href="https://github.com/{{ site.github_username }}/wk-android">wk: Wiktionary Reader</a></h4>
-      <p class="project-role">v1.5 · <span class="project-tags">Android</span> · <a href="https://github.com/{{ site.github_username }}/wk-android">GitHub</a></p>
+      <p class="project-role">v1.6 · <span class="project-tags">Android</span> · <a href="https://github.com/{{ site.github_username }}/wk-android">GitHub</a></p>
       <p>A small Android app for reading Wiktionary on a phone, with the languages you prefer first.</p>
     </div>
     <details>
@@ -105,7 +105,7 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project" id="py-lockkeyboard">
     <h3><a href="https://github.com/{{ site.github_username }}/py-lockkeyboard">py-lockkeyboard</a></h3>
     <p class="project-tagline">Lock the keyboard for a while, to clean it</p>
-    <p class="project-role">v0.2.2 · <span class="project-tags"><abbr title="in a window">GUI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-lockkeyboard">GitHub</a></p>
+    <p class="project-role">v0.2.3 · <span class="project-tags"><abbr title="in a window">GUI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-lockkeyboard">GitHub</a></p>
     <p>Locks every keyboard for a while, with a large countdown, so that it can be cleaned; the mouse and the touchpad keep working, on Wayland and on X11.</p>
     <details>
       <summary>Read more</summary>
@@ -204,7 +204,7 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project" id="py-oxytempel">
     <h3><a href="https://github.com/{{ site.github_username }}/py-oxytempel">py-oxytempel</a></h3>
     <p class="project-tagline">The code templates of Oxygen XML Editor in Emacs, and back</p>
-    <p class="project-role">v0.1.5 · <span class="project-tags"><abbr title="on the command line">CLI</abbr> · Emacs</span> · <a href="https://github.com/{{ site.github_username }}/py-oxytempel">GitHub</a></p>
+    <p class="project-role">v0.1.7 · <span class="project-tags"><abbr title="on the command line">CLI</abbr> · Emacs</span> · <a href="https://github.com/{{ site.github_username }}/py-oxytempel">GitHub</a></p>
     <p>Converts the code templates of Oxygen XML Editor into Tempel templates for Emacs, and back. An Emacs package makes them behave as they did in Oxygen.</p>
     <details>
       <summary>Read more</summary>
@@ -221,7 +221,7 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project" id="py-svg2tikz">
     <h3><a href="https://github.com/{{ site.github_username }}/py-svg2tikz">py-svg2tikz</a></h3>
     <p class="project-tagline">SVG drawings as clean TikZ code for LaTeX, and back</p>
-    <p class="project-role">v0.5.2 · <span class="project-tags"><abbr title="in a window">GUI</abbr> · <abbr title="on the command line">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-svg2tikz">GitHub</a></p>
+    <p class="project-role">v0.5.3 · <span class="project-tags"><abbr title="in a window">GUI</abbr> · <abbr title="on the command line">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-svg2tikz">GitHub</a></p>
     <p>Converts SVG drawings into TikZ code that reads as if written by hand: rectangles, circles, arcs and nodes instead of Bézier curves, with named styles. It also turns TikZ into SVG, and has a window that shows both drawings side by side.</p>
     <details>
       <summary>Read more</summary>

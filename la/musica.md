@@ -12,7 +12,7 @@ Hec programmata ex muſica exercenda orta ſunt: ex cantu auribus diſcendo, ex 
   <li class="project" id="py-slowdown">
     <h3><a href="https://github.com/{{ site.github_username }}/py-slowdown">py-slowdown</a></h3>
     <p class="project-tagline">Muſicam tardius vel celerius reddere, altitudine ſoni non mutata</p>
-    <p class="project-role">v2.4.1 · <span class="project-tags"><abbr title="in feneſtra">GUI</abbr> · Android · Firefox</span> · <a href="https://github.com/{{ site.github_username }}/py-slowdown">GitHub</a></p>
+    <p class="project-role">v2.4.2 · <span class="project-tags"><abbr title="in feneſtra">GUI</abbr> · Android · Firefox</span> · <a href="https://github.com/{{ site.github_username }}/py-slowdown">GitHub</a></p>
     <p>Muſicam tardius vel celerius reddit, altitudine ſoni non mutata, vt opus exerceatur et auribus diſcatur. Partes iterat, notam loci inuenit, ante ſonum numerat, ſonum pellicularum YouTube aperit (etiam ex Firefox, per additamentum proprium), et formam pro Android habet que eadem volumina aperit.</p>
     <p><a class="button button-primary" href="{{ "/la/programmata/py-slowdown/" | relative_url }}"><i class="fas fa-info-circle" aria-hidden="true"></i> Plura de eo</a></p>
   </li>
@@ -20,7 +20,7 @@ Hec programmata ex muſica exercenda orta ſunt: ex cantu auribus diſcendo, ex 
   <li class="project" id="py-tuner">
     <h3><a href="https://github.com/{{ site.github_username }}/py-tuner">py-tuner</a></h3>
     <p class="project-tagline">Inſtrumentum accuratum ad chordas temperandas, cum acu et orbe coruſcante</p>
-    <p class="project-role">v0.7.0 · <span class="project-tags"><abbr title="in feneſtra">GUI</abbr> · <abbr title="in feneſtra litteraria totum quadrum occupante">TUI</abbr> · <abbr title="in linea mandatorum">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-tuner">GitHub</a></p>
+    <p class="project-role">v0.7.1 · <span class="project-tags"><abbr title="in feneſtra">GUI</abbr> · <abbr title="in feneſtra litteraria totum quadrum occupante">TUI</abbr> · <abbr title="in linea mandatorum">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-tuner">GitHub</a></p>
     <p>Inſtrumentum ad citharam, citharam grauem, fides maximas et fidiculas temperandas, vel chromaticum, cum acu et orbe coruſcante. Sonum fundamentalem ex omnibus ſonis harmonicis inuenit, ita vt etiam chordam grauem per paruum excipulum vocis auditam recte legat.</p>
     <details>
       <summary>Plura lege</summary>
@@ -31,7 +31,7 @@ Hec programmata ex muſica exercenda orta ſunt: ex cantu auribus diſcendo, ex 
   <li class="project" id="py-metronome">
     <h3><a href="https://github.com/{{ site.github_username }}/py-metronome">py-metronome</a></h3>
     <p class="project-tagline">Menſor temporis cum accentibus, ſubdiuiſionibus et tempore pulſando indicato</p>
-    <p class="project-role">v0.1.3 · <span class="project-tags"><abbr title="in feneſtra">GUI</abbr> · <abbr title="in feneſtra litteraria totum quadrum occupante">TUI</abbr> · <abbr title="in linea mandatorum">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-metronome">GitHub</a></p>
+    <p class="project-role">v0.1.4 · <span class="project-tags"><abbr title="in feneſtra">GUI</abbr> · <abbr title="in feneſtra litteraria totum quadrum occupante">TUI</abbr> · <abbr title="in linea mandatorum">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-metronome">GitHub</a></p>
     <p>Menſor temporis cum accentibus, ſubdiuiſionibus, ſeptem ſonis et tempore pulſando indicato. Quiſque ſonitus in ipſum punctum ſuum cadit, et imago mobilis ictum oſtendit.</p>
     <div class="project-companion" id="py-metronome-android">
       <h4><a href="https://github.com/{{ site.github_username }}/py-metronome-android">py-metronome pro Android</a></h4>

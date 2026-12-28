@@ -12,7 +12,7 @@ Programmata ſcribo maxime lingua [Python](https://www.python.org/): inſtrument
   <li class="project project-featured" id="py-words">
     <p class="feature-label">Opus precipuum</p>
     <h2><a href="https://github.com/{{ site.github_username }}/py-words">py-words: lexicon Latinum cum morphologia</a></h2>
-    <p class="project-role">v3.45 · <span class="project-tags"><abbr title="in feneſtra">GUI</abbr> · <abbr title="in feneſtra litteraria totum quadrum occupante">TUI</abbr> · <abbr title="in linea mandatorum">CLI</abbr> · Web · KRunner · Android</span> · <a href="https://github.com/{{ site.github_username }}/py-words">GitHub</a></p>
+    <p class="project-role">v3.47 · <span class="project-tags"><abbr title="in feneſtra">GUI</abbr> · <abbr title="in feneſtra litteraria totum quadrum occupante">TUI</abbr> · <abbr title="in linea mandatorum">CLI</abbr> · Web · KRunner · Android</span> · <a href="https://github.com/{{ site.github_username }}/py-words">GitHub</a></p>
     <a class="project-shot" href="{{ "/la/programmata/py-words/" | relative_url }}"><img src="{{ "/images/py-words/gui_la.webp" | relative_url }}" alt="Feneſtra py-words in modo obſcuro, articulos vocis perspicio oſtendens" loading="lazy"></a>
     <p><b>py-words</b> lexicon eſt Latino-Anglicum et Latino-Hiſpanicum, in vtramque partem, lingua Python ſcriptum. Ex programmate WORDS Guillelmi Whitaker ortum eſt, ſed codice et datis de nouo ordinatis nunc et lexicon Anglicum Lewis et Short et Hiſpanica Echave-Sustaeta et De Miguel continet. Voces Latinas declinatas vel coniugatas, et integras lineas, in formas ſuas et lemmata reſoluit, cum ſignificationibus Anglice vel Hiſpanice redditis, et voces Latinas pro Anglicis aut Hiſpanicis inuenit. In feneſtra, in linea mandatorum, in feneſtra litteraria vel in nauigatro operatur, et Python 3.13 aut recentiorem requirit, cum PySide6 pro feneſtra. Operatur etiam in KRunner, inſtrumento KDE Plasma ad programmata excitanda, et vt programma pro Android, quod totum lexicon ſecum fert nec rete orbis terrarum requirit.</p>
     <p><a class="button button-primary" href="{{ "/py-words/" | relative_url }}"><i class="fas fa-book-open" aria-hidden="true"></i> In nauigatro tuo experire</a>
@@ -23,7 +23,7 @@ Programmata ſcribo maxime lingua [Python](https://www.python.org/): inſtrument
   <li class="project project-featured" id="py-pdftools">
     <p class="feature-label">Opus precipuum</p>
     <h2><a href="https://github.com/{{ site.github_username }}/py-pdftools">py-pdftools: volumina PDF vno programmate annotare, expungere, foliare, imponere et per OCR legere</a></h2>
-    <p class="project-role">v1.59.0 · <span class="project-tags"><abbr title="in feneſtra">GUI</abbr> · <abbr title="in linea mandatorum">CLI</abbr> · Firefox</span> · <a href="https://github.com/{{ site.github_username }}/py-pdftools">GitHub</a></p>
+    <p class="project-role">v1.64.0 · <span class="project-tags"><abbr title="in feneſtra">GUI</abbr> · <abbr title="in linea mandatorum">CLI</abbr> · Firefox</span> · <a href="https://github.com/{{ site.github_username }}/py-pdftools">GitHub</a></p>
     <a class="project-shot" href="{{ "/la/programmata/py-pdftools/" | relative_url }}"><img src="{{ "/images/py-pdftools/annotate_en.webp" | relative_url }}" alt="py-pdftools in modo Annotare" loading="lazy"></a>
     <p><b>py-pdftools</b> volumina PDF tractat: ea annotat et expungit, titulos, capita et calces paginarum, ſigna aquatica et ordinem earum mutat, ad impreſſionem imponit, textum paginarum in imagines tranſlatarum per tesseract legit, et ipſos textus imagineſque eorum mutat. Septem programmata que ante ipſum ſcripſi (py-annotate, py-redact, py-foliation, py-imposition, py-pdfocr, pdf-word-finder et pdf2iso) in vna feneſtra et vna linea mandatorum coniungit, eiſque addit formulas, ſubſcriptiones numerales, verba arcana et ſignacula, necnon facultatem volumina coniungendi, diuidendi et exportandi. Ab editione 1.43.0 etiam volumina PDF ex rete aperit, et additamentum Firefox, “Open in py-pdftools”, ei nexum ad PDF vel PDF in ſchedula oſtenſum mittit. Anglice et Hiſpanice loquitur, et lingua Python cum PyMuPDF, pikepdf, reportlab et PySide6 ſcriptum eſt; vel vt AppImage aut Flatpak pro Linux, vel vt faſciculus Fedore aut Debian, vel per inſtitutorem pro Linux, vel ex fontibus cum Python 3.14 aut recentiore inſtituitur.</p>
     <p><a class="button button-primary" href="{{ "/la/programmata/py-pdftools/" | relative_url }}"><i class="fas fa-info-circle" aria-hidden="true"></i> Plura de eo</a></p>
@@ -32,7 +32,7 @@ Programmata ſcribo maxime lingua [Python](https://www.python.org/): inſtrument
   <li class="project project-featured" id="py-abbr">
     <p class="feature-label">Opus precipuum</p>
     <h2><a href="https://github.com/{{ site.github_username }}/py-abbr">py-abbr: abbreuiationes explicare et memorie tranſcriptorie hiſtoriam ſeruare in Linux</a></h2>
-    <p class="project-role">v4.10.0 · <span class="project-tags"><abbr title="in feneſtra">GUI</abbr> · KRunner</span> · <a href="https://github.com/{{ site.github_username }}/py-abbr">GitHub</a></p>
+    <p class="project-role">v4.12.1 · <span class="project-tags"><abbr title="in feneſtra">GUI</abbr> · KRunner</span> · <a href="https://github.com/{{ site.github_username }}/py-abbr">GitHub</a></p>
     <a class="project-shot" href="https://github.com/{{ site.github_username }}/py-abbr"><img src="{{ "/images/py-abbr/main_en.webp" | relative_url }}" alt="Feneſtra py-abbr in modo obſcuro, abbreuiationes pro today inuentas oſtendens" loading="lazy"></a>
     <p><b>py-abbr</b> abbreuiationes in Linux explicat: ſcribe <code>isod</code>, preme Enter, et dies hodiernus in memoriam tranſcriptoriam exſcribitur, vel, addito <code>|paste</code>, in feneſtra vbi laborabas inſeritur. In parua feneſtra inquiſitionis propria currit, que compendio clauium communi in Plasma, GNOME aliiſque menſis aperitur, et in <a href="https://userbase.kde.org/Plasma/Krunner">KRunner</a>, inſtrumento KDE Plasma 6 ad programmata excitanda, poſt verbum preſcriptum (<code>ex isod</code>); vtrumque eiſdem abbreuiationibus vtitur. Hee in vno volumine TOML ſeruantur, quod manu vel in feneſtra optionum emendatur, et dies quauis forma et lingua, memoriam tranſcriptoriam, paruas formulas que data petunt, mandata feneſtre litterarie et cola inter ſe concatenanda (litteras maiuſculas et minuſculas, ſigna citationis, lineas textus ex PDF exſcripti coniungendas) admittunt, cum exemplis pro LaTeX, lingua Latina et Hiſpanica et pro BibTeX ex DOI petendo; abbreuiationes etiam ex espanso importari poſſunt. Abbreuiationes per nomina ſua, per verba deſcriptionum et per litteras ordine ſcriptas, aliis interpoſitis, inueniuntur (<code>mcrns</code> inuenit <code>macrons</code>), et feneſtra eas per greges oſtendere poteſt. Signa emoji quoque per nomina, Anglice vel Hiſpanice ſcripta, inuenit (<code>emoji star</code>). Feneſtra preterea propriam memorie tranſcriptorie hiſtoriam ſeruat, cum textibus et imaginibus: ſingula figi, emendari, annotatione augeri, queri et plura ſimul inſeri poſſunt, verba arcana autem, ea que in programmatis a te excluſis exſcribuntur et magna exſcripta numquam ſeruantur; in Plasma locum Klipper tenere poteſt, cum Meta+V. Vſque ad editionem tertiam krunner-abbr appellabatur. Lingua Python ſcriptum eſt, et Python 3.14 aut recentiorem cum dbus-python et PyGObject requirit, et PyQt6 vel PySide6 pro feneſtra; vt faſciculus Fedore (in Copr), vt AppImage vel Flatpak, vel ex fontibus inſtituitur.</p>
     <p><a class="button button-primary" href="https://github.com/{{ site.github_username }}/py-abbr"><i class="fab fa-github" aria-hidden="true"></i> In GitHub vide</a></p>
@@ -54,7 +54,7 @@ Programmata ſcribo maxime lingua [Python](https://www.python.org/): inſtrument
     </div>
     <div class="project-companion" id="wk">
       <h4><a href="https://github.com/{{ site.github_username }}/wk-android">wk: Wiktionary Reader</a></h4>
-      <p class="project-role">v1.5 · <span class="project-tags">Android</span> · <a href="https://github.com/{{ site.github_username }}/wk-android">GitHub</a></p>
+      <p class="project-role">v1.6 · <span class="project-tags">Android</span> · <a href="https://github.com/{{ site.github_username }}/wk-android">GitHub</a></p>
       <p>Paruum programma pro Android, quo Victionarium in inſtrumento longinquiloquo legitur, linguis quas mauis primo loco poſitis.</p>
     </div>
     <details>
@@ -105,7 +105,7 @@ Programmata ſcribo maxime lingua [Python](https://www.python.org/): inſtrument
   <li class="project" id="py-lockkeyboard">
     <h3><a href="https://github.com/{{ site.github_username }}/py-lockkeyboard">py-lockkeyboard</a></h3>
     <p class="project-tagline">Clauiaturam ad tempus claudere, vt purgetur</p>
-    <p class="project-role">v0.2.2 · <span class="project-tags"><abbr title="in feneſtra">GUI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-lockkeyboard">GitHub</a></p>
+    <p class="project-role">v0.2.3 · <span class="project-tags"><abbr title="in feneſtra">GUI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-lockkeyboard">GitHub</a></p>
     <p>Omnes clauiaturas ad tempus claudit, cum magna numeratione retrograda, vt purgari poſſint; mus et tabula tactilis operari pergunt, in Wayland et in X11.</p>
     <details>
       <summary>Plura lege</summary>
@@ -204,7 +204,7 @@ Programmata ſcribo maxime lingua [Python](https://www.python.org/): inſtrument
   <li class="project" id="py-oxytempel">
     <h3><a href="https://github.com/{{ site.github_username }}/py-oxytempel">py-oxytempel</a></h3>
     <p class="project-tagline">Forme codicis Oxygen XML Editor in Emacs, et e contrario</p>
-    <p class="project-role">v0.1.5 · <span class="project-tags"><abbr title="in linea mandatorum">CLI</abbr> · Emacs</span> · <a href="https://github.com/{{ site.github_username }}/py-oxytempel">GitHub</a></p>
+    <p class="project-role">v0.1.7 · <span class="project-tags"><abbr title="in linea mandatorum">CLI</abbr> · Emacs</span> · <a href="https://github.com/{{ site.github_username }}/py-oxytempel">GitHub</a></p>
     <p>Formas codicis Oxygen XML Editor in formas Tempel pro Emacs conuertit, et e contrario. Faſciculus pro Emacs qui vna cum eo prebetur efficit vt forme conuerſe ſicut in Oxygen ſe gerant.</p>
     <details>
       <summary>Plura lege</summary>
@@ -221,7 +221,7 @@ Programmata ſcribo maxime lingua [Python](https://www.python.org/): inſtrument
   <li class="project" id="py-svg2tikz">
     <h3><a href="https://github.com/{{ site.github_username }}/py-svg2tikz">py-svg2tikz</a></h3>
     <p class="project-tagline">Delineationes SVG in codicem TikZ mundum pro LaTeX conuerſe, et e contrario</p>
-    <p class="project-role">v0.5.2 · <span class="project-tags"><abbr title="in feneſtra">GUI</abbr> · <abbr title="in linea mandatorum">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-svg2tikz">GitHub</a></p>
+    <p class="project-role">v0.5.3 · <span class="project-tags"><abbr title="in feneſtra">GUI</abbr> · <abbr title="in linea mandatorum">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-svg2tikz">GitHub</a></p>
     <p>Delineationes SVG in codicem TikZ conuertit qui quaſi manu ſcriptus videtur: rectangula, circuli, arcus et nodi pro curuis Bézier, cum ſtilis nominatis. Etiam TikZ in SVG conuertit, et feneſtram habet que vtramque delineationem iuxta oſtendit.</p>
     <details>
       <summary>Plura lege</summary>

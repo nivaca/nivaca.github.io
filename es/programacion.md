@@ -12,7 +12,7 @@ Escribo programas sobre todo en [Python](https://www.python.org/): herramientas 
   <li class="project project-featured" id="py-words">
     <p class="feature-label">Proyecto principal</p>
     <h2><a href="https://github.com/{{ site.github_username }}/py-words">py-words: un diccionario latino con morfología</a></h2>
-    <p class="project-role">v3.45 · <span class="project-tags"><abbr title="en una ventana">GUI</abbr> · <abbr title="en la terminal, a pantalla completa">TUI</abbr> · <abbr title="en la línea de comandos">CLI</abbr> · Web · KRunner · Android</span> · <a href="https://github.com/{{ site.github_username }}/py-words">GitHub</a></p>
+    <p class="project-role">v3.47 · <span class="project-tags"><abbr title="en una ventana">GUI</abbr> · <abbr title="en la terminal, a pantalla completa">TUI</abbr> · <abbr title="en la línea de comandos">CLI</abbr> · Web · KRunner · Android</span> · <a href="https://github.com/{{ site.github_username }}/py-words">GitHub</a></p>
     <a class="project-shot" href="{{ "/es/programacion/py-words/" | relative_url }}"><img src="{{ "/images/py-words/gui_es.webp" | relative_url }}" alt="La ventana de py-words en modo oscuro, con las entradas de perspicio" loading="lazy"></a>
     <p><b>py-words</b> es un diccionario latín-inglés-latín y latín-español-latín escrito en Python. Partió de WORDS, de William Whitaker, pero el código y los datos se rediseñaron, y ahora incluye el diccionario inglés de Lewis y Short y los españoles de Echave-Sustaeta y De Miguel. Analiza palabras latinas flexionadas, y líneas enteras de latín, en sus formas y sus entradas de diccionario, con los significados en inglés o en español, y busca el latín de palabras inglesas o españolas. Funciona en una ventana, en la línea de comandos, en la terminal o en el navegador, y necesita Python 3.13 o posterior, con PySide6 para la ventana. Funciona también en KRunner, el lanzador de KDE Plasma, y como aplicación de Android, que lleva consigo el diccionario entero y no necesita conexión a internet.</p>
     <p><a class="button button-primary" href="{{ "/py-words/" | relative_url }}"><i class="fas fa-book-open" aria-hidden="true"></i> Pruébelo en el navegador</a>
@@ -23,7 +23,7 @@ Escribo programas sobre todo en [Python](https://www.python.org/): herramientas 
   <li class="project project-featured" id="py-pdftools">
     <p class="feature-label">Proyecto principal</p>
     <h2><a href="https://github.com/{{ site.github_username }}/py-pdftools">py-pdftools: anotar, censurar, foliar e imponer documentos PDF, y leerlos con OCR, en un solo programa</a></h2>
-    <p class="project-role">v1.59.0 · <span class="project-tags"><abbr title="en una ventana">GUI</abbr> · <abbr title="en la línea de comandos">CLI</abbr> · Firefox</span> · <a href="https://github.com/{{ site.github_username }}/py-pdftools">GitHub</a></p>
+    <p class="project-role">v1.64.0 · <span class="project-tags"><abbr title="en una ventana">GUI</abbr> · <abbr title="en la línea de comandos">CLI</abbr> · Firefox</span> · <a href="https://github.com/{{ site.github_username }}/py-pdftools">GitHub</a></p>
     <a class="project-shot" href="{{ "/es/programacion/py-pdftools/" | relative_url }}"><img src="{{ "/images/py-pdftools/annotate_es.webp" | relative_url }}" alt="py-pdftools en el modo Anotar" loading="lazy"></a>
     <p><b>py-pdftools</b> edita documentos PDF: los anota y los censura; cambia sus etiquetas de página, encabezados, pies de página, marcas de agua y el orden de sus páginas; los impone para imprimirlos, lee con tesseract el texto de sus páginas escaneadas y cambia el texto y las imágenes de las páginas mismas. Reúne en una sola ventana y una sola línea de comandos siete programas que escribí antes que él (py-annotate, py-redact, py-foliation, py-imposition, py-pdfocr, pdf-word-finder y pdf2iso), y les añade formularios, firmas digitales, contraseñas, marcadores, y la combinación, división y exportación de documentos. Desde la versión 1.43.0 abre también PDF de la web, y una extensión de Firefox, “Abrir en py-pdftools”, le manda un enlace a un PDF o el PDF que muestra una pestaña. Está en inglés y en español, y está escrito en Python con PyMuPDF, pikepdf, reportlab y PySide6; se instala como AppImage o Flatpak para Linux, como paquete de Fedora o de Debian, con un instalador para Linux o desde el código fuente con Python 3.14 o posterior.</p>
     <p><a class="button button-primary" href="{{ "/es/programacion/py-pdftools/" | relative_url }}"><i class="fas fa-info-circle" aria-hidden="true"></i> Más información</a></p>
@@ -32,7 +32,7 @@ Escribo programas sobre todo en [Python](https://www.python.org/): herramientas 
   <li class="project project-featured" id="py-abbr">
     <p class="feature-label">Proyecto principal</p>
     <h2><a href="https://github.com/{{ site.github_username }}/py-abbr">py-abbr: un expansor de abreviaturas y un historial del portapapeles para Linux</a></h2>
-    <p class="project-role">v4.10.0 · <span class="project-tags"><abbr title="en una ventana">GUI</abbr> · KRunner</span> · <a href="https://github.com/{{ site.github_username }}/py-abbr">GitHub</a></p>
+    <p class="project-role">v4.12.1 · <span class="project-tags"><abbr title="en una ventana">GUI</abbr> · KRunner</span> · <a href="https://github.com/{{ site.github_username }}/py-abbr">GitHub</a></p>
     <a class="project-shot" href="https://github.com/{{ site.github_username }}/py-abbr"><img src="{{ "/images/py-abbr/main_es.webp" | relative_url }}" alt="La ventana de py-abbr en modo oscuro, con las abreviaturas halladas al buscar “today”" loading="lazy"></a>
     <p><b>py-abbr</b> expande abreviaturas en Linux: se escribe <code>isod</code>, se pulsa Intro, y la fecha de hoy queda en el portapapeles o, con <code>|paste</code>, se pega en la ventana donde se estaba trabajando. Funciona en una pequeña ventana de búsqueda propia, que se abre con un atajo global en Plasma, GNOME u otros escritorios, y en <a href="https://userbase.kde.org/Plasma/Krunner">KRunner</a>, el lanzador de KDE Plasma 6, tras una palabra clave (<code>ex isod</code>); las dos usan las mismas abreviaturas. Estas están en un solo archivo TOML, que se edita a mano o en una ventana de configuración, y admiten fechas en cualquier formato e idioma, el contenido del portapapeles, pequeños formularios que piden datos, comandos de shell y filtros encadenables (mayúsculas y minúsculas, comillas, unir las líneas del texto copiado de un PDF), con ejemplos para LaTeX, latín y español y para obtener el BibTeX de un DOI; también pueden importarse abreviaturas de espanso. Las abreviaturas se encuentran por su nombre, por palabras de su descripción y por letras escritas en orden con otras en medio (<code>mcrns</code> encuentra <code>macrons</code>), y la ventana puede mostrarlas por grupos. También encuentra emojis por su nombre, en inglés o en español (<code>emoji estrella</code>). La ventana guarda además su propio historial del portapapeles, con textos e imágenes: las entradas pueden fijarse, editarse, llevar una nota, buscarse y pegarse varias a la vez, y nunca se guardan las contraseñas, lo que se copie en los programas excluidos ni las copias grandes; en Plasma puede ocupar el lugar de Klipper, con Meta+V. Hasta la versión 3 se llamó krunner-abbr. Está escrito en Python y necesita Python 3.14 o posterior con dbus-python y PyGObject, y PyQt6 o PySide6 para la ventana; se instala como paquete de Fedora (en Copr), como AppImage o como Flatpak, o desde el código fuente.</p>
     <p><a class="button button-primary" href="https://github.com/{{ site.github_username }}/py-abbr"><i class="fab fa-github" aria-hidden="true"></i> Véalo en GitHub</a></p>
@@ -54,7 +54,7 @@ Escribo programas sobre todo en [Python](https://www.python.org/): herramientas 
     </div>
     <div class="project-companion" id="wk">
       <h4><a href="https://github.com/{{ site.github_username }}/wk-android">wk: Wiktionary Reader</a></h4>
-      <p class="project-role">v1.5 · <span class="project-tags">Android</span> · <a href="https://github.com/{{ site.github_username }}/wk-android">GitHub</a></p>
+      <p class="project-role">v1.6 · <span class="project-tags">Android</span> · <a href="https://github.com/{{ site.github_username }}/wk-android">GitHub</a></p>
       <p>Una pequeña aplicación de Android para leer el Wiktionary en el teléfono, que muestra primero las lenguas que usted prefiera.</p>
     </div>
     <details>
@@ -105,7 +105,7 @@ Escribo programas sobre todo en [Python](https://www.python.org/): herramientas 
   <li class="project" id="py-lockkeyboard">
     <h3><a href="https://github.com/{{ site.github_username }}/py-lockkeyboard">py-lockkeyboard</a></h3>
     <p class="project-tagline">Bloquear el teclado un rato, para limpiarlo</p>
-    <p class="project-role">v0.2.2 · <span class="project-tags"><abbr title="en una ventana">GUI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-lockkeyboard">GitHub</a></p>
+    <p class="project-role">v0.2.3 · <span class="project-tags"><abbr title="en una ventana">GUI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-lockkeyboard">GitHub</a></p>
     <p>Bloquea todos los teclados un rato, con una cuenta regresiva grande, para poder limpiarlos; el ratón y el touchpad siguen andando, en Wayland y en X11.</p>
     <details>
       <summary>Leer más</summary>
@@ -204,7 +204,7 @@ Escribo programas sobre todo en [Python](https://www.python.org/): herramientas 
   <li class="project" id="py-oxytempel">
     <h3><a href="https://github.com/{{ site.github_username }}/py-oxytempel">py-oxytempel</a></h3>
     <p class="project-tagline">Las plantillas de código de Oxygen XML Editor en Emacs, y de vuelta</p>
-    <p class="project-role">v0.1.5 · <span class="project-tags"><abbr title="en la línea de comandos">CLI</abbr> · Emacs</span> · <a href="https://github.com/{{ site.github_username }}/py-oxytempel">GitHub</a></p>
+    <p class="project-role">v0.1.7 · <span class="project-tags"><abbr title="en la línea de comandos">CLI</abbr> · Emacs</span> · <a href="https://github.com/{{ site.github_username }}/py-oxytempel">GitHub</a></p>
     <p>Convierte las plantillas de código de Oxygen XML Editor en plantillas de Tempel para Emacs, y viceversa. Un paquete de Emacs que lo acompaña hace que se comporten como en Oxygen.</p>
     <details>
       <summary>Leer más</summary>
@@ -221,7 +221,7 @@ Escribo programas sobre todo en [Python](https://www.python.org/): herramientas 
   <li class="project" id="py-svg2tikz">
     <h3><a href="https://github.com/{{ site.github_username }}/py-svg2tikz">py-svg2tikz</a></h3>
     <p class="project-tagline">Dibujos SVG convertidos en código TikZ limpio para LaTeX, y viceversa</p>
-    <p class="project-role">v0.5.2 · <span class="project-tags"><abbr title="en una ventana">GUI</abbr> · <abbr title="en la línea de comandos">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-svg2tikz">GitHub</a></p>
+    <p class="project-role">v0.5.3 · <span class="project-tags"><abbr title="en una ventana">GUI</abbr> · <abbr title="en la línea de comandos">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-svg2tikz">GitHub</a></p>
     <p>Convierte dibujos SVG en código TikZ que parece escrito a mano: rectángulos, círculos, arcos y nodos en vez de curvas de Bézier, y estilos con nombre. También convierte TikZ en SVG, y tiene una ventana que muestra los dos dibujos lado a lado.</p>
     <details>
       <summary>Leer más</summary>

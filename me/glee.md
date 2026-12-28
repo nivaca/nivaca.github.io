@@ -12,7 +12,7 @@ description: "Craftes of Nicolás Vaughan for gleemen and for ſwough: to pleye 
   <li class="project" id="py-slowdown">
     <h3><a href="https://github.com/{{ site.github_username }}/py-slowdown">py-slowdown</a></h3>
     <p class="project-tagline">To pleyen glee more ſlowe or more ſwifte wiþouten ſhiftynge þe heiȝte of þe ſwough</p>
-    <p class="project-role">v2.4.1 · <span class="project-tags"><abbr title="in a wyndowe">GUI</abbr> · Android · Firefox</span> · <a href="https://github.com/{{ site.github_username }}/py-slowdown">GitHub</a></p>
+    <p class="project-role">v2.4.2 · <span class="project-tags"><abbr title="in a wyndowe">GUI</abbr> · Android · Firefox</span> · <a href="https://github.com/{{ site.github_username }}/py-slowdown">GitHub</a></p>
     <p>Pleyeþ glee more ſlowe or more ſwifte wiþouten ſhiftynge þe heiȝte of þe ſwough, for to pleyen a ſong ofte ouer and lernen it by ere. It haþ rynges, fyndeþ þe note of a ſtrecche, telleþ beetes er þe glee bigynne, openeþ þe ſwough of quik-ſiȝtes of YouTube (eek from Firefox, wiþ an eekynge of his owene), and haþ a ſhap for Android þat openeþ þe ſame writtes.</p>
     <p><a class="button button-primary" href="{{ "/me/engynes/py-slowdown/" | relative_url }}"><i class="fas fa-info-circle" aria-hidden="true"></i> More þerof</a></p>
   </li>
@@ -20,7 +20,7 @@ description: "Craftes of Nicolás Vaughan for gleemen and for ſwough: to pleye 
   <li class="project" id="py-tuner">
     <h3><a href="https://github.com/{{ site.github_username }}/py-tuner">py-tuner</a></h3>
     <p class="project-tagline">A riȝt temprour of ſtrenges, wiþ a nedle and a ſtrobe</p>
-    <p class="project-role">v0.7.0 · <span class="project-tags"><abbr title="in a wyndowe">GUI</abbr> · <abbr title="in an ende-ſtede þat filleþ al þe ſhewe-glas">TUI</abbr> · <abbr title="on þe heſte-lyne">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-tuner">GitHub</a></p>
+    <p class="project-role">v0.7.1 · <span class="project-tags"><abbr title="in a wyndowe">GUI</abbr> · <abbr title="in an ende-ſtede þat filleþ al þe ſhewe-glas">TUI</abbr> · <abbr title="on þe heſte-lyne">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-tuner">GitHub</a></p>
     <p>A temprour of ſtrenges for giterne, baſſe, grete fiþele and fiþele, or for any note, wiþ a nedle and a ſtrobe. It fyndeþ þe ground ſwough from alle þe ſwoughes aboue it, ſo þat a lowe ſtreng is wel tempred, al be it herd þurgh a ſmal ſwough-taker.</p>
     <details>
       <summary>Rede more</summary>
@@ -31,7 +31,7 @@ description: "Craftes of Nicolás Vaughan for gleemen and for ſwough: to pleye 
   <li class="project" id="py-metronome">
     <h3><a href="https://github.com/{{ site.github_username }}/py-metronome">py-metronome</a></h3>
     <p class="project-tagline">A beet-ſmytere wiþ heuy beetes, ſmale delynges and a ſwiftneſſe ſmyten by honde</p>
-    <p class="project-role">v0.1.3 · <span class="project-tags"><abbr title="in a wyndowe">GUI</abbr> · <abbr title="in an ende-ſtede þat filleþ al þe ſhewe-glas">TUI</abbr> · <abbr title="on þe heſte-lyne">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-metronome">GitHub</a></p>
+    <p class="project-role">v0.1.4 · <span class="project-tags"><abbr title="in a wyndowe">GUI</abbr> · <abbr title="in an ende-ſtede þat filleþ al þe ſhewe-glas">TUI</abbr> · <abbr title="on þe heſte-lyne">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-metronome">GitHub</a></p>
     <p>A beet-ſmytere wiþ heuy beetes, ſmale delynges, ſeuen ſwoughes and a ſwiftneſſe ſmyten by honde. Ech clik falleþ on his riȝte ſample, and a ſtirynge ſiȝte ſheweþ þe beet.</p>
     <div class="project-companion" id="py-metronome-android">
       <h4><a href="https://github.com/{{ site.github_username }}/py-metronome-android">py-metronome for Android</a></h4>
