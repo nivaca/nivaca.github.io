@@ -7,7 +7,7 @@ permalink: /la/programmata/py-words/
 description: py-words, lexicon Latinum formas vocum reſoluens, a Nicolao Vaughan confectum, omnibus formis quibus prebetur (feneſtra, linea mandatorum, feneſtra litteraria, pagina retis, KRunner et Android); quomodo inſtituatur, et editiones eius.
 ---
 
-py-words voces Latinas flexas, et integras lineas Latinas, in formas ſuas et in articulos lexici reſoluit, ſignificationibus Anglice vel Hiſpanice redditis, et voces Latinas Anglicis vel Hiſpanicis reſpondentes inuenit. Ortum eſt ex programmate *WORDS* Guillelmi Whitaker, fideliter in linguam Python tranſlato ex verſione Ada que in [mk270/whitakers-words](https://github.com/mk270/whitakers-words) ſeruatur. Deinde illud more Python vſitato denuo compoſui, eiſdem reſolutionibus ſeruatis, inuentis clarius propoſitis, datis in XML poſitis; lexicon autem ex eo tempore auctum eſt ex Lewis et Short, ex De Miguel et Echave-Sustaeta pro parte Hiſpanica, et ex indice verborum medii eui Latham.
+py-words voces Latinas flexas, et integras lineas Latinas, in formas ſuas et in articulos lexici reſoluit, ſignificationibus Anglice vel Hiſpanice redditis, et voces Latinas Anglicis vel Hiſpanicis reſpondentes inuenit. Ortum eſt ex programmate *WORDS* Guillelmi Whitaker, fideliter in linguam Python tranſlato ex verſione Ada que in [mk270/whitakers-words](https://github.com/mk270/whitakers-words) ſeruatur. Deinde illud more Python vſitato denuo compoſui, eiſdem reſolutionibus ſeruatis, inuentis clarius propoſitis, datis in XML poſitis; lexicon autem ex eo tempore auctum eſt ex Lewis et Short, ex De Miguel et Echave-Sustaeta pro parte Hiſpanica, ex indice verborum medii eui Latham, et ex vocibus raris ac medii eui que in Victionario inueniuntur.
 
 <div class="buttons">
   <a class="button button-primary" href="{{ "/py-words/" | relative_url }}"><i class="fas fa-book-open" aria-hidden="true"></i> py-words in rete aperi</a>
@@ -38,7 +38,7 @@ Scribe *laudatus*, et py-words dicit quid eſſe poſſit:
 
 Quiſque articulus oſtendit partes principales et grammaticam, notas etatis, frequentie et fontis inter vncos, ſignificationem, et omnes formas quas vox eſſe poteſt, radice a terminatione diſtincta, vocalibus longis notatis (*amīc-ōrum*, *am-ābat*). Reſolutiones abbreuiationibus ſcribuntur quas Leipzig Glossing Rules preſcribunt (`GEN.PL`, `2SG.PRF.ACT.IND`), et in feneſtra et in pagina retis quelibet nota et quelibet abbreuiatio, mure ſuper eam poſito, ſe ipſam explicat. Prefixa, ſuffixa et enclitica ſuis queque lineis oſtenduntur, itemque artificia quibus opus fuit ad vocem inueniendam: orthographie medii eui (*michi*, *ecclesie*, *hystorie*), perfecta ſyncopata, due voces vt vna ſcripte. Vox mendoſe ſcripta non perit: inquiſitio approximata orthographias vna littera diſtantes temptat (*amcius* inuenit *amicus*).
 
-Inquiſitio etiam in partem contrariam procedit, a voce Anglica vel Hiſpanica ad Latinam. Feneſtra autem, feneſtra litteraria, linea mandatorum et pagina retis poſſunt, loco articulorum ipſius py-words, articulos [Logeion](https://logeion.uchicago.edu) oſtendere, quod dictionaria Latina Vniuerſitatis Chicagienſis complectitur (Lewis et Short, Gaffiot, Georges, Du Cange, DMLBS et alia). Logeion formas flexas non reſoluit; quare py-words vocem prius reſoluit, deinde lemmata eius a Logeion petit.
+Inquiſitio etiam in partem contrariam procedit, a voce Anglica vel Hiſpanica ad Latinam. Feneſtra autem, feneſtra litteraria, linea mandatorum et pagina retis poſſunt, loco articulorum ipſius py-words, articulos [Logeion](https://logeion.uchicago.edu) oſtendere, quod dictionaria Latina Vniuerſitatis Chicagienſis complectitur (Lewis et Short, Gaffiot, Georges, Du Cange, DMLBS et alia). Logeion formas flexas non reſoluit; quare py-words vocem prius reſoluit, deinde lemmata eius a Logeion petit. Inuenta etiam ad articulos vnius ex dictionariis ex quibus py-words conflatum eſt reſtringi poſſunt (WORDS, Latham, Lewis et Short et Victionarium Anglice; De Miguel, Echave-Sustaeta et Victionarium Hiſpanice), cum ipſius dictionarii ſignificationibus.
 
 ## Programmata
 
@@ -95,17 +95,18 @@ Omnia eodem lexico, eiſdem optionibus et eadem hiſtoria inquiſitionum vtuntur
 
 ## Lingue
 
-Programmata Anglice, Hiſpanice vel Latine medii eui loquuntur: tabelle, nuntii, auxilium et optiones eorum, editores, et commentarii voluminis optionum. Lingua eligitur per bullam que notam eius oſtendit (EN, ES, LA), et electio omnibus programmatis communis ſeruatur. Significationes Anglice vel Hiſpanice redduntur; facie Latina adhibita, in alterutra harum manent. Significationes Hiſpanice ex dictionariis Latino-Hiſpanicis De Miguel et Echave-Sustaeta ſumuntur, vbicumque ea vocem habent; cetere ex Anglicis tranſlate ſunt. Alie lingue addi poſſunt, ſingule ſingulis voluminibus XML.
+Programmata Anglice, Hiſpanice vel Latine medii eui loquuntur: tabelle, nuntii, auxilium et optiones eorum, editores, et commentarii voluminis optionum. Lingua eligitur per bullam que notam eius oſtendit (EN, ES, LA), et electio omnibus programmatis communis ſeruatur. Significationes Anglice vel Hiſpanice redduntur; facie Latina adhibita, in alterutra harum manent. Significationes Hiſpanice ex dictionariis Latino-Hiſpanicis De Miguel et Echave-Sustaeta, et ex Victionario Hiſpanico, ſumuntur, vbicumque ea vocem habent; cetere ex Anglicis tranſlate ſunt. Alie lingue addi poſſunt, ſingule ſingulis voluminibus XML.
 
 ## Lexicon
 
-Lexicon eſt volumen XML 93.373 articulorum, cuius flexiones, forme irregulares, affixa et vocales longe in voluminibus propriis ſeruantur. Ex his operibus conflatum eſt:
+Lexicon eſt volumen XML 94.876 articulorum, cuius flexiones, forme irregulares, affixa et vocales longe in voluminibus propriis ſeruantur. Ex his operibus conflatum eſt:
 
 - *WORDS*, auctore Guillelmo Whitaker (1936–2010): reſolutiones, flexiones et articuli originales.
 - R. E. Latham, *Revised Medieval Latin Word-List from British and Irish Sources* (1965): ſenſus medii eui, voces noue et orthographie varie.
 - J. Echave-Sustaeta, *Lengua latina. Vocabulario básico*: articuli correcti et additi, Anglice et Hiſpanice.
 - C. T. Lewis et C. Short, *A Latin Dictionary* (1879), ex Perseus Digital Library: 6.653 voces rare, 1.783 nomina propria, et definitiones Anglice 30.601 articulorum.
 - R. de Miguel et marchio de Morante, *Nuevo diccionario latino-español etimológico* (1867): 25.149 voces et nomina propria, et plereque ſignificationes Hiſpanice.
+- Victionarium Anglicum (CC BY-SA 4.0), prout wiktextract (kaikki.org) id excerpſit: 1.503 voces rare, medii eui et Latinitatis recentioris, cum ſignificationibus ſuis; et Victionarium Hiſpanicum: ſignificationes Hiſpanice 267 articulorum.
 - *Collatinus*, auctoribus Yves Ouvrard et Philippe Verkerk: vocales longe radicum et terminationum; ordo lectionum ſecundum frequentiam, ex numeris LASLA (Université de Liège), et lectio in contextu.
 
 Duo editores, alter in feneſtra, alter in feneſtra litteraria, articulos addunt, corrigunt et delent, et examinator data probat.
@@ -158,4 +159,5 @@ Precipui gradus, a prima editione vſque ad preſentem. [Index mutationum](https
   <li><span class="when">3.43<br>X Dec.</span><span>Feneſtra in occulto currens manere poteſt, cum inſigni in area notitiarum, et tum ſtatim aperitur; in PythonAnywhere, vnde Logeion attingi non poteſt, nexus ad eandem inquiſitionem in py-words.uniandes.edu.co.</span></li>
   <li><span class="when">3.44–3.45<br>XV Dec.</span><span>Quattuor pagine Logeion ſimul petuntur, et inquiſitio interrumpi poteſt; View &gt; Back et Forward in feneſtra, que magnitudine ſua vltima aperitur; pagina retis in inſtrumento longinquiloquo facilior et decies celerior; Help &gt; What's new…, cum notis cuiuſque editionis in lingua faciei.</span></li>
   <li><span class="when">3.46–3.47<br>XVII Dec.</span><span>AppImage et inſtitutor pro Linux feneſtram aperiunt etiam in ſyſtematibus quibus bibliothece X11 a Qt requiſite deſunt, vt in Ubuntu 22.04 nouiter inſtituto.</span></li>
+  <li><span class="when">3.48–3.49<br>XXVIII Dec.</span><span>1.503 voces rare, medii eui et Latinitatis recentioris ex Victionario Anglico, et ſignificationes Hiſpanice ex Hiſpanico: 94.876 articuli; inuenta ad articulos vnius dictionarii, cum ſignificationibus eius, reſtringi poſſunt.</span></li>
 </ul>

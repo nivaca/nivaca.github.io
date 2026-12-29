@@ -7,7 +7,7 @@ permalink: /me/engynes/py-words/
 description: py-words, a word-hoord of Latyn þat telleþ þe ſhapes of þe wordes, maad by Nicolás Vaughan, in alle hiſe ſhapes (wyndowe, heſte-lyne, ende-ſtede, webbe, KRunner and Android), how to ſetten it vp, and hiſe verſiouns.
 ---
 
-py-words vnbyndeþ bowed Latyn wordes, and hoole lynes of Latyn, into hir ſhapes and hir heed-wordes in þe word-hoord, wiþ þe meenynges in (poſt-)modern Engliſſh or in Spaigniſſh, and it fyndeþ þe Latyn for modern Engliſſh or Spaigniſſh wordes. It bigan as a trewe ouerſettynge into Python of þe *WORDS* of William Whitaker, from þe ſhap in Ada þat is kept at [mk270/whitakers-words](https://github.com/mk270/whitakers-words). Þanne I ſhoop it newe as wonted Python, wiþ þe ſame vnbyndynges, a clerer ſhewynge and his tellynges in XML, and ſiþen haþ þe word-hoord woxen wiþ Lewis and Short, wiþ De Miguel and Echave-Sustaeta for þe Spaigniſſh, and wiþ Lathams word-rewe of þe Middel Elde.
+py-words vnbyndeþ bowed Latyn wordes, and hoole lynes of Latyn, into hir ſhapes and hir heed-wordes in þe word-hoord, wiþ þe meenynges in (poſt-)modern Engliſſh or in Spaigniſſh, and it fyndeþ þe Latyn for modern Engliſſh or Spaigniſſh wordes. It bigan as a trewe ouerſettynge into Python of þe *WORDS* of William Whitaker, from þe ſhap in Ada þat is kept at [mk270/whitakers-words](https://github.com/mk270/whitakers-words). Þanne I ſhoop it newe as wonted Python, wiþ þe ſame vnbyndynges, a clerer ſhewynge and his tellynges in XML, and ſiþen haþ þe word-hoord woxen wiþ Lewis and Short, wiþ De Miguel and Echave-Sustaeta for þe Spaigniſſh, wiþ Lathams word-rewe of þe Middel Elde, and wiþ ſelde wordes, and wordes of þe Middel Elde and of þe newe Latyn, from Wiktionary.
 
 <div class="buttons">
   <a class="button button-primary" href="{{ "/py-words/" | relative_url }}"><i class="fas fa-book-open" aria-hidden="true"></i> Opene py-words on þe world-nette</a>
@@ -38,7 +38,7 @@ Write *laudatus*, and py-words ſeiþ what it may be:
 
 Ech heed-word ſheweþ hiſe heed-deles and his ſpeche-lore, þe tokenes of his elde, of his ofteneſſe and of his ſpryng wiþinne hokes, þe meenynge, and euery ſhap þat þe word may take, writen as ſtemme and endynge wiþ þe longe ſteuene-lettres merked (*amīc-ōrum*, *am-ābat*). Þe vnbyndynges vſen þe ſhortynges of þe Leipzig Glossing Rules (`GEN.PL`, `2SG.PRF.ACT.IND`), and in þe wyndowe and on þe leef of þe webbe ech token and ech ſhortynge vnfoldeþ itſelf vnder þe mous. Fore-ſettynges, after-ſettynges and hangynge wordes ben ſhewed on a lyne by hemſelf, and ſo ben þe ſleiȝtes þat ben nedeful to fynden a word: ſpellynges of þe Middel Elde (*michi*, *ecclesie*, *hystorie*), ſhorted fuldoon tydes, two wordes writen as oon. A word wiþ a myſwritynge is nat loſt: þe ſekynge by likneſſe fondeþ þe ſpellynges þat ben oon lettre awey (*amcius* fyndeþ *amicus*).
 
-Þe ſekynge gooþ eek þat oþer wey, from a word of modern Engliſſh or of Spaigniſſh to þe Latyn. And þe wyndowe, þe ende-ſtede, þe heſte-lyne and þe leef of þe webbe may ſhewe, in ſtede of þe heed-wordes of py-words itſelf, þo of [Logeion](https://logeion.uchicago.edu), þe Latyn word-hoordes of þe lore-hous of Chicago (Lewis and Short, Gaffiot, Georges, Du Cange, þe DMLBS and oþere). Logeion vnbyndeþ nat bowed ſhapes, and þerfore py-words vnbyndeþ þe word firſt and axeþ Logeion for hiſe heed-ſhapes.
+Þe ſekynge gooþ eek þat oþer wey, from a word of modern Engliſſh or of Spaigniſſh to þe Latyn. And þe wyndowe, þe ende-ſtede, þe heſte-lyne and þe leef of þe webbe may ſhewe, in ſtede of þe heed-wordes of py-words itſelf, þo of [Logeion](https://logeion.uchicago.edu), þe Latyn word-hoordes of þe lore-hous of Chicago (Lewis and Short, Gaffiot, Georges, Du Cange, þe DMLBS and oþere). Logeion vnbyndeþ nat bowed ſhapes, and þerfore py-words vnbyndeþ þe word firſt and axeþ Logeion for hiſe heed-ſhapes. Þe fyndynges mowe eek holde oonly þe heed-wordes of oon of þe word-hoordes of whiche py-words was maad (WORDS, Latham, Lewis and Short and Wiktionary in modern Engliſſh; De Miguel, Echave-Sustaeta and Wiktionary in Spaigniſſh), wiþ þe meenynges of þat word-hoord.
 
 ## Þe craftes
 
@@ -95,17 +95,18 @@ Alle þei deelen þe ſame word-hoord, þe ſame ſettynges and þe ſame tale o
 
 ## Speches
 
-Þe craftes ſpeken Engliſſh, Spaigniſſh or Latyn of þe Middel Elde: hir cheſynge-rewes, erendes, helpe and ſettynges, þe beteres and þe biwritynges of þe writ of ſettynges. Þe ſpeche is choſen wiþ a knop þat ſheweþ his token (EN, ES, LA), and þe cheſynge is kept for euery craft. Þe meenynges ben in modern Engliſſh or in Spaigniſſh; wiþ þe Latyn face þei dwellen in oon of þiſe two. Þe Spaigniſſh meenynges comen from þe Latyn-Spaigniſſh word-hoordes of De Miguel and Echave-Sustaeta whereſo þei han þe word, and þe oþere were ouerſet from þe modern Engliſſh. Oþere ſpeches may be eeked, oon writ of XML for ech.
+Þe craftes ſpeken Engliſſh, Spaigniſſh or Latyn of þe Middel Elde: hir cheſynge-rewes, erendes, helpe and ſettynges, þe beteres and þe biwritynges of þe writ of ſettynges. Þe ſpeche is choſen wiþ a knop þat ſheweþ his token (EN, ES, LA), and þe cheſynge is kept for euery craft. Þe meenynges ben in modern Engliſſh or in Spaigniſſh; wiþ þe Latyn face þei dwellen in oon of þiſe two. Þe Spaigniſſh meenynges comen from þe Latyn-Spaigniſſh word-hoordes of De Miguel and Echave-Sustaeta, and from þe Spaigniſſh Wiktionary, whereſo þei han þe word, and þe oþere were ouerſet from þe modern Engliſſh. Oþere ſpeches may be eeked, oon writ of XML for ech.
 
 ## Þe word-hoord
 
-Þe word-hoord is a writ of XML of 93,373 heed-wordes, wiþ his bowynges, vnrewly ſhapes, fore- and after-ſettynges and longe ſteuene-lettres in writtes of hir owene. It comeþ from þiſe werkes:
+Þe word-hoord is a writ of XML of 94,876 heed-wordes, wiþ his bowynges, vnrewly ſhapes, fore- and after-ſettynges and longe ſteuene-lettres in writtes of hir owene. It comeþ from þiſe werkes:
 
 - *WORDS*, by William Whitaker (1936–2010): þe vnbyndynges, þe bowynges and þe firſte heed-wordes.
 - R. E. Latham, *Revised Medieval Latin Word-List from British and Irish Sources* (1965): meenynges of þe Middel Elde, newe wordes and oþere ſpellynges.
 - J. Echave-Sustaeta, *Lengua latina. Vocabulario básico*: heed-wordes beted and eeked, in modern Engliſſh and Spaigniſſh.
 - C. T. Lewis and C. Short, *A Latin Dictionary* (1879), from þe Perseus Digital Library: 6,653 ſelde wordes, 1,783 names, and þe modern Engliſſh meenynges of 30,601 heed-wordes.
 - R. de Miguel and þe Marqués de Morante, *Nuevo diccionario latino-español etimológico* (1867): 25,149 wordes and names, and þe mooſte deel of þe Spaigniſſh meenynges.
+- Þe Engliſſh Wiktionary (CC BY-SA 4.0), as wiktextract (kaikki.org) draweþ it out: 1,503 ſelde wordes, and wordes of þe Middel Elde and of þe newe Latyn, wiþ hir meenynges; and þe Spaigniſſh Wiktionary: þe Spaigniſſh meenynges of 267 heed-wordes.
 - *Collatinus*, by Yves Ouvrard and Philippe Verkerk: þe longe ſteuene-lettres of þe ſtemmes and endynges; þe rewe of þe redynges by how ofte þei fallen, from þe tellynges of þe LASLA (Université de Liège), and þe redynge of a word by þe wordes aboute it.
 
 Two beteres, oon in a wyndowe and oon in þe ende-ſtede, eeken, beten and doon awey heed-wordes, and a fondere fondeþ þe tellynges.
@@ -158,4 +159,5 @@ Euery forþ-ſendynge is ytokned, and is on [GitHub](https://github.com/{{ site.
   <li><span class="when">3.43<br>.x. Dec.</span><span>Þe wyndowe may abyde, rennynge bihynde, wiþ a token in þe tray, and þanne openeþ anon; on PythonAnywhere, þere Logeion may nat ben reached, a lynk to þe ſame ſekynge on py-words.uniandes.edu.co.</span></li>
   <li><span class="when">3.44–3.45<br>.xv. Dec.</span><span>Four leues of Logeion axed at ones, and a ſekynge may ben ſtynted; View &gt; Back and Forward in þe wyndowe, þat openeþ at his laſte mikelneſſe; þe leef of þe webbe eſier on þe fer-ſpekere and ten tymes ſwifter; Help &gt; What's new…, wiþ þe notes of ech verſioun in þe ſpeche of þe face.</span></li>
   <li><span class="when">3.46–3.47<br>.xvii. Dec.</span><span>Þe AppImage and þe ſettere vp for Linux openen þe wyndowe on groundes wiþouten þe bok-hoordes of X11 þat Qt nedeþ, as a newe Ubuntu 22.04.</span></li>
+  <li><span class="when">3.48–3.49<br>.xxviii. Dec.</span><span>1,503 ſelde wordes, and wordes of þe Middel Elde and of þe newe Latyn, from þe Engliſſh Wiktionary, and Spaigniſſh meenynges from þe Spaigniſſh oon: 94,876 heed-wordes; þe fyndynges mowe holde oonly þe heed-wordes of oon word-hoord, wiþ his meenynges.</span></li>
 </ul>

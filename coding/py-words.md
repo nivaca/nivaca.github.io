@@ -7,7 +7,7 @@ permalink: /coding/py-words/
 description: py-words, a Latin dictionary with morphology by Nicolás Vaughan, in all its forms (window, command line, terminal, web, KRunner and Android), how to install it, and its versions.
 ---
 
-py-words analyses inflected Latin words, and whole lines of Latin, into their forms and dictionary entries, with the meanings in English or in Spanish, and it finds the Latin for English or Spanish words. It began as a faithful Python translation of William Whitaker's *WORDS*, from the Ada version kept at [mk270/whitakers-words](https://github.com/mk270/whitakers-words). I then redesigned it as ordinary Python, with the same analyses, a clearer output and its data in XML, and the dictionary has grown since then with Lewis and Short, with De Miguel and Echave-Sustaeta for Spanish, and with Latham's medieval word-list.
+py-words analyses inflected Latin words, and whole lines of Latin, into their forms and dictionary entries, with the meanings in English or in Spanish, and it finds the Latin for English or Spanish words. It began as a faithful Python translation of William Whitaker's *WORDS*, from the Ada version kept at [mk270/whitakers-words](https://github.com/mk270/whitakers-words). I then redesigned it as ordinary Python, with the same analyses, a clearer output and its data in XML, and the dictionary has grown since then with Lewis and Short, with De Miguel and Echave-Sustaeta for Spanish, with Latham's medieval word-list, and with rare and medieval words from Wiktionary.
 
 <div class="buttons">
   <a class="button button-primary" href="{{ "/py-words/" | relative_url }}"><i class="fas fa-book-open" aria-hidden="true"></i> Open py-words online</a>
@@ -38,7 +38,7 @@ Type *laudatus* and py-words says what it can be:
 
 Each entry shows its principal parts and its grammar, the codes of its age, frequency and source in brackets, the meaning, and every form the word can be, written as stem and ending with the long vowels marked (*amīc-ōrum*, *am-ābat*). The analyses use the abbreviations of the Leipzig Glossing Rules (`GEN.PL`, `2SG.PRF.ACT.IND`), and in the window and on the web page each code and each abbreviation explains itself under the mouse. Prefixes, suffixes and enclitics are shown on their own line, and so are the tricks needed to find a word: medieval spellings (*michi*, *ecclesie*, *hystorie*), syncopated perfects, two words written as one. A word with a typo is not lost: the fuzzy search tries the spellings one letter away (*amcius* finds *amicus*).
 
-The search also goes the other way, from an English or Spanish word to the Latin. And the window, the terminal, the command line and the web page can show, instead of py-words' own entries, those of [Logeion](https://logeion.uchicago.edu), the Latin dictionaries of the University of Chicago (Lewis and Short, Gaffiot, Georges, Du Cange, the DMLBS and others). Logeion does not analyse inflected forms, so py-words analyses the word first and asks Logeion for its lemmas.
+The search also goes the other way, from an English or Spanish word to the Latin. And the window, the terminal, the command line and the web page can show, instead of py-words' own entries, those of [Logeion](https://logeion.uchicago.edu), the Latin dictionaries of the University of Chicago (Lewis and Short, Gaffiot, Georges, Du Cange, the DMLBS and others). Logeion does not analyse inflected forms, so py-words analyses the word first and asks Logeion for its lemmas. The results can also keep only the entries of one of the dictionaries py-words was made from (WORDS, Latham, Lewis and Short and Wiktionary in English; De Miguel, Echave-Sustaeta and Wiktionary in Spanish), with that dictionary's meanings.
 
 ## The programs
 
@@ -95,17 +95,18 @@ All of them share the same dictionary, the same settings and the same history of
 
 ## Languages
 
-The programs speak English, Spanish or Medieval Latin: their menus, messages, help and settings, the editors and the comments of the configuration file. The language is chosen with a button that shows its code (EN, ES, LA), and the choice is kept for every program. The meanings are in English or in Spanish; with the Latin interface they stay in one of these two. The Spanish meanings come from the Latin-Spanish dictionaries of De Miguel and Echave-Sustaeta wherever they have the word, and the rest were translated from the English. Other languages can be added, one XML file for each.
+The programs speak English, Spanish or Medieval Latin: their menus, messages, help and settings, the editors and the comments of the configuration file. The language is chosen with a button that shows its code (EN, ES, LA), and the choice is kept for every program. The meanings are in English or in Spanish; with the Latin interface they stay in one of these two. The Spanish meanings come from the Latin-Spanish dictionaries of De Miguel and Echave-Sustaeta, and from the Spanish Wiktionary, wherever they have the word, and the rest were translated from the English. Other languages can be added, one XML file for each.
 
 ## The dictionary
 
-The dictionary is an XML file of 93,373 entries, with its inflections, irregular forms, affixes and long vowels in files of their own. It comes from these works:
+The dictionary is an XML file of 94,876 entries, with its inflections, irregular forms, affixes and long vowels in files of their own. It comes from these works:
 
 - *WORDS*, by William Whitaker (1936–2010): the analyses, the inflections and the original entries.
 - R. E. Latham, *Revised Medieval Latin Word-List from British and Irish Sources* (1965): medieval senses, new words and spelling variants.
 - J. Echave-Sustaeta, *Lengua latina. Vocabulario básico*: corrected and added entries, in English and Spanish.
 - C. T. Lewis and C. Short, *A Latin Dictionary* (1879), from the Perseus Digital Library: 6,653 rare words, 1,783 names, and the English definitions of 30,601 entries.
 - R. de Miguel and the Marqués de Morante, *Nuevo diccionario latino-español etimológico* (1867): 25,149 words and names, and most of the Spanish meanings.
+- The English Wiktionary (CC BY-SA 4.0), as extracted by wiktextract (kaikki.org): 1,503 rare, medieval and New Latin words, with their meanings; and the Spanish Wiktionary: the Spanish meanings of 267 entries.
 - *Collatinus*, by Yves Ouvrard and Philippe Verkerk: the long vowels of the stems and endings; the order of the readings by how often they occur, from the counts of the LASLA (Université de Liège), and the reading in context.
 
 Two editors, one in a window and one in the terminal, add, correct and delete entries, and a checker tests the data.
@@ -158,4 +159,5 @@ The main steps, from the first version to the present one. The [changelog](https
   <li><span class="when">3.43<br>10 Dec.</span><span>The window can keep running in the background, with an icon in the system tray, and then opens at once; on PythonAnywhere, where Logeion can't be reached, a link to the same search on py-words.uniandes.edu.co.</span></li>
   <li><span class="when">3.44–3.45<br>15 Dec.</span><span>Logeion asked four pages at a time, and a search can be stopped; View &gt; Back and Forward in the window, which opens at its last size; the web page easier to use on phones and ten times faster; Help &gt; What's new…, with the notes of each version in the language of the interface.</span></li>
   <li><span class="when">3.46–3.47<br>17 Dec.</span><span>The AppImage and the installer for Linux open the window on systems without the X11 libraries that Qt needs, such as a new Ubuntu 22.04.</span></li>
+  <li><span class="when">3.48–3.49<br>28 Dec.</span><span>1,503 rare, medieval and New Latin words from the English Wiktionary, and Spanish meanings from the Spanish one: 94,876 entries; the results can keep only the entries of one dictionary, with its meanings.</span></li>
 </ul>

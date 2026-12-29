@@ -7,7 +7,7 @@ permalink: /es/programacion/py-words/
 description: py-words, un diccionario latino con morfología, de Nicolás Vaughan, en todas sus formas (ventana, línea de comandos, terminal, web, KRunner y Android), cómo instalarlo y sus versiones.
 ---
 
-py-words analiza palabras latinas flexionadas, y líneas enteras de latín, en sus formas y sus entradas de diccionario, con los significados en inglés o en español, y busca el latín de palabras inglesas o españolas. Empezó como una traducción fiel a Python de *WORDS*, de William Whitaker, a partir de la versión en Ada que se mantiene en [mk270/whitakers-words](https://github.com/mk270/whitakers-words). Luego lo rehíce como Python corriente, con los mismos análisis, una salida más clara y sus datos en XML; desde entonces el diccionario ha crecido con Lewis y Short, con De Miguel y Echave-Sustaeta para el español y con la lista de palabras medievales de Latham.
+py-words analiza palabras latinas flexionadas, y líneas enteras de latín, en sus formas y sus entradas de diccionario, con los significados en inglés o en español, y busca el latín de palabras inglesas o españolas. Empezó como una traducción fiel a Python de *WORDS*, de William Whitaker, a partir de la versión en Ada que se mantiene en [mk270/whitakers-words](https://github.com/mk270/whitakers-words). Luego lo rehíce como Python corriente, con los mismos análisis, una salida más clara y sus datos en XML; desde entonces el diccionario ha crecido con Lewis y Short, con De Miguel y Echave-Sustaeta para el español con la lista de palabras medievales de Latham y con palabras raras y medievales del Wiktionary.
 
 <div class="buttons">
   <a class="button button-primary" href="{{ "/py-words/" | relative_url }}"><i class="fas fa-book-open" aria-hidden="true"></i> Abrir py-words en línea</a>
@@ -38,7 +38,7 @@ Escriba *laudatus* y py-words le dice qué puede ser:
 
 Cada entrada muestra sus partes principales y su gramática, entre corchetes los códigos de su época, su frecuencia y su fuente, el significado y cada una de las formas que la palabra puede ser, escrita como raíz y desinencia, con las vocales largas marcadas (*amīc-ōrum*, *am-ābat*). Los análisis usan las abreviaturas de las *Leipzig Glossing Rules* (`GEN.PL`, `2SG.PRF.ACT.IND`), y en la ventana y en la página web cada código y cada abreviatura se explican solos al pasar el ratón por encima. Los prefijos, sufijos y enclíticos van en una línea propia, igual que los recursos con que se halló la palabra: grafías medievales (*michi*, *ecclesie*, *hystorie*), perfectos sincopados, dos palabras escritas como una. Una palabra con una errata no se pierde, porque la búsqueda aproximada prueba las grafías que difieren en una letra (*amcius* encuentra *amicus*).
 
-La búsqueda va también en sentido contrario, de una palabra inglesa o española al latín. Y la ventana, la terminal, la línea de comandos y la página web pueden mostrar, en lugar de las entradas propias de py-words, las de [Logeion](https://logeion.uchicago.edu), los diccionarios latinos de la Universidad de Chicago (Lewis y Short, Gaffiot, Georges, Du Cange, el DMLBS y otros). Logeion no analiza las formas flexionadas, así que py-words analiza primero la palabra y le pide a Logeion sus lemas.
+La búsqueda va también en sentido contrario, de una palabra inglesa o española al latín. Y la ventana, la terminal, la línea de comandos y la página web pueden mostrar, en lugar de las entradas propias de py-words, las de [Logeion](https://logeion.uchicago.edu), los diccionarios latinos de la Universidad de Chicago (Lewis y Short, Gaffiot, Georges, Du Cange, el DMLBS y otros). Logeion no analiza las formas flexionadas, así que py-words analiza primero la palabra y le pide a Logeion sus lemas. Los resultados también pueden quedarse solo con las entradas de uno de los diccionarios con que se hizo py-words (WORDS, Latham, Lewis y Short y el Wiktionary en inglés; De Miguel, Echave-Sustaeta y el Wiktionary en español), con los significados de ese diccionario.
 
 ## Los programas
 
@@ -95,17 +95,18 @@ Todos comparten el mismo diccionario, los mismos ajustes y el mismo historial de
 
 ## Idiomas
 
-Los programas hablan inglés, español o latín medieval: sus menús, mensajes, ayuda y ajustes, los editores y los comentarios del archivo de configuración. El idioma se elige con un botón que muestra su código (EN, ES, LA), y la elección se guarda para todos los programas. Los significados están en inglés o en español; con la interfaz en latín, quedan en uno de esos dos. Los significados en español vienen de los diccionarios latín-español de De Miguel y de Echave-Sustaeta dondequiera que tengan la palabra, y los demás se tradujeron del inglés. Pueden añadirse otros idiomas, con un archivo XML para cada uno.
+Los programas hablan inglés, español o latín medieval: sus menús, mensajes, ayuda y ajustes, los editores y los comentarios del archivo de configuración. El idioma se elige con un botón que muestra su código (EN, ES, LA), y la elección se guarda para todos los programas. Los significados están en inglés o en español; con la interfaz en latín, quedan en uno de esos dos. Los significados en español vienen de los diccionarios latín-español de De Miguel y de Echave-Sustaeta, y del Wiktionary en español, dondequiera que tengan la palabra, y los demás se tradujeron del inglés. Pueden añadirse otros idiomas, con un archivo XML para cada uno.
 
 ## El diccionario
 
-El diccionario es un archivo XML de 93&nbsp;373 entradas; sus flexiones, formas irregulares, afijos y vocales largas están en archivos aparte. Viene de estas obras:
+El diccionario es un archivo XML de 94&nbsp;876 entradas; sus flexiones, formas irregulares, afijos y vocales largas están en archivos aparte. Viene de estas obras:
 
 - *WORDS*, de William Whitaker (1936–2010): los análisis, las flexiones y las entradas originales.
 - R. E. Latham, *Revised Medieval Latin Word-List from British and Irish Sources* (1965): acepciones medievales, palabras nuevas y variantes gráficas.
 - J. Echave-Sustaeta, *Lengua latina. Vocabulario básico*: entradas corregidas y añadidas, en inglés y en español.
 - C. T. Lewis y C. Short, *A Latin Dictionary* (1879), tomado de la Perseus Digital Library: 6653 palabras raras, 1783 nombres y las definiciones inglesas de 30&nbsp;601 entradas.
 - R. de Miguel y el marqués de Morante, *Nuevo diccionario latino-español etimológico* (1867): 25&nbsp;149 palabras y nombres, y la mayor parte de los significados en español.
+- El Wiktionary en inglés (CC BY-SA 4.0), tal como lo extrae wiktextract (kaikki.org): 1503 palabras raras, medievales y neolatinas, con sus significados; y el Wiktionary en español: los significados en español de 267 entradas.
 - *Collatinus*, de Yves Ouvrard y Philippe Verkerk: las vocales largas de las raíces y de las desinencias; el orden de las lecturas según su frecuencia, con los recuentos del LASLA (Université de Liège), y la lectura en contexto.
 
 Dos editores, uno en una ventana y otro en la terminal, añaden, corrigen y borran entradas, y un verificador comprueba los datos.
@@ -158,4 +159,5 @@ Los pasos principales, desde la primera versión hasta la actual. El [registro d
   <li><span class="when">3.43<br>10 dic.</span><span>La ventana puede seguir funcionando en segundo plano, con un icono en la bandeja del sistema, y entonces abre al instante; en PythonAnywhere, donde no se llega a Logeion, un enlace a la misma búsqueda en py-words.uniandes.edu.co.</span></li>
   <li><span class="when">3.44–3.45<br>15 dic.</span><span>A Logeion se le piden cuatro páginas a la vez, y una búsqueda se puede detener; la ventana vuelve atrás y adelante por las búsquedas y se abre con su último tamaño; la página web, más cómoda en el teléfono y diez veces más rápida; Ayuda &gt; Novedades…, con las notas de cada versión en el idioma de la interfaz.</span></li>
   <li><span class="when">3.46–3.47<br>17 dic.</span><span>La AppImage y el instalador para Linux abren la ventana en sistemas sin las bibliotecas de X11 que pide Qt, como un Ubuntu 22.04 recién instalado.</span></li>
+  <li><span class="when">3.48–3.49<br>28 dic.</span><span>1503 palabras raras, medievales y neolatinas del Wiktionary en inglés, y significados en español del Wiktionary en español: 94&nbsp;876 entradas; los resultados pueden quedarse solo con las entradas de un diccionario, con sus significados.</span></li>
 </ul>
