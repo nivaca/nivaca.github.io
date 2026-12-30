@@ -233,6 +233,16 @@ I write craftes mooſt in [Python](https://www.python.org/): toles for þe heſt
     </details>
   </li>
 
+  <li class="project" id="zotero-cite">
+    <h3><a href="https://github.com/{{ site.github_username }}/zotero-cite">zotero-cite</a></h3>
+    <p class="project-tagline">Alleggynges out of Zotero in Emacs, for LaTeX, Org, Markdown and TEI XML</p>
+    <p class="project-role">v0.1.0 · <span class="project-tags">Emacs</span> · <a href="https://github.com/{{ site.github_username }}/zotero-cite">GitHub</a></p>
+    <p>It ſekeþ þe bok-hoordes of Zotero from Emacs as ȝe writen, and ſetteþ in þe alleggynge after þe ſhap of þe writ: LaTeX, Org, Markdown or TEI XML.</p>
+    <details>
+      <summary>Rede more</summary>
+    <p><b>zotero-cite</b> is a pakke of Emacs þat ſekeþ þe bok-hoordes of Zotero from þe minibuffer, as ȝe writen, by any wordes of þe makere, of þe title or of þe yeer, in any rewe and wiþouten accentes, or by þe keye of þe alleggynge, and ſetteþ in þe alleggynge after þe ſhap of þe writ: LaTeX (biblatex or natbib), Org, Markdown (Pandoc) or TEI XML. Þanne comen þe leues: <code>12-15</code> bicomeþ <code>[12--15]</code> in LaTeX and <code>pp. 12-15</code> in Org and Markdown, and a werk alleged vpon an alleggynge is knyt þerto. It eek beteþ and dooþ awey alleggynges, fulfilleþ þe keyes wiþinne an alleggynge, ſetteþ in ſhapen rekenynges of werkes and hoole bok-tales after a ſtyle of CSL (in TEI, a <code>&lt;listBibl&gt;</code> to whos parties þe alleggynges poynten), bryngeþ þe werkes alleged into þe <code>.bib</code> of þe writ, and openeþ hir PDFs in Zotero or in Emacs. It ſpekeþ oonly wiþ Zotero, on þe ſame rekenere, and neuere ſhifteþ þe bok-hoordes. It nedeþ Emacs 31.1 or later, wiþ noon oþer pakke, and Zotero wiþ þe eekynge Better BibTeX, þat ȝeueþ ech werk his keye.</p>
+    </details>
+  </li>
   <li class="project" id="py-svg2tikz">
     <h3><a href="https://github.com/{{ site.github_username }}/py-svg2tikz">py-svg2tikz</a></h3>
     <p class="project-tagline">Drawynges in SVG as clene welle-writ of TikZ for LaTeX, and aȝeyn</p>

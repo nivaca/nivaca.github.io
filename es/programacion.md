@@ -233,6 +233,16 @@ Escribo programas sobre todo en [Python](https://www.python.org/): herramientas 
     </details>
   </li>
 
+  <li class="project" id="zotero-cite">
+    <h3><a href="https://github.com/{{ site.github_username }}/zotero-cite">zotero-cite</a></h3>
+    <p class="project-tagline">Citas de Zotero en Emacs, para LaTeX, Org, Markdown y TEI XML</p>
+    <p class="project-role">v0.1.0 · <span class="project-tags">Emacs</span> · <a href="https://github.com/{{ site.github_username }}/zotero-cite">GitHub</a></p>
+    <p>Busca en las bibliotecas de Zotero desde Emacs mientras usted escribe, e inserta la cita en la sintaxis del documento: LaTeX, Org, Markdown o TEI XML.</p>
+    <details>
+      <summary>Leer más</summary>
+    <p><b>zotero-cite</b> es un paquete de Emacs que busca en las bibliotecas de Zotero desde el minibuffer, mientras usted escribe, por cualesquiera palabras del autor, del título o del año, en cualquier orden y sin tildes, o por la clave de la cita, e inserta la cita en la sintaxis del documento: LaTeX (biblatex o natbib), Org, Markdown (Pandoc) o TEI XML. Luego vienen las páginas: <code>12-15</code> da <code>[12--15]</code> en LaTeX y <code>pp. 12-15</code> en Org y Markdown, y una obra citada donde ya hay una cita se suma a ella. También edita y quita citas, completa las claves dentro de una cita, inserta referencias con formato y bibliografías enteras en un estilo CSL (en TEI, una <code>&lt;listBibl&gt;</code> a cuyas entradas apuntan las citas), lleva las obras citadas al archivo <code>.bib</code> del documento y abre sus PDF en Zotero o en Emacs. Solo se comunica con Zotero, en el mismo computador, y nunca cambia las bibliotecas. Necesita Emacs 31.1 o posterior, sin ningún otro paquete, y Zotero con el complemento Better BibTeX, que le da a cada obra su clave.</p>
+    </details>
+  </li>
   <li class="project" id="py-svg2tikz">
     <h3><a href="https://github.com/{{ site.github_username }}/py-svg2tikz">py-svg2tikz</a></h3>
     <p class="project-tagline">Dibujos SVG convertidos en código TikZ limpio para LaTeX, y viceversa</p>

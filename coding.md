@@ -233,6 +233,16 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
     </details>
   </li>
 
+  <li class="project" id="zotero-cite">
+    <h3><a href="https://github.com/{{ site.github_username }}/zotero-cite">zotero-cite</a></h3>
+    <p class="project-tagline">Zotero citations in Emacs, for LaTeX, Org, Markdown and TEI XML</p>
+    <p class="project-role">v0.1.0 · <span class="project-tags">Emacs</span> · <a href="https://github.com/{{ site.github_username }}/zotero-cite">GitHub</a></p>
+    <p>Searches the Zotero libraries from Emacs as you type, and inserts the citation in the syntax of the document: LaTeX, Org, Markdown or TEI XML.</p>
+    <details>
+      <summary>Read more</summary>
+    <p><b>zotero-cite</b> is an Emacs package that searches the Zotero libraries from the minibuffer, as you type, by any words of the author, the title or the year, in any order and without accents, or by the citation key, and inserts the citation in the syntax of the document: LaTeX (biblatex or natbib), Org, Markdown (Pandoc) or TEI XML. Then come the pages: <code>12-15</code> becomes <code>[12--15]</code> in LaTeX and <code>pp. 12-15</code> in Org and Markdown, and a work cited where a citation already stands joins it. It also edits and removes citations, completes the keys inside a citation, inserts formatted references and whole bibliographies in a CSL style (in TEI, a <code>&lt;listBibl&gt;</code> whose entries the citations point to), brings the works cited into the document's <code>.bib</code> file, and opens their PDFs in Zotero or in Emacs. It only talks to Zotero, on the same computer, and never changes the libraries. It needs Emacs 31.1 or later, with no other package, and Zotero with the Better BibTeX add-on, which gives each work its key.</p>
+    </details>
+  </li>
   <li class="project" id="py-svg2tikz">
     <h3><a href="https://github.com/{{ site.github_username }}/py-svg2tikz">py-svg2tikz</a></h3>
     <p class="project-tagline">SVG drawings as clean TikZ code for LaTeX, and back</p>

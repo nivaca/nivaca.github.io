@@ -233,6 +233,16 @@ Programmata ſcribo maxime lingua [Python](https://www.python.org/): inſtrument
     </details>
   </li>
 
+  <li class="project" id="zotero-cite">
+    <h3><a href="https://github.com/{{ site.github_username }}/zotero-cite">zotero-cite</a></h3>
+    <p class="project-tagline">Allegationes ex Zotero in Emacs, pro LaTeX, Org, Markdown et TEI XML</p>
+    <p class="project-role">v0.1.0 · <span class="project-tags">Emacs</span> · <a href="https://github.com/{{ site.github_username }}/zotero-cite">GitHub</a></p>
+    <p>Bibliothecas Zotero ex Emacs dum ſcribis perquirit, et allegationem ſecundum ſyntaxin voluminis inſerit: LaTeX, Org, Markdown vel TEI XML.</p>
+    <details>
+      <summary>Plura lege</summary>
+    <p><b>zotero-cite</b> faſciculus eſt pro Emacs qui bibliothecas Zotero ex minibuffer dum ſcribis perquirit, per quaſlibet voces auctoris, tituli vel anni, quouis ordine et ſine accentibus, vel per clauem allegationis, et allegationem ſecundum ſyntaxin voluminis inſerit: LaTeX (biblatex vel natbib), Org, Markdown (Pandoc) vel TEI XML. Deinde pagine petuntur: <code>12-15</code> in LaTeX fit <code>[12--15]</code>, in Org et Markdown <code>pp. 12-15</code>, et opus allegatum vbi allegatio iam ſtat ei adiungitur. Allegationes etiam emendat et tollit, claues intra allegationem complet, ſingulorum operum indicationes formatas et integros indices librorum ſecundum ſtilum CSL inſerit (in TEI, <code>&lt;listBibl&gt;</code> ad cuius partes allegationes ſpectant), opera allegata in volumen <code>.bib</code> ipſius voluminis infert, et volumina eorum PDF in Zotero vel in Emacs aperit. Cum ſolo Zotero, in eadem machina computatrice, colloquitur, nec bibliothecas vmquam mutat. Emacs 31.1 aut recentiorem requirit, nullo alio faſciculo adhibito, et Zotero cum additamento Better BibTeX, quod ſingulis operibus clauem ſuam dat.</p>
+    </details>
+  </li>
   <li class="project" id="py-svg2tikz">
     <h3><a href="https://github.com/{{ site.github_username }}/py-svg2tikz">py-svg2tikz</a></h3>
     <p class="project-tagline">Delineationes SVG in codicem TikZ mundum pro LaTeX conuerſe, et e contrario</p>
