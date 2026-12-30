@@ -236,7 +236,7 @@ Programmata ſcribo maxime lingua [Python](https://www.python.org/): inſtrument
   <li class="project" id="zotero-cite">
     <h3><a href="https://github.com/{{ site.github_username }}/zotero-cite">zotero-cite</a></h3>
     <p class="project-tagline">Allegationes ex Zotero in Emacs, pro LaTeX, Org, Markdown et TEI XML</p>
-    <p class="project-role">v0.2.0 · <span class="project-tags">Emacs</span> · <a href="https://github.com/{{ site.github_username }}/zotero-cite">GitHub</a></p>
+    <p class="project-role">v0.2.1 · <span class="project-tags">Emacs</span> · <a href="https://github.com/{{ site.github_username }}/zotero-cite">GitHub</a></p>
     <p>Bibliothecas Zotero ex Emacs dum ſcribis perquirit, et allegationem ſecundum ſyntaxin voluminis inſerit: LaTeX, Org, Markdown vel TEI XML.</p>
     <details>
       <summary>Plura lege</summary>
