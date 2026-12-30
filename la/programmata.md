@@ -45,11 +45,11 @@ Programmata ſcribo maxime lingua [Python](https://www.python.org/): inſtrument
   <li class="project" id="py-wk">
     <h3><a href="https://github.com/{{ site.github_username }}/py-wk">py-wk</a></h3>
     <p class="project-tagline">Victionarium ex feneſtra litteraria vel ex menſa</p>
-    <p class="project-role">v1.20 · <span class="project-tags"><abbr title="in linea mandatorum">CLI</abbr> · <abbr title="in feneſtra litteraria totum quadrum occupante">TUI</abbr> · <abbr title="in feneſtra">GUI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-wk">GitHub</a></p>
+    <p class="project-role">v1.21 · <span class="project-tags"><abbr title="in linea mandatorum">CLI</abbr> · <abbr title="in feneſtra litteraria totum quadrum occupante">TUI</abbr> · <abbr title="in feneſtra">GUI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-wk">GitHub</a></p>
     <p>Verba in <a href="https://en.wiktionary.org">Victionario</a> Anglico ſine nauigatro querit et totum articulum oſtendit: etymologiam, pronuntiationem, tabulas flexionum, teſtimonia et tranſlationes, earum linguarum quas elegeris.</p>
     <div class="project-companion" id="krunner-py-wk">
       <h4><a href="https://github.com/{{ site.github_username }}/krunner-py-wk">krunner-py-wk</a></h4>
-      <p class="project-role">v1.2 · <span class="project-tags">KRunner</span> · <a href="https://github.com/{{ site.github_username }}/krunner-py-wk">GitHub</a></p>
+      <p class="project-role">v1.3 · <span class="project-tags">KRunner</span> · <a href="https://github.com/{{ site.github_username }}/krunner-py-wk">GitHub</a></p>
       <p>py-wk in KRunner: ſcribe <code>wk</code> et verbum.</p>
     </div>
     <div class="project-companion" id="wk">
@@ -72,7 +72,7 @@ Programmata ſcribo maxime lingua [Python](https://www.python.org/): inſtrument
   <li class="project" id="quickview">
     <h3><a href="https://github.com/{{ site.github_username }}/QuickView">QuickView</a></h3>
     <p class="project-tagline">Volumina in KDE Plasma celeriter inſpicere</p>
-    <p class="project-role">v1.2.3 · <span class="project-tags">KDE Plasma</span> · <a href="https://github.com/{{ site.github_username }}/QuickView">GitHub</a></p>
+    <p class="project-role">v1.3.0 · <span class="project-tags">KDE Plasma</span> · <a href="https://github.com/{{ site.github_username }}/QuickView">GitHub</a></p>
     <p>Elige volumen in Dolphin, preme clauem ſpatii, et proſpectus apparet: imagines, PDF, libri EPUB, Markdown, codex, ſoni, pellicule, tabule calculatorie, volumina officii et forme litterarum. Ex programmate Muſtaphe Alioglou deriuatum et retractatum eſt.</p>
     <details>
       <summary>Plura lege</summary>
@@ -173,7 +173,7 @@ Programmata ſcribo maxime lingua [Python](https://www.python.org/): inſtrument
   <li class="project" id="py-schematron">
     <h3><a href="https://github.com/{{ site.github_username }}/py-schematron">py-schematron</a></h3>
     <p class="project-tagline">TEI-XML ſecundum Schematron ex feneſtra litteraria probare</p>
-    <p class="project-role">v2.9 · <span class="project-tags"><abbr title="in linea mandatorum">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-schematron">GitHub</a></p>
+    <p class="project-role">v2.10 · <span class="project-tags"><abbr title="in linea mandatorum">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-schematron">GitHub</a></p>
     <p>Volumina TEI-XML ſecundum regulas Schematron alicuius ODD probat et omnia peccata refert, non ſola centum prima. Relatio eius in forma JSON duo additamenta editorum que ſequuntur alit.</p>
     <details>
       <summary>Plura lege</summary>
@@ -185,7 +185,7 @@ Programmata ſcribo maxime lingua [Python](https://www.python.org/): inſtrument
   <li class="project" id="schematron-validator">
     <h3><a href="https://marketplace.visualstudio.com/items?itemName=NicolasVaughan.validate-schematron">Schematron Validator</a></h3>
     <p class="project-tagline">TEI-XML in VS Code dum ſcribis probare</p>
-    <p class="project-role">v0.13.1 · <span class="project-tags">VS Code</span> · <a href="https://marketplace.visualstudio.com/items?itemName=NicolasVaughan.validate-schematron">Marketplace</a> · <a href="https://github.com/{{ site.github_username }}/py-schematron-vscode">GitHub</a></p>
+    <p class="project-role">v0.14.0 · <span class="project-tags">VS Code</span> · <a href="https://marketplace.visualstudio.com/items?itemName=NicolasVaughan.validate-schematron">Marketplace</a> · <a href="https://github.com/{{ site.github_username }}/py-schematron-vscode">GitHub</a></p>
     <p>py-schematron in VS Code: quodque peccatum dum ſcribis ſublineatur et in tabula problematum (Problems) recenſetur, vna cum erroribus RelaxNG ſi jing inſtitutum eſt.</p>
     <details>
       <summary>Plura lege</summary>
@@ -197,7 +197,7 @@ Programmata ſcribo maxime lingua [Python](https://www.python.org/): inſtrument
   <li class="project" id="py-schematron-el">
     <h3><a href="https://github.com/{{ site.github_username }}/py-schematron.el">py-schematron.el</a></h3>
     <p class="project-tagline">TEI-XML in Emacs dum ſcribis probare, per Flycheck aut Flymake</p>
-    <p class="project-role">v1.2.1 · <span class="project-tags">Emacs</span> · <a href="https://github.com/{{ site.github_username }}/py-schematron.el">GitHub</a></p>
+    <p class="project-role">v1.3.0 · <span class="project-tags">Emacs</span> · <a href="https://github.com/{{ site.github_username }}/py-schematron.el">GitHub</a></p>
     <p>py-schematron in Emacs, per Flycheck aut Flymake: peccata dum ſcribis ſublineat, et in nxml-mode elementa et attributa ex ſchemate RelaxNG proponit.</p>
     <details>
       <summary>Plura lege</summary>
@@ -208,7 +208,7 @@ Programmata ſcribo maxime lingua [Python](https://www.python.org/): inſtrument
   <li class="project" id="odd2rng">
     <h3><a href="https://github.com/{{ site.github_username }}/ODD2RNG">ODD2RNG</a></h3>
     <p class="project-tagline">Schemata RELAX NG ex ODD TEI facta, ex linea mandatorum</p>
-    <p class="project-role">v1.5 · <span class="project-tags"><abbr title="in linea mandatorum">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/ODD2RNG">GitHub</a></p>
+    <p class="project-role">v1.6 · <span class="project-tags"><abbr title="in linea mandatorum">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/ODD2RNG">GitHub</a></p>
     <p>Schema RELAX NG alicuius ODD TEI ex linea mandatorum facit, eaſdem duas transformationes TEI exſequens quas oXygen, et dicit vtrum ſchema re vera mutatum ſit.</p>
     <details>
       <summary>Plura lege</summary>

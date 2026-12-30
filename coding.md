@@ -45,11 +45,11 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project" id="py-wk">
     <h3><a href="https://github.com/{{ site.github_username }}/py-wk">py-wk</a></h3>
     <p class="project-tagline">Wiktionary from the terminal or the desktop</p>
-    <p class="project-role">v1.20 · <span class="project-tags"><abbr title="on the command line">CLI</abbr> · <abbr title="in a full-screen terminal">TUI</abbr> · <abbr title="in a window">GUI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-wk">GitHub</a></p>
+    <p class="project-role">v1.21 · <span class="project-tags"><abbr title="on the command line">CLI</abbr> · <abbr title="in a full-screen terminal">TUI</abbr> · <abbr title="in a window">GUI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-wk">GitHub</a></p>
     <p>Looks up words in the English <a href="https://en.wiktionary.org">Wiktionary</a> without a web browser, and shows the whole entry: etymology, pronunciation, inflection tables, quotations and translations, for the languages you choose.</p>
     <div class="project-companion" id="krunner-py-wk">
       <h4><a href="https://github.com/{{ site.github_username }}/krunner-py-wk">krunner-py-wk</a></h4>
-      <p class="project-role">v1.2 · <span class="project-tags">KRunner</span> · <a href="https://github.com/{{ site.github_username }}/krunner-py-wk">GitHub</a></p>
+      <p class="project-role">v1.3 · <span class="project-tags">KRunner</span> · <a href="https://github.com/{{ site.github_username }}/krunner-py-wk">GitHub</a></p>
       <p>py-wk in KRunner: type <code>wk</code> and a word.</p>
     </div>
     <div class="project-companion" id="wk">
@@ -72,7 +72,7 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project" id="quickview">
     <h3><a href="https://github.com/{{ site.github_username }}/QuickView">QuickView</a></h3>
     <p class="project-tagline">Quick Look-style file previews for KDE Plasma</p>
-    <p class="project-role">v1.2.3 · <span class="project-tags">KDE Plasma</span> · <a href="https://github.com/{{ site.github_username }}/QuickView">GitHub</a></p>
+    <p class="project-role">v1.3.0 · <span class="project-tags">KDE Plasma</span> · <a href="https://github.com/{{ site.github_username }}/QuickView">GitHub</a></p>
     <p>Press Space on a file in Dolphin and a preview appears: images, PDFs, EPUB books, Markdown, code, audio, video, spreadsheets, office documents and fonts. A reworked fork of Mustapha Alioglou's program.</p>
     <details>
       <summary>Read more</summary>
@@ -173,7 +173,7 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project" id="py-schematron">
     <h3><a href="https://github.com/{{ site.github_username }}/py-schematron">py-schematron</a></h3>
     <p class="project-tagline">Schematron validation for TEI-XML from the terminal</p>
-    <p class="project-role">v2.9 · <span class="project-tags"><abbr title="on the command line">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-schematron">GitHub</a></p>
+    <p class="project-role">v2.10 · <span class="project-tags"><abbr title="on the command line">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-schematron">GitHub</a></p>
     <p>Checks TEI-XML documents against the Schematron rules of an ODD and reports every violation, not only the first hundred. Its JSON report drives the two editor plugins that follow.</p>
     <details>
       <summary>Read more</summary>
@@ -185,7 +185,7 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project" id="schematron-validator">
     <h3><a href="https://marketplace.visualstudio.com/items?itemName=NicolasVaughan.validate-schematron">Schematron Validator</a></h3>
     <p class="project-tagline">TEI-XML validation as you type in VS Code</p>
-    <p class="project-role">v0.13.1 · <span class="project-tags">VS Code</span> · <a href="https://marketplace.visualstudio.com/items?itemName=NicolasVaughan.validate-schematron">Marketplace</a> · <a href="https://github.com/{{ site.github_username }}/py-schematron-vscode">GitHub</a></p>
+    <p class="project-role">v0.14.0 · <span class="project-tags">VS Code</span> · <a href="https://marketplace.visualstudio.com/items?itemName=NicolasVaughan.validate-schematron">Marketplace</a> · <a href="https://github.com/{{ site.github_username }}/py-schematron-vscode">GitHub</a></p>
     <p>py-schematron in VS Code: each violation is underlined as you type and listed in the Problems panel, with the RelaxNG errors too if jing is installed.</p>
     <details>
       <summary>Read more</summary>
@@ -197,7 +197,7 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project" id="py-schematron-el">
     <h3><a href="https://github.com/{{ site.github_username }}/py-schematron.el">py-schematron.el</a></h3>
     <p class="project-tagline">TEI-XML validation as you type in Emacs, with Flycheck or Flymake</p>
-    <p class="project-role">v1.2.1 · <span class="project-tags">Emacs</span> · <a href="https://github.com/{{ site.github_username }}/py-schematron.el">GitHub</a></p>
+    <p class="project-role">v1.3.0 · <span class="project-tags">Emacs</span> · <a href="https://github.com/{{ site.github_username }}/py-schematron.el">GitHub</a></p>
     <p>py-schematron in Emacs, with Flycheck or Flymake: problems underlined as you type, and completion from the RelaxNG schema in nxml-mode.</p>
     <details>
       <summary>Read more</summary>
@@ -208,7 +208,7 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project" id="odd2rng">
     <h3><a href="https://github.com/{{ site.github_username }}/ODD2RNG">ODD2RNG</a></h3>
     <p class="project-tagline">RELAX NG schemas from TEI ODDs, from the command line</p>
-    <p class="project-role">v1.5 · <span class="project-tags"><abbr title="on the command line">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/ODD2RNG">GitHub</a></p>
+    <p class="project-role">v1.6 · <span class="project-tags"><abbr title="on the command line">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/ODD2RNG">GitHub</a></p>
     <p>Makes the RELAX NG schema of a TEI ODD from the command line, with the same two TEI transformations that oXygen runs, and says whether the schema really changed.</p>
     <details>
       <summary>Read more</summary>

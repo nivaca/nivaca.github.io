@@ -45,11 +45,11 @@ I write craftes mooſt in [Python](https://www.python.org/): toles for þe heſt
   <li class="project" id="py-wk">
     <h3><a href="https://github.com/{{ site.github_username }}/py-wk">py-wk</a></h3>
     <p class="project-tagline">Wiktionary from þe ende-ſtede or from þe deſke</p>
-    <p class="project-role">v1.20 · <span class="project-tags"><abbr title="on þe heſte-lyne">CLI</abbr> · <abbr title="in an ende-ſtede þat filleþ al þe ſhewe-glas">TUI</abbr> · <abbr title="in a wyndowe">GUI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-wk">GitHub</a></p>
+    <p class="project-role">v1.21 · <span class="project-tags"><abbr title="on þe heſte-lyne">CLI</abbr> · <abbr title="in an ende-ſtede þat filleþ al þe ſhewe-glas">TUI</abbr> · <abbr title="in a wyndowe">GUI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-wk">GitHub</a></p>
     <p>Sekeþ wordes in þe Engliſſh <a href="https://en.wiktionary.org">Wiktionary</a> wiþouten a webbe-redere, and ſheweþ al þe heed-word: þe ſpryngynge of þe word, ſpekynge, tables of bowynges, witneſſes and ouerſettynges, for þe ſpeches þat ȝe cheſen.</p>
     <div class="project-companion" id="krunner-py-wk">
       <h4><a href="https://github.com/{{ site.github_username }}/krunner-py-wk">krunner-py-wk</a></h4>
-      <p class="project-role">v1.2 · <span class="project-tags">KRunner</span> · <a href="https://github.com/{{ site.github_username }}/krunner-py-wk">GitHub</a></p>
+      <p class="project-role">v1.3 · <span class="project-tags">KRunner</span> · <a href="https://github.com/{{ site.github_username }}/krunner-py-wk">GitHub</a></p>
       <p>py-wk in KRunner: write <code>wk</code> and a word.</p>
     </div>
     <div class="project-companion" id="wk">
@@ -72,7 +72,7 @@ I write craftes mooſt in [Python](https://www.python.org/): toles for þe heſt
   <li class="project" id="quickview">
     <h3><a href="https://github.com/{{ site.github_username }}/QuickView">QuickView</a></h3>
     <p class="project-tagline">Writtes ſhewed at a look, in þe wiſe of Quick Look, for KDE Plasma</p>
-    <p class="project-role">v1.2.3 · <span class="project-tags">KDE Plasma</span> · <a href="https://github.com/{{ site.github_username }}/QuickView">GitHub</a></p>
+    <p class="project-role">v1.3.0 · <span class="project-tags">KDE Plasma</span> · <a href="https://github.com/{{ site.github_username }}/QuickView">GitHub</a></p>
     <p>Smyte Space on a writ in Dolphin and a ſiȝte of it ſheweþ hym: likneſſes, PDFs, bokes in EPUB, Markdown, welle-writ, ſwough, quik-ſiȝte, rekenynge-tables, writtes of office and ſtaf-ſhapes. A bouȝ, ſhapen newe, of þe craft of Mustapha Alioglou.</p>
     <details>
       <summary>Rede more</summary>
@@ -173,7 +173,7 @@ I write craftes mooſt in [Python](https://www.python.org/): toles for þe heſt
   <li class="project" id="py-schematron">
     <h3><a href="https://github.com/{{ site.github_username }}/py-schematron">py-schematron</a></h3>
     <p class="project-tagline">TEI-XML yfonded by Schematron, from þe ende-ſtede</p>
-    <p class="project-role">v2.9 · <span class="project-tags"><abbr title="on þe heſte-lyne">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-schematron">GitHub</a></p>
+    <p class="project-role">v2.10 · <span class="project-tags"><abbr title="on þe heſte-lyne">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-schematron">GitHub</a></p>
     <p>Fondeþ writtes of TEI-XML aȝeyns þe lawes of Schematron of an ODD and telleþ euery brekynge, nat oonly þe firſte hundred. His rekenynge in JSON fedeþ þe two eekynges for beteres þat folwen.</p>
     <details>
       <summary>Rede more</summary>
@@ -185,7 +185,7 @@ I write craftes mooſt in [Python](https://www.python.org/): toles for þe heſt
   <li class="project" id="schematron-validator">
     <h3><a href="https://marketplace.visualstudio.com/items?itemName=NicolasVaughan.validate-schematron">Schematron Validator</a></h3>
     <p class="project-tagline">TEI-XML yfonded as ȝe writen, in VS Code</p>
-    <p class="project-role">v0.13.1 · <span class="project-tags">VS Code</span> · <a href="https://marketplace.visualstudio.com/items?itemName=NicolasVaughan.validate-schematron">Marketplace</a> · <a href="https://github.com/{{ site.github_username }}/py-schematron-vscode">GitHub</a></p>
+    <p class="project-role">v0.14.0 · <span class="project-tags">VS Code</span> · <a href="https://marketplace.visualstudio.com/items?itemName=NicolasVaughan.validate-schematron">Marketplace</a> · <a href="https://github.com/{{ site.github_username }}/py-schematron-vscode">GitHub</a></p>
     <p>py-schematron in VS Code: ech brekynge is vnderlyned as ȝe writen and ſet in þe rewe Problems, wiþ þe miſſes of RelaxNG eek, ȝif jing be ſet vp.</p>
     <details>
       <summary>Rede more</summary>
@@ -197,7 +197,7 @@ I write craftes mooſt in [Python](https://www.python.org/): toles for þe heſt
   <li class="project" id="py-schematron-el">
     <h3><a href="https://github.com/{{ site.github_username }}/py-schematron.el">py-schematron.el</a></h3>
     <p class="project-tagline">TEI-XML yfonded as ȝe writen, in Emacs, wiþ Flycheck or Flymake</p>
-    <p class="project-role">v1.2.1 · <span class="project-tags">Emacs</span> · <a href="https://github.com/{{ site.github_username }}/py-schematron.el">GitHub</a></p>
+    <p class="project-role">v1.3.0 · <span class="project-tags">Emacs</span> · <a href="https://github.com/{{ site.github_username }}/py-schematron.el">GitHub</a></p>
     <p>py-schematron in Emacs, wiþ Flycheck or Flymake: wronges vnderlyned as ȝe writen, and fulfillynge from þe frame of RelaxNG in nxml-mode.</p>
     <details>
       <summary>Rede more</summary>
@@ -208,7 +208,7 @@ I write craftes mooſt in [Python](https://www.python.org/): toles for þe heſt
   <li class="project" id="odd2rng">
     <h3><a href="https://github.com/{{ site.github_username }}/ODD2RNG">ODD2RNG</a></h3>
     <p class="project-tagline">Frames of RELAX NG from ODDs of TEI, from þe heſte-lyne</p>
-    <p class="project-role">v1.5 · <span class="project-tags"><abbr title="on þe heſte-lyne">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/ODD2RNG">GitHub</a></p>
+    <p class="project-role">v1.6 · <span class="project-tags"><abbr title="on þe heſte-lyne">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/ODD2RNG">GitHub</a></p>
     <p>Makeþ þe frame of RELAX NG of an ODD of TEI from þe heſte-lyne, wiþ þe ſame two turnynges of TEI þat oXygen renneþ, and ſeiþ wheþer þe frame were ſhifted in ſooþ.</p>
     <details>
       <summary>Rede more</summary>

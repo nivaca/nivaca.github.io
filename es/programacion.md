@@ -45,11 +45,11 @@ Escribo programas sobre todo en [Python](https://www.python.org/): herramientas 
   <li class="project" id="py-wk">
     <h3><a href="https://github.com/{{ site.github_username }}/py-wk">py-wk</a></h3>
     <p class="project-tagline">El Wiktionary desde la terminal o el escritorio</p>
-    <p class="project-role">v1.20 · <span class="project-tags"><abbr title="en la línea de comandos">CLI</abbr> · <abbr title="en la terminal, a pantalla completa">TUI</abbr> · <abbr title="en una ventana">GUI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-wk">GitHub</a></p>
+    <p class="project-role">v1.21 · <span class="project-tags"><abbr title="en la línea de comandos">CLI</abbr> · <abbr title="en la terminal, a pantalla completa">TUI</abbr> · <abbr title="en una ventana">GUI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-wk">GitHub</a></p>
     <p>Busca palabras en el <a href="https://en.wiktionary.org">Wiktionary</a> inglés sin abrir el navegador y muestra la entrada entera: etimología, pronunciación, tablas de flexión, citas y traducciones, en las lenguas que usted elija.</p>
     <div class="project-companion" id="krunner-py-wk">
       <h4><a href="https://github.com/{{ site.github_username }}/krunner-py-wk">krunner-py-wk</a></h4>
-      <p class="project-role">v1.2 · <span class="project-tags">KRunner</span> · <a href="https://github.com/{{ site.github_username }}/krunner-py-wk">GitHub</a></p>
+      <p class="project-role">v1.3 · <span class="project-tags">KRunner</span> · <a href="https://github.com/{{ site.github_username }}/krunner-py-wk">GitHub</a></p>
       <p>py-wk en KRunner: escriba <code>wk</code> y una palabra.</p>
     </div>
     <div class="project-companion" id="wk">
@@ -72,7 +72,7 @@ Escribo programas sobre todo en [Python](https://www.python.org/): herramientas 
   <li class="project" id="quickview">
     <h3><a href="https://github.com/{{ site.github_username }}/QuickView">QuickView</a></h3>
     <p class="project-tagline">Vista rápida de archivos para KDE Plasma</p>
-    <p class="project-role">v1.2.3 · <span class="project-tags">KDE Plasma</span> · <a href="https://github.com/{{ site.github_username }}/QuickView">GitHub</a></p>
+    <p class="project-role">v1.3.0 · <span class="project-tags">KDE Plasma</span> · <a href="https://github.com/{{ site.github_username }}/QuickView">GitHub</a></p>
     <p>Pulse la barra espaciadora sobre un archivo en Dolphin y aparece una vista previa: imágenes, PDF, libros EPUB, Markdown, código, audio, video, hojas de cálculo, documentos de oficina y fuentes tipográficas. Es una bifurcación reelaborada del programa de Mustapha Alioglou.</p>
     <details>
       <summary>Leer más</summary>
@@ -173,7 +173,7 @@ Escribo programas sobre todo en [Python](https://www.python.org/): herramientas 
   <li class="project" id="py-schematron">
     <h3><a href="https://github.com/{{ site.github_username }}/py-schematron">py-schematron</a></h3>
     <p class="project-tagline">Validación Schematron de TEI-XML desde la terminal</p>
-    <p class="project-role">v2.9 · <span class="project-tags"><abbr title="en la línea de comandos">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-schematron">GitHub</a></p>
+    <p class="project-role">v2.10 · <span class="project-tags"><abbr title="en la línea de comandos">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/py-schematron">GitHub</a></p>
     <p>Valida documentos TEI-XML contra las reglas Schematron de un ODD e informa de todas las infracciones, no solo de las cien primeras. Su informe en JSON alimenta los dos complementos para editores que siguen.</p>
     <details>
       <summary>Leer más</summary>
@@ -185,7 +185,7 @@ Escribo programas sobre todo en [Python](https://www.python.org/): herramientas 
   <li class="project" id="schematron-validator">
     <h3><a href="https://marketplace.visualstudio.com/items?itemName=NicolasVaughan.validate-schematron">Schematron Validator</a></h3>
     <p class="project-tagline">Validación de TEI-XML mientras se escribe en VS Code</p>
-    <p class="project-role">v0.13.1 · <span class="project-tags">VS Code</span> · <a href="https://marketplace.visualstudio.com/items?itemName=NicolasVaughan.validate-schematron">Marketplace</a> · <a href="https://github.com/{{ site.github_username }}/py-schematron-vscode">GitHub</a></p>
+    <p class="project-role">v0.14.0 · <span class="project-tags">VS Code</span> · <a href="https://marketplace.visualstudio.com/items?itemName=NicolasVaughan.validate-schematron">Marketplace</a> · <a href="https://github.com/{{ site.github_username }}/py-schematron-vscode">GitHub</a></p>
     <p>py-schematron en VS Code: cada infracción se subraya mientras usted escribe y aparece en el panel Problems, junto con los errores de RelaxNG si jing está instalado.</p>
     <details>
       <summary>Leer más</summary>
@@ -197,7 +197,7 @@ Escribo programas sobre todo en [Python](https://www.python.org/): herramientas 
   <li class="project" id="py-schematron-el">
     <h3><a href="https://github.com/{{ site.github_username }}/py-schematron.el">py-schematron.el</a></h3>
     <p class="project-tagline">Validación de TEI-XML en Emacs mientras se escribe, con Flycheck o Flymake</p>
-    <p class="project-role">v1.2.1 · <span class="project-tags">Emacs</span> · <a href="https://github.com/{{ site.github_username }}/py-schematron.el">GitHub</a></p>
+    <p class="project-role">v1.3.0 · <span class="project-tags">Emacs</span> · <a href="https://github.com/{{ site.github_username }}/py-schematron.el">GitHub</a></p>
     <p>py-schematron en Emacs, con Flycheck o Flymake: subraya los problemas mientras usted escribe, y nxml-mode autocompleta según el esquema RelaxNG.</p>
     <details>
       <summary>Leer más</summary>
@@ -208,7 +208,7 @@ Escribo programas sobre todo en [Python](https://www.python.org/): herramientas 
   <li class="project" id="odd2rng">
     <h3><a href="https://github.com/{{ site.github_username }}/ODD2RNG">ODD2RNG</a></h3>
     <p class="project-tagline">Esquemas RELAX NG a partir de ODD de TEI, desde la línea de comandos</p>
-    <p class="project-role">v1.5 · <span class="project-tags"><abbr title="en la línea de comandos">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/ODD2RNG">GitHub</a></p>
+    <p class="project-role">v1.6 · <span class="project-tags"><abbr title="en la línea de comandos">CLI</abbr></span> · <a href="https://github.com/{{ site.github_username }}/ODD2RNG">GitHub</a></p>
     <p>Genera desde la línea de comandos el esquema RELAX NG de un ODD de TEI, con las mismas dos transformaciones de TEI que aplica oXygen, y dice si el esquema cambió de verdad.</p>
     <details>
       <summary>Leer más</summary>
