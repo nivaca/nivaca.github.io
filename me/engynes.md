@@ -236,7 +236,7 @@ I write craftes mooſt in [Python](https://www.python.org/): toles for þe heſt
   <li class="project" id="zotero-cite">
     <h3><a href="https://github.com/{{ site.github_username }}/zotero-cite">zotero-cite</a></h3>
     <p class="project-tagline">Alleggynges out of Zotero in Emacs, for LaTeX, Org, Markdown and TEI XML</p>
-    <p class="project-role">v0.2.1 · <span class="project-tags">Emacs</span> · <a href="https://github.com/{{ site.github_username }}/zotero-cite">GitHub</a></p>
+    <p class="project-role">v0.2.2 · <span class="project-tags">Emacs</span> · <a href="https://github.com/{{ site.github_username }}/zotero-cite">GitHub</a></p>
     <p>It ſekeþ þe bok-hoordes of Zotero from Emacs as ȝe writen, and ſetteþ in þe alleggynge after þe ſhap of þe writ: LaTeX, Org, Markdown or TEI XML.</p>
     <details>
       <summary>Rede more</summary>

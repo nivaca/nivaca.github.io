@@ -236,7 +236,7 @@ I write software mostly in [Python](https://www.python.org/): command-line tools
   <li class="project" id="zotero-cite">
     <h3><a href="https://github.com/{{ site.github_username }}/zotero-cite">zotero-cite</a></h3>
     <p class="project-tagline">Zotero citations in Emacs, for LaTeX, Org, Markdown and TEI XML</p>
-    <p class="project-role">v0.2.1 · <span class="project-tags">Emacs</span> · <a href="https://github.com/{{ site.github_username }}/zotero-cite">GitHub</a></p>
+    <p class="project-role">v0.2.2 · <span class="project-tags">Emacs</span> · <a href="https://github.com/{{ site.github_username }}/zotero-cite">GitHub</a></p>
     <p>Searches the Zotero libraries from Emacs as you type, and inserts the citation in the syntax of the document: LaTeX, Org, Markdown or TEI XML.</p>
     <details>
       <summary>Read more</summary>

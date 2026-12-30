@@ -236,7 +236,7 @@ Escribo programas sobre todo en [Python](https://www.python.org/): herramientas 
   <li class="project" id="zotero-cite">
     <h3><a href="https://github.com/{{ site.github_username }}/zotero-cite">zotero-cite</a></h3>
     <p class="project-tagline">Citas de Zotero en Emacs, para LaTeX, Org, Markdown y TEI XML</p>
-    <p class="project-role">v0.2.1 · <span class="project-tags">Emacs</span> · <a href="https://github.com/{{ site.github_username }}/zotero-cite">GitHub</a></p>
+    <p class="project-role">v0.2.2 · <span class="project-tags">Emacs</span> · <a href="https://github.com/{{ site.github_username }}/zotero-cite">GitHub</a></p>
     <p>Busca en las bibliotecas de Zotero desde Emacs mientras usted escribe, e inserta la cita en la sintaxis del documento: LaTeX, Org, Markdown o TEI XML.</p>
     <details>
       <summary>Leer más</summary>
