@@ -119,7 +119,7 @@ Euery forþ-ſendynge is ytokned, and is on [GitHub](https://github.com/{{ site.
 |---|---|
 | Windows, macOS | a ſettere vp maad on þat ground from þe welle-writ, wiþ `tools/bundle-installer.py` (þe README telleþ how) |
 | Linux | a ſettere vp (`.run`), or an AppImage, boþe wiþ hir owene Python |
-| Any Linux | þe Flatpak, oon writ on þe rennynge-ground of KDE, which Flatpak feccheþ from Flathub: `flatpak install --user py-words-v.VERSION.flatpak`, þanne `flatpak run io.github.nivaca.py-words` (adde `cli`, `tui` or `web` for þe oþere craftes) |
+| Any Linux | a Flatpak bilt of þe welle-writ, wiþ `tools/bundle-flatpak.py` (þe README ſeiþ how; 3.49 was þe laſte forþ-ſendynge þat hadde oon), on þe rennynge-ground of KDE, which Flatpak feccheþ from Flathub; þanne `flatpak run io.github.nivaca.py-words` (adde `cli`, `tui` or `web` for þe oþere craftes) |
 | Fedora | `sudo dnf copr enable nivaca/py-words`, þanne `sudo dnf install py-words` |
 | Debian, Ubuntu | an ytokned `.deb` pakke |
 | Android | þe craft, from hiſe forþ-ſendynges, Obtainium or F-Droid (ſee aboue) |
@@ -160,4 +160,5 @@ Euery forþ-ſendynge is ytokned, and is on [GitHub](https://github.com/{{ site.
   <li><span class="when">3.44–3.45<br>.xv. Dec.</span><span>Four leues of Logeion axed at ones, and a ſekynge may ben ſtynted; View &gt; Back and Forward in þe wyndowe, þat openeþ at his laſte mikelneſſe; þe leef of þe webbe eſier on þe fer-ſpekere and ten tymes ſwifter; Help &gt; What's new…, wiþ þe notes of ech verſioun in þe ſpeche of þe face.</span></li>
   <li><span class="when">3.46–3.47<br>.xvii. Dec.</span><span>Þe AppImage and þe ſettere vp for Linux openen þe wyndowe on groundes wiþouten þe bok-hoordes of X11 þat Qt nedeþ, as a newe Ubuntu 22.04.</span></li>
   <li><span class="when">3.48–3.49<br>.xxviii. Dec.</span><span>1,503 ſelde wordes, and wordes of þe Middel Elde and of þe newe Latyn, from þe Engliſſh Wiktionary, and Spaigniſſh meenynges from þe Spaigniſſh oon: 94,876 heed-wordes; þe fyndynges mowe holde oonly þe heed-wordes of oon word-hoord, wiþ his meenynges.</span></li>
+  <li><span class="when">3.50<br>.xxxi. Dec.</span><span>Þe forþ-ſendynges han no Flatpak no more (3.49 haþ þe laſte); it may ben bilt of þe welle-writ.</span></li>
 </ul>

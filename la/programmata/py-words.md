@@ -119,7 +119,7 @@ Omnes editiones obſignate ſunt, et in [GitHub](https://github.com/{{ site.gith
 |---|---|
 | Windows, macOS | inſtitutor in ipſo regimine ex fontibus factus, per `tools/bundle-installer.py` (README docet quomodo) |
 | Linux | inſtitutor (`.run`), vel AppImage, ambo cum proprio Python |
-| Quodlibet regimen Linux | Flatpak, vnum volumen quod fundamento communi KDE innititur, ab ipſo Flatpak ex Flathub petito: `flatpak install --user py-words-v.VERSION.flatpak`, deinde `flatpak run io.github.nivaca.py-words` (addito `cli`, `tui` vel `web` ad cetera programmata) |
+| Quodlibet regimen Linux | Flatpak ex fontibus factum, per `tools/bundle-flatpak.py` (README docet quomodo; editio 3.49 vltima id habuit), quod fundamento communi KDE innititur, ab ipſo Flatpak ex Flathub petito; deinde `flatpak run io.github.nivaca.py-words` (addito `cli`, `tui` vel `web` ad cetera programmata) |
 | Fedora | `sudo dnf copr enable nivaca/py-words`, deinde `sudo dnf install py-words` |
 | Debian, Ubuntu | faſciculus `.deb` obſignatus |
 | Android | programma, ex editionibus eius, per Obtainium vel ex F-Droid (vide ſupra) |
@@ -160,4 +160,5 @@ Precipui gradus, a prima editione vſque ad preſentem. [Index mutationum](https
   <li><span class="when">3.44–3.45<br>XV Dec.</span><span>Quattuor pagine Logeion ſimul petuntur, et inquiſitio interrumpi poteſt; View &gt; Back et Forward in feneſtra, que magnitudine ſua vltima aperitur; pagina retis in inſtrumento longinquiloquo facilior et decies celerior; Help &gt; What's new…, cum notis cuiuſque editionis in lingua faciei.</span></li>
   <li><span class="when">3.46–3.47<br>XVII Dec.</span><span>AppImage et inſtitutor pro Linux feneſtram aperiunt etiam in ſyſtematibus quibus bibliothece X11 a Qt requiſite deſunt, vt in Ubuntu 22.04 nouiter inſtituto.</span></li>
   <li><span class="when">3.48–3.49<br>XXVIII Dec.</span><span>1.503 voces rare, medii eui et Latinitatis recentioris ex Victionario Anglico, et ſignificationes Hiſpanice ex Hiſpanico: 94.876 articuli; inuenta ad articulos vnius dictionarii, cum ſignificationibus eius, reſtringi poſſunt.</span></li>
+  <li><span class="when">3.50<br>XXXI Dec.</span><span>Editiones Flatpak non iam habent (vltimum eſt in 3.49); ex fontibus conſtrui poteſt.</span></li>
 </ul>

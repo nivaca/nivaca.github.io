@@ -119,7 +119,7 @@ Every release is signed, and is on [GitHub](https://github.com/{{ site.github_us
 |---|---|
 | Windows, macOS | an installer built on that system from the source, with `tools/bundle-installer.py` (the README says how) |
 | Linux | an installer (`.run`), or an AppImage, both with their own Python |
-| Any Linux | the Flatpak, one file on the KDE runtime, which Flatpak fetches from Flathub: `flatpak install --user py-words-v.VERSION.flatpak`, then `flatpak run io.github.nivaca.py-words` (add `cli`, `tui` or `web` for the other programs) |
+| Any Linux | a Flatpak built from the source, with `tools/bundle-flatpak.py` (the README says how; 3.49 was the last release that had one), on the KDE runtime, which Flatpak fetches from Flathub; then `flatpak run io.github.nivaca.py-words` (add `cli`, `tui` or `web` for the other programs) |
 | Fedora | `sudo dnf copr enable nivaca/py-words`, then `sudo dnf install py-words` |
 | Debian, Ubuntu | a signed `.deb` package |
 | Android | the app, from its releases, Obtainium or F-Droid (see above) |
@@ -160,4 +160,5 @@ The main steps, from the first version to the present one. The [changelog](https
   <li><span class="when">3.44–3.45<br>15 Dec.</span><span>Logeion asked four pages at a time, and a search can be stopped; View &gt; Back and Forward in the window, which opens at its last size; the web page easier to use on phones and ten times faster; Help &gt; What's new…, with the notes of each version in the language of the interface.</span></li>
   <li><span class="when">3.46–3.47<br>17 Dec.</span><span>The AppImage and the installer for Linux open the window on systems without the X11 libraries that Qt needs, such as a new Ubuntu 22.04.</span></li>
   <li><span class="when">3.48–3.49<br>28 Dec.</span><span>1,503 rare, medieval and New Latin words from the English Wiktionary, and Spanish meanings from the Spanish one: 94,876 entries; the results can keep only the entries of one dictionary, with its meanings.</span></li>
+  <li><span class="when">3.50<br>31 Dec.</span><span>No Flatpak in the releases any more (3.49 has the last one); it can be built from the source.</span></li>
 </ul>

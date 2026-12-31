@@ -119,7 +119,7 @@ Cada versión está firmada y se publica en [GitHub](https://github.com/{{ site.
 |---|---|
 | Windows, macOS | un instalador que se construye en ese sistema a partir del código fuente, con `tools/bundle-installer.py` (el README explica cómo) |
 | Linux | un instalador (`.run`) o una AppImage, ambos con su propio Python |
-| Cualquier Linux | el Flatpak, un solo archivo sobre el runtime de KDE, que Flatpak trae de Flathub: `flatpak install --user py-words-v.VERSION.flatpak` y luego `flatpak run io.github.nivaca.py-words` (con `cli`, `tui` o `web` para los otros programas) |
+| Cualquier Linux | un Flatpak que se construye a partir del código fuente, con `tools/bundle-flatpak.py` (el README explica cómo; la 3.49 fue la última versión que lo trajo), sobre el runtime de KDE, que Flatpak trae de Flathub; luego, `flatpak run io.github.nivaca.py-words` (con `cli`, `tui` o `web` para los otros programas) |
 | Fedora | `sudo dnf copr enable nivaca/py-words` y luego `sudo dnf install py-words` |
 | Debian, Ubuntu | un paquete `.deb` firmado |
 | Android | la aplicación, desde sus versiones publicadas, Obtainium o F-Droid (véase arriba) |
@@ -160,4 +160,5 @@ Los pasos principales, desde la primera versión hasta la actual. El [registro d
   <li><span class="when">3.44–3.45<br>15 dic.</span><span>A Logeion se le piden cuatro páginas a la vez, y una búsqueda se puede detener; la ventana vuelve atrás y adelante por las búsquedas y se abre con su último tamaño; la página web, más cómoda en el teléfono y diez veces más rápida; Ayuda &gt; Novedades…, con las notas de cada versión en el idioma de la interfaz.</span></li>
   <li><span class="when">3.46–3.47<br>17 dic.</span><span>La AppImage y el instalador para Linux abren la ventana en sistemas sin las bibliotecas de X11 que pide Qt, como un Ubuntu 22.04 recién instalado.</span></li>
   <li><span class="when">3.48–3.49<br>28 dic.</span><span>1503 palabras raras, medievales y neolatinas del Wiktionary en inglés, y significados en español del Wiktionary en español: 94&nbsp;876 entradas; los resultados pueden quedarse solo con las entradas de un diccionario, con sus significados.</span></li>
+  <li><span class="when">3.50<br>31 dic.</span><span>Las versiones ya no traen Flatpak (el último está en la 3.49); puede construirse con el código fuente.</span></li>
 </ul>
