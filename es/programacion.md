@@ -72,7 +72,7 @@ Escribo programas sobre todo en [Python](https://www.python.org/): herramientas 
   <li class="project" id="quickview">
     <h3><a href="https://github.com/{{ site.github_username }}/QuickView">QuickView</a></h3>
     <p class="project-tagline">Vista rápida de archivos para KDE Plasma</p>
-    <p class="project-role">v1.3.0 · <span class="project-tags">KDE Plasma</span> · <a href="https://github.com/{{ site.github_username }}/QuickView">GitHub</a></p>
+    <p class="project-role">v1.3.1 · <span class="project-tags">KDE Plasma</span> · <a href="https://github.com/{{ site.github_username }}/QuickView">GitHub</a></p>
     <p>Pulse la barra espaciadora sobre un archivo en Dolphin y aparece una vista previa: imágenes, PDF, libros EPUB, Markdown, código, audio, video, hojas de cálculo, documentos de oficina y fuentes tipográficas. Es una bifurcación reelaborada del programa de Mustapha Alioglou.</p>
     <details>
       <summary>Leer más</summary>

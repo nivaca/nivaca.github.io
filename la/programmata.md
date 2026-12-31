@@ -72,7 +72,7 @@ Programmata ſcribo maxime lingua [Python](https://www.python.org/): inſtrument
   <li class="project" id="quickview">
     <h3><a href="https://github.com/{{ site.github_username }}/QuickView">QuickView</a></h3>
     <p class="project-tagline">Volumina in KDE Plasma celeriter inſpicere</p>
-    <p class="project-role">v1.3.0 · <span class="project-tags">KDE Plasma</span> · <a href="https://github.com/{{ site.github_username }}/QuickView">GitHub</a></p>
+    <p class="project-role">v1.3.1 · <span class="project-tags">KDE Plasma</span> · <a href="https://github.com/{{ site.github_username }}/QuickView">GitHub</a></p>
     <p>Elige volumen in Dolphin, preme clauem ſpatii, et proſpectus apparet: imagines, PDF, libri EPUB, Markdown, codex, ſoni, pellicule, tabule calculatorie, volumina officii et forme litterarum. Ex programmate Muſtaphe Alioglou deriuatum et retractatum eſt.</p>
     <details>
       <summary>Plura lege</summary>

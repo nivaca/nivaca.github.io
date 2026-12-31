@@ -72,7 +72,7 @@ I write craftes mooſt in [Python](https://www.python.org/): toles for þe heſt
   <li class="project" id="quickview">
     <h3><a href="https://github.com/{{ site.github_username }}/QuickView">QuickView</a></h3>
     <p class="project-tagline">Writtes ſhewed at a look, in þe wiſe of Quick Look, for KDE Plasma</p>
-    <p class="project-role">v1.3.0 · <span class="project-tags">KDE Plasma</span> · <a href="https://github.com/{{ site.github_username }}/QuickView">GitHub</a></p>
+    <p class="project-role">v1.3.1 · <span class="project-tags">KDE Plasma</span> · <a href="https://github.com/{{ site.github_username }}/QuickView">GitHub</a></p>
     <p>Smyte Space on a writ in Dolphin and a ſiȝte of it ſheweþ hym: likneſſes, PDFs, bokes in EPUB, Markdown, welle-writ, ſwough, quik-ſiȝte, rekenynge-tables, writtes of office and ſtaf-ſhapes. A bouȝ, ſhapen newe, of þe craft of Mustapha Alioglou.</p>
     <details>
       <summary>Rede more</summary>
