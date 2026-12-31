@@ -23,7 +23,7 @@ Programmata ſcribo maxime lingua [Python](https://www.python.org/): inſtrument
   <li class="project project-featured" id="py-pdftools">
     <p class="feature-label">Opus precipuum</p>
     <h2><a href="https://github.com/{{ site.github_username }}/py-pdftools">py-pdftools: volumina PDF vno programmate annotare, expungere, foliare, imponere et per OCR legere</a></h2>
-    <p class="project-role">v1.64.0 · <span class="project-tags"><abbr title="in feneſtra">GUI</abbr> · <abbr title="in linea mandatorum">CLI</abbr> · Firefox</span> · <a href="https://github.com/{{ site.github_username }}/py-pdftools">GitHub</a></p>
+    <p class="project-role">v1.65.2 · <span class="project-tags"><abbr title="in feneſtra">GUI</abbr> · <abbr title="in linea mandatorum">CLI</abbr> · Firefox</span> · <a href="https://github.com/{{ site.github_username }}/py-pdftools">GitHub</a></p>
     <a class="project-shot" href="{{ "/la/programmata/py-pdftools/" | relative_url }}"><img src="{{ "/images/py-pdftools/annotate_en.webp" | relative_url }}" alt="Plura de py-pdftools: py-pdftools in modo Annotare" loading="lazy"></a>
     <p><b>py-pdftools</b> volumina PDF tractat: ea annotat et expungit, titulos, capita et calces paginarum, ſigna aquatica et ordinem earum mutat, ad impreſſionem imponit, textum paginarum in imagines tranſlatarum per tesseract legit, et ipſos textus imagineſque eorum mutat. Septem programmata que ante ipſum ſcripſi (py-annotate, py-redact, py-foliation, py-imposition, py-pdfocr, pdf-word-finder et pdf2iso) in vna feneſtra et vna linea mandatorum coniungit, eiſque addit formulas, ſubſcriptiones numerales, verba arcana et ſignacula, necnon facultatem volumina coniungendi, diuidendi et exportandi. Ab editione 1.43.0 etiam volumina PDF ex rete aperit, et additamentum Firefox, “Open in py-pdftools”, ei nexum ad PDF vel PDF in ſchedula oſtenſum mittit. Anglice et Hiſpanice loquitur, et lingua Python cum PyMuPDF, pikepdf, reportlab et PySide6 ſcriptum eſt; vel vt AppImage aut Flatpak pro Linux, vel vt faſciculus Fedore aut Debian, vel per inſtitutorem pro Linux, vel ex fontibus cum Python 3.14 aut recentiore inſtituitur.</p>
     <p><a class="button button-primary" href="{{ "/la/programmata/py-pdftools/" | relative_url }}"><i class="fas fa-info-circle" aria-hidden="true"></i> Plura de eo</a></p>
@@ -219,7 +219,7 @@ Programmata ſcribo maxime lingua [Python](https://www.python.org/): inſtrument
   <li class="project" id="py-oxytempel">
     <h3><a href="https://github.com/{{ site.github_username }}/py-oxytempel">py-oxytempel</a></h3>
     <p class="project-tagline">Forme codicis Oxygen XML Editor in Emacs, et e contrario</p>
-    <p class="project-role">v0.1.7 · <span class="project-tags"><abbr title="in linea mandatorum">CLI</abbr> · Emacs</span> · <a href="https://github.com/{{ site.github_username }}/py-oxytempel">GitHub</a></p>
+    <p class="project-role">v0.1.8 · <span class="project-tags"><abbr title="in linea mandatorum">CLI</abbr> · Emacs</span> · <a href="https://github.com/{{ site.github_username }}/py-oxytempel">GitHub</a></p>
     <p>Formas codicis Oxygen XML Editor in formas Tempel pro Emacs conuertit, et e contrario. Faſciculus pro Emacs qui vna cum eo prebetur efficit vt forme conuerſe ſicut in Oxygen ſe gerant.</p>
     <details>
       <summary>Plura lege</summary>
@@ -236,7 +236,7 @@ Programmata ſcribo maxime lingua [Python](https://www.python.org/): inſtrument
   <li class="project" id="zotero-cite">
     <h3><a href="https://github.com/{{ site.github_username }}/zotero-cite">zotero-cite</a></h3>
     <p class="project-tagline">Allegationes ex Zotero in Emacs, pro LaTeX, Org, Markdown et TEI XML</p>
-    <p class="project-role">v0.2.3 · <span class="project-tags">Emacs</span> · <a href="https://github.com/{{ site.github_username }}/zotero-cite">GitHub</a></p>
+    <p class="project-role">v0.2.6 · <span class="project-tags">Emacs</span> · <a href="https://github.com/{{ site.github_username }}/zotero-cite">GitHub</a></p>
     <p>Bibliothecas Zotero ex Emacs dum ſcribis perquirit, et allegationem ſecundum ſyntaxin voluminis inſerit: LaTeX, Org, Markdown vel TEI XML.</p>
     <details>
       <summary>Plura lege</summary>

@@ -23,7 +23,7 @@ I write craftes mooſt in [Python](https://www.python.org/): toles for þe heſt
   <li class="project project-featured" id="py-pdftools">
     <p class="feature-label">Heed werk</p>
     <h2><a href="https://github.com/{{ site.github_username }}/py-pdftools">py-pdftools: for to biwriten, hyden, leef-tellen, leyen and reden by OCR PDF writtes, al in oon craft</a></h2>
-    <p class="project-role">v1.64.0 · <span class="project-tags"><abbr title="in a wyndowe">GUI</abbr> · <abbr title="on þe heſte-lyne">CLI</abbr> · Firefox</span> · <a href="https://github.com/{{ site.github_username }}/py-pdftools">GitHub</a></p>
+    <p class="project-role">v1.65.2 · <span class="project-tags"><abbr title="in a wyndowe">GUI</abbr> · <abbr title="on þe heſte-lyne">CLI</abbr> · Firefox</span> · <a href="https://github.com/{{ site.github_username }}/py-pdftools">GitHub</a></p>
     <a class="project-shot" href="{{ "/me/engynes/py-pdftools/" | relative_url }}"><img src="{{ "/images/py-pdftools/annotate_en.webp" | relative_url }}" alt="More of py-pdftools: py-pdftools in þe wiſe Annotate" loading="lazy"></a>
     <p><b>py-pdftools</b> ſhifteþ PDF writtes: it biwriteþ hem and hydeþ in hem þat which ſholde nat ben ſeyn, it ſhifteþ þe names of hir leues, hir heed-lynes and foot-lynes, hir water-merkes and þe rewe of hir leues, it leyeþ hem for ſtampynge, it redeþ wiþ tesseract þe writynge of leues þat ben but likneſſes, and it ſhifteþ hir writynge and hir likneſſes hemſelf. It bryngeþ togidre, in oon wyndowe and oon heſte-lyne, ſeuen craftes þat I wroot bifore it (py-annotate, py-redact, py-foliation, py-imposition, py-pdfocr, pdf-word-finder and pdf2iso), and eekeþ fille-leues, tokenes, derne wordes, bok-merkes, and þe knyttynge togidre, ſunderynge and ſendynge out of writtes. Syn verſioun 1.43.0 it openeþ eek PDFs from þe webbe, and an eekynge of Firefox, “Open in py-pdftools”, ſendeþ it a lynk to a PDF or þe PDF þat is ſhewed in a flappe. It ſpekeþ Engliſſh and Spaigniſſh, and is writen in Python wiþ PyMuPDF, pikepdf, reportlab and PySide6; it comeþ as an AppImage or a Flatpak for Linux, as pakkes for Fedora and Debian, wiþ a ſettere vp for Linux, or from þe welle-writ wiþ Python 3.14 or later.</p>
     <p><a class="button button-primary" href="{{ "/me/engynes/py-pdftools/" | relative_url }}"><i class="fas fa-info-circle" aria-hidden="true"></i> More þerof</a></p>
@@ -219,7 +219,7 @@ I write craftes mooſt in [Python](https://www.python.org/): toles for þe heſt
   <li class="project" id="py-oxytempel">
     <h3><a href="https://github.com/{{ site.github_username }}/py-oxytempel">py-oxytempel</a></h3>
     <p class="project-tagline">Þe biſnes of Oxygen XML Editor in Emacs, and aȝeyn</p>
-    <p class="project-role">v0.1.7 · <span class="project-tags"><abbr title="on þe heſte-lyne">CLI</abbr> · Emacs</span> · <a href="https://github.com/{{ site.github_username }}/py-oxytempel">GitHub</a></p>
+    <p class="project-role">v0.1.8 · <span class="project-tags"><abbr title="on þe heſte-lyne">CLI</abbr> · Emacs</span> · <a href="https://github.com/{{ site.github_username }}/py-oxytempel">GitHub</a></p>
     <p>Turneþ þe biſnes of Oxygen XML Editor into biſnes of Tempel for Emacs, and aȝeyn. A pakke of Emacs makeþ hem beren hem as þei diden in Oxygen.</p>
     <details>
       <summary>Rede more</summary>
@@ -236,7 +236,7 @@ I write craftes mooſt in [Python](https://www.python.org/): toles for þe heſt
   <li class="project" id="zotero-cite">
     <h3><a href="https://github.com/{{ site.github_username }}/zotero-cite">zotero-cite</a></h3>
     <p class="project-tagline">Alleggynges out of Zotero in Emacs, for LaTeX, Org, Markdown and TEI XML</p>
-    <p class="project-role">v0.2.3 · <span class="project-tags">Emacs</span> · <a href="https://github.com/{{ site.github_username }}/zotero-cite">GitHub</a></p>
+    <p class="project-role">v0.2.6 · <span class="project-tags">Emacs</span> · <a href="https://github.com/{{ site.github_username }}/zotero-cite">GitHub</a></p>
     <p>It ſekeþ þe bok-hoordes of Zotero from Emacs as ȝe writen, and ſetteþ in þe alleggynge after þe ſhap of þe writ: LaTeX, Org, Markdown or TEI XML.</p>
     <details>
       <summary>Rede more</summary>
