@@ -15,7 +15,7 @@ py-pdftools volumina PDF tractat. Ea annotat et expungit, titulos paginarum, cap
 </div>
 
 <dl class="facts">
-  <dt>Editio</dt><dd>1.65.2 (die XXXI menſis Decembris anni MMXXVI)</dd>
+  <dt>Editio</dt><dd>1.65.3 (die XXXI menſis Decembris anni MMXXVI)</dd>
   <dt>Programmata</dt><dd>feneſtra (<code>py-pdftools-gui</code>) et linea mandatorum (<code>py-pdftools</code>)</dd>
   <dt>Facies</dt><dd>Anglica et Hiſpanica</dd>
   <dt>Scriptum</dt><dd>lingua Python, cum PyMuPDF, pikepdf, reportlab et PySide6 (Qt)</dd>
@@ -164,5 +164,5 @@ py-pdftools recens eſt: prima eius editio die XIX menſis Nouembris anni MMXXVI
   <li><span class="when">1.57.0–1.59.0<br>XIII–XV Dec.</span><span>Celeritas maior: volumen citius aperitur, pagine in conſpectu primum, et cum milibus annotationum aperitur et leniter voluitur; programma citius incipit, et volumen ex indice voluminum apertum primam paginam tertia parte temporis oſtendit; additamentum Firefox editionem ſuam propriam habet.</span></li>
   <li><span class="when">1.60.0–1.62.0<br>XVI–XVII Dec.</span><span>View &gt; Page layout &gt; Single-page view et Page by page, linea ſtatus diſpoſitionem paginarum adhibitam oſtendente; tabella vberior in area notitiarum, cum Open…, voluminibus nuper apertis et Settings…; Tools &gt; Word index relationem ſuam ſtatim reficit, vocabulis litteris craſſis ſcriptis et ſingulis locis illuminatis.</span></li>
   <li><span class="when">1.63.0–1.64.0<br>XVII Dec.</span><span>Volumina Word 97-2003 (.doc) quoque in PDF vertuntur, et volumina dimidio tempore in PDF vertuntur; annotationes pagine infixe ſpeciem ſuam ſeruant; AppImage etiam in ſyſtematibus aperitur quibus bibliothece X11 a Qt requiſite deſunt.</span></li>
-  <li><span class="when">1.65.0–1.65.2<br>XXX–XXXI Dec.</span><span>Volumina citius aperiuntur et feneſtre celerius fiunt; volumen ex indice voluminum apertum in Wayland ante ceteras feneſtras venit; figure et quadra textus, PyMuPDF 2.3 adhibito, non iam ad ſingulas conſeruationes contrahuntur; volumen PDF quod adhuc ſcribitur (a LaTeX, vel dum ex rete deducitur) feneſtram non iam corrumpit; ab editione 1.65.3 Flatpak non iam prebetur, ſed ex fontibus conſtrui poteſt.</span></li>
+  <li><span class="when">1.65.0–1.65.3<br>XXX–XXXI Dec.</span><span>Volumina citius aperiuntur et feneſtre celerius fiunt; volumen ex indice voluminum apertum in Wayland ante ceteras feneſtras venit; figure et quadra textus, PyMuPDF 2.3 adhibito, non iam ad ſingulas conſeruationes contrahuntur; volumen PDF quod adhuc ſcribitur (a LaTeX, vel dum ex rete deducitur) feneſtram non iam corrumpit; ab editione 1.65.3 Flatpak non iam prebetur, ſed ex fontibus conſtrui poteſt.</span></li>
 </ul>

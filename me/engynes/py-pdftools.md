@@ -15,7 +15,7 @@ py-pdftools beteþ PDF writtes. It biwriteþ hem and hydeþ þat which ſhal nat
 </div>
 
 <dl class="facts">
-  <dt>Verſioun</dt><dd>1.65.2 (þe .xxxi. day of Decembre, .mmxxvi.)</dd>
+  <dt>Verſioun</dt><dd>1.65.3 (þe .xxxi. day of Decembre, .mmxxvi.)</dd>
   <dt>Craftes</dt><dd>a wyndowe (<code>py-pdftools-gui</code>) and an heſte-lyne (<code>py-pdftools</code>)</dd>
   <dt>Face</dt><dd>Engliſſh and Spaigniſſh</dd>
   <dt>Writen in</dt><dd>Python, wiþ PyMuPDF, pikepdf, reportlab and PySide6 (Qt)</dd>
@@ -164,5 +164,5 @@ py-pdftools is yong: his firſte verſioun cam forþ þe .xviiii. day of Nouembr
   <li><span class="when">1.57.0–1.59.0<br>.xiii.–.xv. Dec.</span><span>Swifter: a writ openeþ ſoner, þe leues in ſiȝte firſt, and wiþ þouſandes of annotaciouns it openeþ and walkeþ ſmoþe; þe craft bigynneþ ſoner, and a writ opened from þe kepere of writtes ſheweþ his firſte leef in þe þridde deel of þe tyme; þe eekynge of Firefox haþ a verſioun of his owene.</span></li>
   <li><span class="when">1.60.0–1.62.0<br>.xvi.–.xvii. Dec.</span><span>View &gt; Page layout &gt; Single-page view and Page by page, wiþ þe ſettynge of þe leues in vſe ſhewed in þe lyne of þe ſtaat; a fuller cheſynge-rewe in þe tray, wiþ Open…, þe writtes opened laſt and Settings…; Tools &gt; Word index draweþ his tellynge newe anon, wiþ þe wordes in bolde and ech ſtede liȝted.</span></li>
   <li><span class="when">1.63.0–1.64.0<br>.xvii. Dec.</span><span>Writtes of Word 97-2003 (.doc) ben maad PDFs eek, and writtes ben maad PDFs in half þe tyme; annotaciouns þrongen flat into þe leef kepen how þei loken; þe AppImage openeþ on groundes wiþouten þe bok-hoordes of X11 þat Qt nedeþ.</span></li>
-  <li><span class="when">1.65.0–1.65.2<br>.xxx.–.xxxi. Dec.</span><span>Writtes openen ſoner and wyndowes ben maad ſwifter; a writ opened from þe kepere of writtes comeþ biforn þe oþere wyndowes on Wayland; wiþ PyMuPDF 2.3, ſhapes and boxes of writynge ſhrynken no more at ech kepynge; a PDF þat is ȝit in writynge (by LaTeX, or drawen doun) ne makeþ þe wyndowe faile no more; from 1.65.3 forþ þe forþ-ſendynges han no Flatpak, but it may ben bilt of þe welle-writ.</span></li>
+  <li><span class="when">1.65.0–1.65.3<br>.xxx.–.xxxi. Dec.</span><span>Writtes openen ſoner and wyndowes ben maad ſwifter; a writ opened from þe kepere of writtes comeþ biforn þe oþere wyndowes on Wayland; wiþ PyMuPDF 2.3, ſhapes and boxes of writynge ſhrynken no more at ech kepynge; a PDF þat is ȝit in writynge (by LaTeX, or drawen doun) ne makeþ þe wyndowe faile no more; from 1.65.3 forþ þe forþ-ſendynges han no Flatpak, but it may ben bilt of þe welle-writ.</span></li>
 </ul>

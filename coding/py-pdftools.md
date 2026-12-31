@@ -15,7 +15,7 @@ py-pdftools edits PDF documents. It annotates and redacts them, changes their pa
 </div>
 
 <dl class="facts">
-  <dt>Version</dt><dd>1.65.2 (31 December 2026)</dd>
+  <dt>Version</dt><dd>1.65.3 (31 December 2026)</dd>
   <dt>Programs</dt><dd>a window (<code>py-pdftools-gui</code>) and a command line (<code>py-pdftools</code>)</dd>
   <dt>Interface</dt><dd>English and Spanish</dd>
   <dt>Written in</dt><dd>Python, with PyMuPDF, pikepdf, reportlab and PySide6 (Qt)</dd>
@@ -164,5 +164,5 @@ py-pdftools is young: its first version came out on 19 November 2026. The main s
   <li><span class="when">1.57.0–1.59.0<br>13–15 Dec.</span><span>Faster: a document opens sooner, the pages in view first, and with thousands of annotations it opens and scrolls smoothly; the program starts sooner, and a document opened from the file manager shows its first page in a third of the time; the Firefox extension keeps a version of its own.</span></li>
   <li><span class="when">1.60.0–1.62.0<br>16–17 Dec.</span><span>View &gt; Page layout &gt; Single-page view and Page by page, with the layout in use shown in the status bar; a fuller tray menu, with Open…, the recent documents and Settings…; Tools &gt; Word index redraws its report at once, with the terms in bold and each place highlighted.</span></li>
   <li><span class="when">1.63.0–1.64.0<br>17 Dec.</span><span>Word 97-2003 documents (.doc) become PDFs too, and documents become PDFs in half the time; flattening keeps how the annotations look; the AppImage opens on systems without the X11 libraries that Qt needs.</span></li>
-  <li><span class="when">1.65.0–1.65.2<br>30–31 Dec.</span><span>Documents open sooner and windows are made faster; a document opened from the file manager comes to the front on Wayland; shapes and text boxes no longer shrink at each save with PyMuPDF 2.3; a PDF still being written (by LaTeX, or a download) no longer makes the window fail; from 1.65.3 on the releases have no Flatpak, but it can be built from the source.</span></li>
+  <li><span class="when">1.65.0–1.65.3<br>30–31 Dec.</span><span>Documents open sooner and windows are made faster; a document opened from the file manager comes to the front on Wayland; shapes and text boxes no longer shrink at each save with PyMuPDF 2.3; a PDF still being written (by LaTeX, or a download) no longer makes the window fail; from 1.65.3 on the releases have no Flatpak, but it can be built from the source.</span></li>
 </ul>
