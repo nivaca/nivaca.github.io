@@ -18,7 +18,7 @@ py-words analiza palabras latinas flexionadas, y líneas enteras de latín, en s
 <dl class="facts">
   <dt>Versión</dt><dd>3.50 (31 de diciembre de 2026)</dd>
   <dt>Programas</dt><dd>una ventana, la línea de comandos, la terminal a pantalla completa y una página web; también en KRunner y en Android</dd>
-  <dt>Diccionario</dt><dd>93&nbsp;373 entradas, con significados en inglés y en español</dd>
+  <dt>Diccionario</dt><dd>94&nbsp;876 entradas, con significados en inglés y en español</dd>
   <dt>Interfaz</dt><dd>inglés, español y latín medieval</dd>
   <dt>Requisitos</dt><dd>Python 3.13 o posterior; PySide6 para la ventana (sin él se abre la ventana anterior, hecha con Tk); nada más para la línea de comandos, la terminal y la página web (los instaladores, la AppImage, el Flatpak y los paquetes traen lo que necesitan)</dd>
   <dt>Licencia</dt><dd>Licencia Pública General de GNU, versión 3 o posterior</dd>

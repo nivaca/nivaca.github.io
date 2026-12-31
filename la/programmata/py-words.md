@@ -18,7 +18,7 @@ py-words voces Latinas flexas, et integras lineas Latinas, in formas ſuas et in
 <dl class="facts">
   <dt>Editio</dt><dd>3.50 (die XXXI menſis Decembris anni MMXXVI)</dd>
   <dt>Programmata</dt><dd>feneſtra, linea mandatorum, feneſtra litteraria totum quadrum occupans, pagina retis; etiam in KRunner et in Android</dd>
-  <dt>Lexicon</dt><dd>93.373 articuli, cum ſignificationibus Anglicis et Hiſpanicis</dd>
+  <dt>Lexicon</dt><dd>94.876 articuli, cum ſignificationibus Anglicis et Hiſpanicis</dd>
   <dt>Facies</dt><dd>Anglica, Hiſpanica et Latina medii eui</dd>
   <dt>Requirit</dt><dd>Python 3.13 aut recentiorem; PySide6 pro feneſtra (ſine eo feneſtra antiquior, per Tk facta, aperitur); nichil amplius pro linea mandatorum, feneſtra litteraria et pagina retis (inſtitutores, AppImage, Flatpak et faſciculi ſecum ferunt quod eis opus eſt)</dd>
   <dt>Licentia</dt><dd>GNU General Public License, verſio 3 aut poſterior</dd>

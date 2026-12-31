@@ -18,7 +18,7 @@ py-words analyses inflected Latin words, and whole lines of Latin, into their fo
 <dl class="facts">
   <dt>Version</dt><dd>3.50 (31 December 2026)</dd>
   <dt>Programs</dt><dd>a window, the command line, the terminal in full screen, a web page; also in KRunner and on Android</dd>
-  <dt>Dictionary</dt><dd>93,373 entries, with meanings in English and in Spanish</dd>
+  <dt>Dictionary</dt><dd>94,876 entries, with meanings in English and in Spanish</dd>
   <dt>Interface</dt><dd>English, Spanish and Medieval Latin</dd>
   <dt>Needs</dt><dd>Python 3.13 or later; PySide6 for the window (without it, the older window made with Tk opens); nothing else for the command line, the terminal and the web page (the installers, the AppImage, the Flatpak and the packages bring what they need)</dd>
   <dt>Licence</dt><dd>GNU General Public License, version 3 or later</dd>

@@ -18,7 +18,7 @@ py-words vnbyndeþ bowed Latyn wordes, and hoole lynes of Latyn, into hir ſhape
 <dl class="facts">
   <dt>Verſioun</dt><dd>3.50 (þe .xxxi. day of Decembre, .mmxxvi.)</dd>
   <dt>Craftes</dt><dd>a wyndowe, þe heſte-lyne, þe ende-ſtede þat filleþ al þe ſhewe-glas, a leef of þe webbe; alſo in KRunner and on Android</dd>
-  <dt>Word-hoord</dt><dd>93,373 heed-wordes, wiþ meenynges in modern Engliſſh and in Spaigniſſh</dd>
+  <dt>Word-hoord</dt><dd>94,876 heed-wordes, wiþ meenynges in modern Engliſſh and in Spaigniſſh</dd>
   <dt>Face</dt><dd>Engliſſh, Spaigniſſh and Latyn of þe Middel Elde</dd>
   <dt>Nedeþ</dt><dd>Python 3.13 or later; PySide6 for þe wyndowe (wiþouten it, þe elder wyndowe maad wiþ Tk openeþ); no þing elles for þe heſte-lyne, þe ende-ſtede and þe leef of þe webbe (þe ſetteres vp, þe AppImage, þe Flatpak and þe pakkes bryngen what hem nedeþ)</dd>
   <dt>Leue</dt><dd>GNU General Public License, verſioun 3 or later</dd>
