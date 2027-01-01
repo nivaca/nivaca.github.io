@@ -7,7 +7,7 @@ permalink: /es/programacion/py-words/
 description: py-words, un diccionario latino con morfología, de Nicolás Vaughan, en todas sus formas (ventana, línea de comandos, terminal, web, KRunner y Android), cómo instalarlo y sus versiones.
 ---
 
-py-words analiza palabras latinas flexionadas, y líneas enteras de latín, en sus formas y sus entradas de diccionario, con los significados en inglés o en español, y busca el latín de palabras inglesas o españolas. Empezó como una traducción fiel a Python de *WORDS*, de William Whitaker, a partir de la versión en Ada que se mantiene en [mk270/whitakers-words](https://github.com/mk270/whitakers-words). Luego lo rehíce como Python corriente, con los mismos análisis, una salida más clara y sus datos en XML; desde entonces el diccionario ha crecido con Lewis y Short, con De Miguel y Echave-Sustaeta para el español con la lista de palabras medievales de Latham y con palabras raras y medievales del Wiktionary.
+py-words analiza palabras latinas flexionadas, y líneas enteras de latín, en sus formas y sus entradas de diccionario, con los significados en inglés o en español, y busca el latín de palabras inglesas o españolas. Empezó como una traducción fiel a Python de *WORDS*, de William Whitaker, a partir de la versión en Ada que se mantiene en [mk270/whitakers-words](https://github.com/mk270/whitakers-words). Luego lo rehíce como Python corriente, con los mismos análisis, una salida más clara y sus datos en XML. Desde entonces el diccionario ha crecido con Lewis y Short, con De Miguel y Echave-Sustaeta (para el español), con la lista de palabras medievales de Latham y con palabras raras y medievales del Wiktionary.
 
 <div class="buttons">
   <a class="button button-primary" href="{{ "/py-words/" | relative_url }}"><i class="fas fa-book-open" aria-hidden="true"></i> Abrir py-words en línea</a>
@@ -36,9 +36,9 @@ Escriba *laudatus* y py-words le dice qué puede ser:
     participle + est  3SG.PRF.PASS.IND
 </code></pre>
 
-Cada entrada muestra sus partes principales y su gramática, entre corchetes los códigos de su época, su frecuencia y su fuente, el significado y cada una de las formas que la palabra puede ser, escrita como raíz y desinencia, con las vocales largas marcadas (*amīc-ōrum*, *am-ābat*). Los análisis usan las abreviaturas de las *Leipzig Glossing Rules* (`GEN.PL`, `2SG.PRF.ACT.IND`), y en la ventana y en la página web cada código y cada abreviatura se explican solos al pasar el ratón por encima. Los prefijos, sufijos y enclíticos van en una línea propia, igual que los recursos con que se halló la palabra: grafías medievales (*michi*, *ecclesie*, *hystorie*), perfectos sincopados, dos palabras escritas como una. Una palabra con una errata no se pierde, porque la búsqueda aproximada prueba las grafías que difieren en una letra (*amcius* encuentra *amicus*).
+Cada entrada muestra sus partes principales y su gramática, entre corchetes los códigos de su época, su frecuencia y su fuente, el significado y cada una de las formas que la palabra puede ser, escrita como raíz y desinencia, con las vocales largas marcadas (*amīc-ōrum*, *am-ābat*). Los análisis usan las abreviaturas de las *Leipzig Glossing Rules* (`GEN.PL`, `2SG.PRF.ACT.IND`), y en la ventana y en la página web cada código y cada abreviatura se explican al pasar el ratón por encima. Los prefijos, sufijos y enclíticos van en una línea propia, igual que los recursos con que se halló la palabra: grafías medievales (*michi*, *ecclesie*, *hystorie*), perfectos sincopados, dos palabras escritas como una. También se encuentran las palabras con erratas: la búsqueda aproximada prueba las grafías que difieren en una letra (*amcius* encuentra *amicus*).
 
-La búsqueda va también en sentido contrario, de una palabra inglesa o española al latín. Y la ventana, la terminal, la línea de comandos y la página web pueden mostrar, en lugar de las entradas propias de py-words, las de [Logeion](https://logeion.uchicago.edu), los diccionarios latinos de la Universidad de Chicago (Lewis y Short, Gaffiot, Georges, Du Cange, el DMLBS y otros). Logeion no analiza las formas flexionadas, así que py-words analiza primero la palabra y le pide a Logeion sus lemas. Los resultados también pueden quedarse solo con las entradas de uno de los diccionarios con que se hizo py-words (WORDS, Latham, Lewis y Short y el Wiktionary en inglés; De Miguel, Echave-Sustaeta y el Wiktionary en español), con los significados de ese diccionario.
+La búsqueda va también en sentido contrario, de una palabra inglesa o española al latín. Y todos estos programas pueden mostrar, en lugar de las entradas propias de py-words, las de [Logeion](https://logeion.uchicago.edu), los diccionarios latinos de la Universidad de Chicago (Lewis y Short, Gaffiot, Georges, Du Cange, el DMLBS y otros). Logeion no analiza las formas flexionadas, así que py-words analiza primero la palabra y le pide a Logeion sus lemas. Los resultados también pueden quedarse solo con las entradas de uno de los diccionarios con que se hizo py-words (WORDS, Latham, Lewis y Short y el Wiktionary en inglés; De Miguel, Echave-Sustaeta y el Wiktionary en español), con los significados de ese diccionario.
 
 ## Los programas
 
@@ -46,7 +46,7 @@ Todos comparten el mismo diccionario, los mismos ajustes y el mismo historial de
 
 ### La ventana
 
-`words_gui.py` es la manera habitual de usarlo: un cuadro de búsqueda, la dirección (del latín al inglés o al español, o al revés), el idioma de los significados y los resultados, donde un clic sobre la primera palabra de una entrada, o un doble clic sobre cualquier palabra, la busca. Tiene modo oscuro, una ayuda, ajustes y los dos editores del diccionario. Desde la versión 3.37 la ventana está hecha con Qt, mediante PySide6; donde falta PySide6 se abre en su lugar la ventana anterior, hecha con Tk, y en los ajustes puede elegirse cualquiera de las dos.
+`words_gui.py` es la manera habitual de usar py-words. Tiene un cuadro de búsqueda, la dirección (del latín al inglés o al español, o al revés), el idioma de los significados y los resultados, donde un clic sobre la primera palabra de una entrada, o un doble clic sobre cualquier palabra, la busca. Tiene también modo oscuro, una ayuda, ajustes y los dos editores del diccionario. Desde la versión 3.37 la ventana está hecha con Qt, mediante PySide6; donde falta PySide6 se abre en su lugar la ventana anterior, hecha con Tk, y en los ajustes puede elegirse cualquiera de las dos.
 
 <figure class="screenshot">
   <img src="{{ "/images/py-words/gui_es.webp" | relative_url }}" alt="La ventana de py-words en modo oscuro, con las entradas de perspicio" loading="lazy">
@@ -95,7 +95,7 @@ Todos comparten el mismo diccionario, los mismos ajustes y el mismo historial de
 
 ## Idiomas
 
-Los programas hablan inglés, español o latín medieval: sus menús, mensajes, ayuda y ajustes, los editores y los comentarios del archivo de configuración. El idioma se elige con un botón que muestra su código (EN, ES, LA), y la elección se guarda para todos los programas. Los significados están en inglés o en español; con la interfaz en latín, quedan en uno de esos dos. Los significados en español vienen de los diccionarios latín-español de De Miguel y de Echave-Sustaeta, y del Wiktionary en español, dondequiera que tengan la palabra, y los demás se tradujeron del inglés. Pueden añadirse otros idiomas, con un archivo XML para cada uno.
+Los programas están en inglés, español y latín medieval: sus menús, mensajes, ayuda y ajustes, los editores y los comentarios del archivo de configuración. El idioma se elige con un botón que muestra su código (EN, ES, LA), y la elección se guarda para todos los programas. Los significados están en inglés o en español; con la interfaz en latín, quedan en uno de esos dos. Los significados en español vienen de los diccionarios latín-español de De Miguel y de Echave-Sustaeta, y del Wiktionary en español, siempre que estos tengan la palabra; los demás se tradujeron del inglés. Pueden añadirse otros idiomas, con un archivo XML para cada uno.
 
 ## El diccionario
 
@@ -125,7 +125,7 @@ Cada versión está firmada y se publica en [GitHub](https://github.com/{{ site.
 | Android | la aplicación, desde sus versiones publicadas, Obtainium o F-Droid (véase arriba) |
 | Cualquier sistema con Python 3.13 | el zip, o un clon del repositorio: `python3 words_gui.py` (con PySide6 para la ventana), o `uv run words_gui.py` |
 
-Los instaladores y los paquetes añaden entradas al menú y un comando `py-words` (`py-words` abre la ventana; `py-words cli amicus` busca una palabra). Para usarlo desde el código fuente no hay nada que compilar: la carpeta es el programa.
+Los instaladores y los paquetes añaden entradas al menú y un comando `py-words` (`py-words` abre la ventana; `py-words cli amicus` busca una palabra). Para usarlo desde el código fuente no hay nada que compilar.
 
 ## Documentación
 
@@ -135,7 +135,7 @@ Los instaladores y los paquetes añaden entradas al menú y un comando `py-words
 
 ## Versiones
 
-Los pasos principales, desde la primera versión hasta la actual. El [registro de cambios](https://github.com/{{ site.github_username }}/py-words/blob/main/CHANGELOG_es.md) tiene todas las versiones.
+Estos son los pasos principales, desde la primera versión hasta la actual. El [registro de cambios](https://github.com/{{ site.github_username }}/py-words/blob/main/CHANGELOG_es.md) tiene todas las versiones.
 
 <ul class="history">
   <li><span class="when">1.0</span><span>La primera versión pública: <i>WORDS</i> en Python, a partir de su versión en Ada, con sus datos en XML.</span></li>
