@@ -39,6 +39,19 @@ It needs Ruby and Bundler; the gems go into `vendor/bundle`
 it has to be started again.
 
 
+Acronyms in small capitals
+--------------------------
+
+Acronyms (HTML, XSLT, TEI...) are written in the sources with ordinary
+capitals. When the site is built, `_plugins/acronyms.rb` finds them in the
+text of every page, in the four languages, and puts them in
+`<span class="acronym">`, which `_sass/_base.scss` shows in small
+capitals. It leaves alone code, Roman numerals, names with small letters
+too (macOS, PyMuPDF) and the words of its list `NOT_ACRONYMS` (README,
+WORDS, PATH...); a new word in capitals that is not an acronym goes
+there. `jekyll serve` has to be started again after a change to it.
+
+
 Publishing
 ----------
 
