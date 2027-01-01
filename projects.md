@@ -8,7 +8,7 @@ description: Digital editions and digital humanities projects by Nicolás Vaugha
 
 <ul class="projects">
   <li class="project">
-    <h2><a href="https://scta.lombardpress.org/text?resourceid=http%3A%2F%2Fscta.info%2Fresource%2Fwodehamordinatio">Adam Wodeham's <i>Ordinatio</i>: online critical edition</a></h2>
+    <h2><a href="https://scta.lombardpress.org/text?resourceid=http%3A%2F%2Fscta.info%2Fresource%2Fwodehamordinatio">Adam Wodeham’s <i>Ordinatio</i>: online critical edition</a></h2>
     <p class="project-role">Adjunct editor and technical adviser</p>
     <p>A born-digital critical edition of the <i>Ordinatio</i> of the 14th-century Franciscan Adam Wodeham, under the direction of <a href="https://jeffreycwitt.com/">Jeffrey C. Witt</a>.</p>
   </li>
@@ -16,7 +16,7 @@ description: Digital editions and digital humanities projects by Nicolás Vaugha
   <li class="project">
     <h2><a href="https://scta.info/">Scholastic Commentaries and Texts Archive (SCTA)</a></h2>
     <p class="project-role">Member of the technical committee</p>
-    <p>A linked-data archive of medieval scholastic texts, connecting manuscripts, transcriptions and editions.</p>
+    <p>A linked-data archive of medieval scholastic texts, which connects manuscripts, transcriptions and editions.</p>
   </li>
 
   <li class="project">

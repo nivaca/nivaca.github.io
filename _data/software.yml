@@ -1,6 +1,6 @@
 - year: 2026
   title: "nivaca-leuven"
-  details: an Emacs colour theme based on Fabrice Niessen's Leuven, but a bit darker
+  details: an Emacs colour theme based on Fabrice Niessen’s Leuven, but a bit darker
   details_es: un tema de colores para Emacs basado en Leuven, de Fabrice Niessen, pero algo más oscuro
   details_la: exemplar colorum pro Emacs, ex Leuven Fabricii Niessen ſumptum, ſed paulo obſcurius
   details_me: a þeme of hewes for Emacs, maad after Leuven of Fabrice Niessen, but ſomdel derker
@@ -16,7 +16,7 @@
 
 - year: 2026
   title: "Prot's Emacs themes for Oxygen XML"
-  details: a Python script that converts Protesilaos Stavrou's Emacs themes (the Modus, Ef and Doric families) into colour themes for Oxygen XML Editor
+  details: a Python script that converts Protesilaos Stavrou’s Emacs themes (the Modus, Ef and Doric families) into colour themes for Oxygen XML Editor
   details_es: un script de Python que convierte los temas de Emacs de Protesilaos Stavrou (las familias Modus, Ef y Doric) en temas de colores para Oxygen XML Editor
   details_la: ſcriptum lingua Python quod exemplaria colorum Emacs Proteſilai Stavrou (familias Modus, Ef et Doric) in exemplaria colorum pro Oxygen XML Editor conuertit
   details_me: a ſcript in Python þat turneþ þe þemes of Emacs of Protesilaos Stavrou (þe kynnes Modus, Ef and Doric) into þemes of hewes for Oxygen XML Editor
@@ -24,7 +24,7 @@
 
 - year: 2025
   title: "Leuven Beamer theme"
-  details: a LaTeX Beamer theme loosely inspired by Fabrice Niessen's Leuven Emacs theme
+  details: a LaTeX Beamer theme loosely inspired by Fabrice Niessen’s Leuven Emacs theme
   details_es: un tema para LaTeX Beamer inspirado libremente en Leuven, el tema de Emacs de Fabrice Niessen
   details_la: exemplar pro LaTeX Beamer, libere ad imitationem Leuven, exemplaris Emacs Fabricii Niessen, factum
   details_me: a þeme for LaTeX Beamer, freely maad after Leuven, þe þeme of Emacs of Fabrice Niessen
@@ -48,7 +48,7 @@
 
 - year: 2025
   title: "Ulauncher Baloo Search"
-  details: a Ulauncher extension that finds files and folders with KDE's Baloo search (baloosearch6)
+  details: a Ulauncher extension that finds files and folders with KDE’s Baloo search (baloosearch6)
   details_es: una extensión de Ulauncher que busca archivos y carpetas con Baloo, el buscador de KDE (baloosearch6)
   details_la: additamentum pro Ulauncher quod volumina et capſas per Baloo, inſtrumentum inquirendi KDE (baloosearch6), inuenit
   details_me: an eekynge for Ulauncher þat fyndeþ writtes and ſhrynes by Baloo, þe ſekere of KDE (baloosearch6)
@@ -60,7 +60,7 @@
 
 - year: 2021
   title: "witrels"
-  details: software to establish witness relations in TEI-XML documents created according to the SCTA standard
+  details: a program that establishes the relations between witnesses in TEI-XML documents made according to the SCTA standard
   details_es: un programa que establece las relaciones entre testimonios en documentos TEI-XML hechos según el estándar de SCTA
   details_la: programma quod relationes inter teſtes in voluminibus TEI-XML ſecundum normam SCTA confectis ſtatuit
   details_me: a craft þat ſetteþ þe bondes bitwixe þe witneſſes in TEI-XML writtes maad after þe lawe of SCTA

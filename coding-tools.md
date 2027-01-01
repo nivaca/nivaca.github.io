@@ -8,13 +8,13 @@ description: The programming languages and the tools Nicolás Vaughan works with
 
 ## What I write in
 
-I write software mostly in [Python](https://www.python.org/): command-line tools, desktop programs with PySide6 (Qt) and plugins for KDE Plasma. Bash scripts take care of the builds and the smaller jobs. Much of my work with texts is done in XML: I encode them in [TEI](https://tei-c.org/), write ODD customisations with their RelaxNG schemas and Schematron rules, query the documents with XPath and transform them with XSLT, most often into [LaTeX](https://www.latex-project.org/), which I typeset with LuaLaTeX. I work in [Emacs](https://www.gnu.org/software/emacs/), and write Emacs Lisp (Elisp) for it: my own configuration and packages such as [py-schematron.el]({{ "/coding/" | relative_url }}#py-schematron-el). I have also written some TypeScript, for a VS Code extension. My code is on [GitHub](https://github.com/{{ site.github_username }}).
+I write software mostly in [Python](https://www.python.org/): command-line tools, desktop programs with PySide6 (Qt) and plugins for KDE Plasma. For the builds and the smaller jobs I write Bash scripts. Much of my work with texts is done in XML: I encode them in [TEI](https://tei-c.org/), write ODD customisations with their RelaxNG schemas and Schematron rules, query the documents with XPath and transform them with XSLT, most often into [LaTeX](https://www.latex-project.org/), which I typeset with LuaLaTeX. I work in [Emacs](https://www.gnu.org/software/emacs/), and write Emacs Lisp (Elisp) for it: my own configuration and packages such as [py-schematron.el]({{ "/coding/" | relative_url }}#py-schematron-el). I have also written some TypeScript, for a VS Code extension. My code is on [GitHub](https://github.com/{{ site.github_username }}).
 
 ## Tools I use
 
 I use only [GNU/Linux](https://en.wikipedia.org/wiki/GNU/Linux_naming_controversy) on my machines.
-Currently I am happily on the [Fedora Linux](https://fedoraproject.org/) distribution (version 45), with the [KDE Plasma](https://kde.org/plasma-desktop/) 6 desktop.
-For many years I used the [Manjaro Linux](https://manjaro.org/) distribution, as well as (vanilla) [Arch Linux](https://archlinux.org/), but found them pretty unstable and hard to use on a daily basis.
+At present I use [Fedora Linux](https://fedoraproject.org/) (version 45), with the [KDE Plasma](https://kde.org/plasma-desktop/) 6 desktop.
+For many years I used [Manjaro Linux](https://manjaro.org/), and also plain [Arch Linux](https://archlinux.org/), but I found them rather unstable and hard to use every day.
 
 My main editor, for writing and for coding, is [GNU Emacs](https://www.gnu.org/s/emacs/) (version 31), which I configure in Emacs Lisp. In it I keep my notes with [Org mode](https://orgmode.org/) and [Org-roam](https://www.orgroam.com/), write LaTeX with [AUCTeX](https://www.gnu.org/software/auctex/) and RefTeX, work with Git through [Magit](https://magit.vc/), and edit TEI with nxml-mode and my own [py-schematron.el]({{ "/coding/" | relative_url }}#py-schematron-el).
 For TEI projects, ODD customisations and XSLT I also use [Oxygen XML Editor](https://www.oxygenxml.com/).
